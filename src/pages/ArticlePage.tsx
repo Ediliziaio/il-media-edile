@@ -84,7 +84,7 @@ export default function ArticlePage() {
             <figure className="mt-6">
               <img
                 src={heroImage(article)}
-                alt={article.title}
+                alt={article.coverAlt ?? article.title}
                 width={1600}
                 height={825}
                 fetchPriority="high"

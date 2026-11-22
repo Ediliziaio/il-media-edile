@@ -44,6 +44,7 @@ export interface Article {
   noInfographic?: boolean
   /** didascalia della copertina; stringa vuota = nessuna didascalia */
   coverCaption?: string
+  coverAlt?: string
   /** Nome del file della copertina, indipendente dall’URL dell’articolo. */
   coverSlug?: string
   /** Copertina esistente da usare anche nelle anteprime social. */
