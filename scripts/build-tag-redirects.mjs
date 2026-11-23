@@ -20,6 +20,16 @@ for (const article of articles) {
     }
   }
 }
+// Historical URLs found in Search Console used the first word of a tag.
+// Resolve only these observed aliases through an existing complete tag,
+// preserving its topic instead of sending unknown paths to a generic page.
+const legacyAliases = JSON.parse(readFileSync(join(root, 'scripts/legacy-tag-aliases.json'), 'utf8'));
+for (const [alias, completeTag] of Object.entries(legacyAliases)) {
+  const sections = counts.get(completeTag);
+  if (!sections) throw new Error(`Unknown complete tag for legacy alias ${alias}: ${completeTag}`);
+  if (counts.has(alias)) throw new Error(`Legacy alias already exists as a full tag: ${alias}`);
+  counts.set(alias, new Map(sections));
+}
 const groups = new Map();
 for (const [alias, countsBySection] of counts) {
   const [section] = [...countsBySection].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0];
