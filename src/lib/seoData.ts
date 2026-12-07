@@ -24,13 +24,11 @@ export type Section = (typeof sections)[number]
 export type StaticPageId = 'chi-siamo' | 'contatti' | 'privacy' | 'cookie-policy'
 
 export function homeSeo(): SeoOptions {
-  const rankings = getRankings()
   return {
-    // Posizionamento distintivo: non l'ennesimo sito di news di settore, ma il
-    // sito delle classifiche comparative con dati aperti (l'asset che nessun
-    // altro portale edile pubblica).
-    title: 'Il Media Edile — Classifiche e confronti dei migliori produttori edili',
-    description: `${rankings.length} classifiche indipendenti dell’edilizia italiana: serramenti, impianti, materiali, software BIM e macchine da cantiere. Criteri di valutazione dichiarati, tabelle comparative e dati scaricabili in CSV.`,
+    // Campo della testata: prodotti e marchi dell'edilizia (classifiche dei
+    // produttori, confronti tra prodotti, dati aperti in CSV).
+    title: "Il Media Edile — Prodotti e marchi dell’edilizia",
+    description: 'Prodotti e marchi dell’edilizia italiana: classifiche dei produttori, confronti tra prodotti e dati aperti in CSV, con criteri di valutazione dichiarati.',
     canonical: `${SITE_URL}/`,
     jsonLd: [
       {
@@ -148,7 +146,7 @@ export function searchSeo(): SeoOptions {
 const STATIC_PAGES: Record<StaticPageId, { title: string; description: string }> = {
   'chi-siamo': {
     title: `Chi siamo — ${SITE_NAME}`,
-    description: 'Chi c’è dietro Il Media Edile: redazione, linea editoriale, metodo con cui costruiamo le classifiche e dati dell’editore Domus Group S.r.l.',
+    description: 'Chi c’è dietro Il Media Edile, testata su prodotti e marchi dell’edilizia: linea editoriale, metodo delle classifiche e dati dell’editore Domus Group S.r.l.',
   },
   contatti: {
     title: `Contatti e pubblicità — ${SITE_NAME}`,

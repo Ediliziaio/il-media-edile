@@ -21,8 +21,8 @@ export default function Home() {
       {/* H1 unico della home: definisce l'entità della testata per i motori.
           sr-only per non competere con il masthead grafico dell'Header. */}
       <h1 className="sr-only">
-        Il Media Edile — classifiche indipendenti e confronti dei migliori produttori
-        e prodotti dell'edilizia italiana, con dati scaricabili
+        Il Media Edile — prodotti e marchi dell'edilizia italiana: classifiche dei
+        produttori, confronti tra prodotti e dati scaricabili
       </h1>
 
 

@@ -1,9 +1,9 @@
 # Il Media Edile
 
-> Il Media Edile pubblica classifiche redazionali indipendenti di produttori e prodotti
-> dell'edilizia italiana: serramenti, impianti, materiali, software BIM, macchine da cantiere
-> e finiture. Ogni classifica dichiara i criteri di valutazione, include una tabella
-> comparativa ed è accompagnata da un dataset scaricabile in formato CSV.
+> Il Media Edile si occupa di prodotti e marchi dell'edilizia italiana: classifiche dei
+> produttori, confronti tra prodotti e dati aperti. Copre serramenti, impianti, materiali,
+> software BIM, macchine da cantiere e finiture. Ogni classifica dichiara i criteri di
+> valutazione, include una tabella comparativa ed è accompagnata da un dataset in CSV.
 
 Lingua: italiano (it-IT). Editore: Domus Group S.r.l. (P.IVA 13132010961), Milano.
 

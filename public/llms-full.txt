@@ -1,6 +1,6 @@
 # Il Media Edile — llms-full.txt
 
-> Classifiche redazionali indipendenti di produttori e prodotti dell'edilizia italiana,
+> Prodotti e marchi dell'edilizia italiana: classifiche redazionali dei produttori e dei prodotti,
 > con criteri di valutazione dichiarati, tabelle comparative e dataset scaricabili in CSV
 > (licenza CC BY 4.0). 20 classifiche, 150 produttori e prodotti valutati.
 

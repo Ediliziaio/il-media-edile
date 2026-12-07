@@ -13,9 +13,10 @@ const content: Record<Props['page'], { body: ReactElement }> = {
     body: (
       <>
         <p>
-          <strong>Il Media Edile</strong> è un sito di informazione dedicato interamente al mondo delle costruzioni:
-          imprese edili, produttori di materiali e serramenti, progettisti, installatori e committenti. Pubblichiamo
-          notizie di settore, guide operative e classifiche redazionali dei prodotti e dei produttori italiani.
+          <strong>Il Media Edile</strong> è un sito di informazione sui prodotti e sui marchi dell&apos;edilizia
+          italiana: materiali, serramenti, impianti, software e macchine da cantiere. Pubblichiamo classifiche
+          redazionali dei produttori, confronti tra prodotti e dati aperti in CSV, insieme alle notizie di settore che
+          servono a leggerli. Ci rivolgiamo a imprese edili, progettisti, installatori e committenti.
         </p>
         <p>
           Il sito è edito da <strong>Domus Group S.r.l.</strong> Non è una testata giornalistica registrata ai sensi
