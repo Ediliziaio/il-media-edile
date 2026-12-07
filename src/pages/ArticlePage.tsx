@@ -121,7 +121,10 @@ export default function ArticlePage() {
               <div className="mt-6 flex items-center gap-3 border border-dashed border-[#0e9447]/50 bg-[#f2faf5] rounded-xl px-4 py-3">
                 <Download size={18} className="text-[#0e9447] shrink-0" />
                 <p className="text-sm text-neutral-700">
-                  <span className="font-semibold">Dati aperti:</span> questa classifica è disponibile anche in formato CSV, riutilizzabile citando la fonte.{' '}
+                  <span className="font-semibold">Dati aperti:</span> {ranking.items.length} posizioni, dati aggiornati al{' '}
+                  <time dateTime={article.updated}>{formatDate(article.updated)}</time>. Nessuna posizione è acquistabile:{' '}
+                  <Link to="/chi-siamo#metodo-classifiche" className="text-[#0e9447] underline underline-offset-2 hover:no-underline">criteri e regole sulle sponsorizzazioni</Link>.
+                  La classifica è disponibile anche in CSV, riutilizzabile citando la fonte.{' '}
                   <a
                     href={`/downloads/${article.slug}-classifica.csv`}
                     download

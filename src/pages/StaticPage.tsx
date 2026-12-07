@@ -54,7 +54,7 @@ const content: Record<Props['page'], { body: ReactElement }> = {
           </li>
         </ul>
 
-        <h2>Il metodo delle classifiche</h2>
+        <h2 id="metodo-classifiche">Il metodo delle classifiche</h2>
         <p>
           Le selezioni <strong>Top 10</strong> e <strong>Top 5</strong> sono redazionali. Non sono un ranking di
           vendita né un elenco a pagamento: <strong>nessuna posizione è acquistabile</strong> e nessun produttore può
