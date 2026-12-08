@@ -5,6 +5,7 @@ import { articleSeo } from '@/lib/seoData'
 import { ArticleCard } from '@/components/ArticleCard'
 import { AdSlot } from '@/components/AdSlot'
 import { NewsletterBox } from '@/components/NewsletterBox'
+import GooglePreferiti from '@/components/GooglePreferiti'
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion'
 import { Clock, ChevronRight, Tag, User, CalendarDays, ListOrdered, ExternalLink, Download } from 'lucide-react'
 import NotFound from './NotFound'
@@ -79,6 +80,8 @@ export default function ArticlePage() {
               </span>
               <span className="inline-flex items-center gap-1.5"><Clock size={13} /> {article.readTime} min di lettura</span>
             </div>
+
+            <GooglePreferiti />
 
             {/* Immagine di copertina */}
             <figure className="mt-6">
