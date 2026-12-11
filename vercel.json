@@ -123,7 +123,7 @@
       "permanent": true
     },
     {
-      "source": "/tag/:legacyTag(Ecobonus|bonus|bonus edilizi|bonus%20edilizi|bonus-edilizi|detrazioni fiscali|detrazioni%20fiscali|detrazioni-fiscali|ecobonus|efficientamento energetico|efficientamento%20energetico|efficientamento-energetico|fisco|formazione|incentivi 2026|incentivi%202026|incentivi-2026|infortuni sul lavoro|infortuni%20sul%20lavoro|infortuni-sul-lavoro|patentino a crediti|patentino%20a%20crediti|patentino-a-crediti|ristrutturazioni|sicurezza cantieri|sicurezza%20cantieri|sicurezza-cantieri|superbonus)",
+      "source": "/tag/:legacyTag(Ecobonus|bonus|bonus edilizi|bonus%20edilizi|bonus-edilizi|compensazioni|crediti d'imposta|crediti%20d'imposta|crediti-d-imposta|detrazioni fiscali|detrazioni%20fiscali|detrazioni-fiscali|ecobonus|efficientamento energetico|efficientamento%20energetico|efficientamento-energetico|fisco|formazione|incentivi 2026|incentivi%202026|incentivi-2026|infortuni sul lavoro|infortuni%20sul%20lavoro|infortuni-sul-lavoro|manovra 2027|manovra%202027|manovra-2027|patentino a crediti|patentino%20a%20crediti|patentino-a-crediti|ristrutturazioni|sicurezza cantieri|sicurezza%20cantieri|sicurezza-cantieri|superbonus)",
       "destination": "/norme-bonus",
       "permanent": true
     },
