@@ -1,0 +1,430 @@
+{
+  "slug": "top-5-software-computo-metrico-2026",
+  "title": "Software per computo metrico 2026: i 5 migliori per imprese e studi",
+  "seoTitle": "Computo metrico 2026: i 5 software | Media Edile",
+  "metaDescription": "Cinque software per computo metrico, preventivi e contabilità di cantiere nel 2026: funzioni, IFC, prezzari e licenze, solo fatti verificabili.",
+  "category": "Top 5",
+  "categorySlug": "top-5",
+  "section": "Innovazione e BIM",
+  "sectionSlug": "innovazione",
+  "tags": [
+    "computo metrico",
+    "software edilizia",
+    "contabilità lavori",
+    "BIM",
+    "prezzari"
+  ],
+  "author": "Redazione Il Media Edile",
+  "date": "2026-12-11",
+  "updated": "2026-12-11",
+  "readTime": 26,
+  "answerBox": "Nel confronto redazionale dell'11 dicembre 2026 i cinque software con il ciclo più documentato, dal computo alla contabilità di cantiere, sono ACCA PriMus, TeamSystem Construction Project Management (già STR Vision CPM), Blumatica Pitagora, Euclide Computo & Contabilità e Namirial Regolo. L'ordine pesa le funzioni dichiarate sulle schede ufficiali, la lettura IFC, i prezzari e il modello di licenza. I prezzi non pubblicati dai produttori non sono stati stimati.",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Il software per il computo metrico non si sceglie dal prezzo in homepage, perché diverse schede ufficiali non lo pubblicano. Si sceglie dal documento che lo studio o l'impresa deve firmare: elenco prezzi, computo metrico estimativo, analisi di una voce mancante, quadro economico, e poi, se il cantiere è un appalto pubblico, libretto delle misure, registro di contabilità, stato di avanzamento e certificato di pagamento. L'11 dicembre 2026 la redazione ha confrontato cinque piattaforme italiane le cui pagine descrivono, insieme, preventivo e contabilità di cantiere: ACCA PriMus, TeamSystem Construction Project Management (la linea che prosegue STR Vision CPM), Blumatica Pitagora, Euclide Computo & Contabilità di Geo Network e Namirial Regolo. L'ordine è un giudizio redazionale sulle funzioni dichiarate, non una quota di mercato."
+    },
+    {
+      "type": "p",
+      "text": "La guida risponde a una domanda operativa. Quale strumento copre il ciclo che va dal prezzario regionale al modello IFC e, quando serve, agli atti della contabilità? Non è una classifica dei modellatori BIM: quella resta nella [top 10 dei software BIM](https://www.mediaedile.it/innovazione/top-10-software-bim-edilizia). Qui il modello entra solo come fonte di quantità. Non sono stati inventati canoni, sconti o «prezzi medi di mercato». Se la scheda non espone un importo, l'importo non compare. Le pagine dei produttori sono state lette l'11 dicembre 2026: una release, un listino o un prezzario possono cambiare il giorno dopo."
+    },
+    {
+      "type": "h2",
+      "id": "criteri-confronto",
+      "text": "Software per computo metrico: i criteri del confronto"
+    },
+    {
+      "type": "p",
+      "text": "Cinque domande, le stesse per tutti, e tutte ancorate a una pagina del produttore. La prima: il programma produce il computo e, nello stesso flusso, gli atti della contabilità, oppure si ferma al preventivo? La seconda: apre un IFC, tiene le misure collegate al modello e segnala ciò che non è stato computato? La terza: quali prezzari dichiara di distribuire, regionali, camerali, DEI o di settore, e in quale formato si scambiano elenchi e computi? La quarta: la scheda dice a quale testo normativo è aggiornata, in particolare al codice dei contratti pubblici e alla revisione prezzi? La quinta: la licenza è perpetua, modulare, gratuita o in abbonamento, e per quanti posti?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Ciclo documentato: computo, analisi prezzi, quadro economico, cronoprogramma, atti contabili",
+        "BIM e IFC: importazione, regole di misurazione, aggiornamento se il modello cambia, oggetti non computati",
+        "Prezzari e formati: regionali, camerali, editori privati, XPWE, DCF, SIX, Excel",
+        "Aggiornamento dichiarato al D.Lgs. 36/2023, al correttivo e agli indici di revisione",
+        "Modello di licenza leggibile sulla scheda, senza stime della redazione"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Il rapporto qualità-prezzo, usato in altre classifiche della testata, qui non è un punteggio. Senza un listino ufficiale il punteggio sarebbe una cifra inventata. Per lo stesso motivo non si assegna un voto all'assistenza telefonica se l'orario non è scritto in pagina. Il metodo delle classifiche è pubblicato in [Chi siamo](https://www.mediaedile.it/chi-siamo): nessuna posizione si compra. La graduatoria si legge con il perimetro e con la data del confronto, non come una quota di mercato."
+    },
+    {
+      "type": "h2",
+      "id": "quadro-normativo",
+      "text": "Che cosa il software deve saper scrivere: il quadro del codice"
+    },
+    {
+      "type": "p",
+      "text": "Per i lavori pubblici il costo di prodotti, attrezzature e lavorazioni si determina, alla data di approvazione del progetto, con i prezzari aggiornati ogni anno dalle regioni e dalle province autonome, oppure con i prezzari di stazioni appaltanti ed enti concedenti che il Ministero delle infrastrutture e dei trasporti ha autorizzato a non usare quelli regionali. Lo scrive l'articolo 41, comma 13, del [decreto legislativo 31 marzo 2023, n. 36](https://www.normattiva.it/eli/stato/DECRETO_LEGISLATIVO/2023/03/31/36/CONSOLIDATED). Se il prezzario aggiornato manca, si passa ai listini ufficiali o a quelli della camera di commercio locale e, in ultimo, ai prezzi di mercato nel luogo in cui si eseguono i lavori. Un software che «ha tutti i prezzari» non sceglie al posto del progettista la fonte giusta: deve rendere visibile quale edizione, di quale territorio, è entrata nella voce."
+    },
+    {
+      "type": "p",
+      "text": "L'allegato I.7, articolo 31, fissa il computo metrico estimativo. Alle quantità delle lavorazioni si applicano i prezzi unitari dedotti da quei prezzari, ove esistano. Le quantità totali si ricostruiscono da computi parziali, con il richiamo agli elaborati grafici. Se la lavorazione è a corpo, nel computo estimativo compare il prezzo a corpo; il dettaglio delle sotto-lavorazioni sta in un elaborato distinto, che non fa parte del computo estimativo. È una distinzione che molti preventivi privati ignorano e che in un appalto, se salta, produce un quadro economico non difendibile. Il testo consolidato dell'articolo 31 è sulla [Gazzetta Ufficiale](https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=23G00044&art.dataPubblicazioneGazzetta=2023-03-31&art.flagTipoArticolo=8&art.idArticolo=31&art.idGruppo=45&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=2)."
+    },
+    {
+      "type": "p",
+      "text": "La voce che nel prezzario non c'è si costruisce per analisi. L'articolo 31 indica i prezzi elementari di materiali, manodopera, noli e trasporti, poi una percentuale di spese generali tra il 13 e il 17 per cento, secondo importanza, natura, durata ed esigenze dell'intervento, e infine il 10 per cento di utile dell'esecutore. L'allegato I.14, che l'articolo 41 richiama per la formazione dei prezzari, scrive la stessa catena in formula: il prezzo della lavorazione è il costo tecnico più le spese generali più l'utile, con le spese generali fra il 13 e il 17 per cento del costo tecnico e l'utile pari al 10 per cento della somma dei due. L'intervallo che ne risulta è tra 1,243 e 1,287 volte il costo tecnico."
+    },
+    {
+      "type": "p",
+      "text": "Un esempio aritmetico, non un prezzo di listino. Se il costo tecnico di una voce è la somma di manodopera, prodotti e attrezzature e si adotta il 15 per cento di spese generali, la spesa generale è 0,15 volte il costo tecnico. L'utile è il 10 per cento di costo tecnico più spesa generale, cioè 0,115 volte il costo tecnico. Il prezzo della lavorazione è 1,265 volte il costo tecnico. Il software che «fa l'analisi prezzi» deve mostrare questi tre addendi e la percentuale scelta, non solo un totale. Cambiare il 15 in 13 o in 17 non è un arrotondamento: è una scelta che l'articolo 31 lega alle caratteristiche dell'intervento e che va motivata."
+    },
+    {
+      "type": "h3",
+      "text": "Revisione prezzi e indici per tipologie di lavorazione"
+    },
+    {
+      "type": "p",
+      "text": "Dal codice, come modificato dal decreto legislativo 31 dicembre 2024, n. 209, la revisione prezzi dei lavori non è una clausola facoltativa. L'articolo 60, nel testo della [Gazzetta Ufficiale](https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=23G00044&art.dataPubblicazioneGazzetta=2023-03-31&art.flagTipoArticolo=0&art.idArticolo=60&art.idGruppo=7&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=2), stabilisce che le clausole si attivano se il costo dell'opera varia, in aumento o in diminuzione, di oltre il 3 per cento dell'importo complessivo, e operano nella misura del 90 per cento del valore eccedente quella soglia, applicata alle prestazioni da eseguire. Per servizi e forniture la soglia resta il 5 per cento e la misura l'80 per cento: non vanno copiate sul cantiere di lavori."
+    },
+    {
+      "type": "p",
+      "text": "L'allegato II.2-bis, inserito nel codice dallo stesso correttivo e pubblicato in Gazzetta con l'atto 25A00154, precisa che la stazione appaltante attiva la clausola anche senza istanza di parte, quando la variazione dell'indice sintetico supera il 3 per cento dell'importo del contratto risultante dall'aggiudicazione, e che la percentuale si applica alle prestazioni da eseguire dopo l'attivazione. Gli indici di costo delle lavorazioni, per tipologie omogenee, sono adottati dal Ministero sentito l'ISTAT. Il [decreto direttoriale MIT n. 743 del 30 marzo 2026](https://mit.gov.it/node/21976) adotta gli indici ISTAT delle tipologie omogenee di lavorazioni della tabella A dell'allegato. L'[ISTAT](https://www.istat.it/notizia/i-nuovi-indici-di-costo-per-le-tipologie-omogenee-di-lavorazioni-tol/) ha avviato la diffusione mensile di venti indici da aprile 2026 e indica il 27 aprile 2026, data di pubblicazione del decreto, come spartiacque: le procedure avviate da quella data usano i nuovi indici; per le precedenti valgono le disposizioni transitorie dell'articolo 2 del decreto."
+    },
+    {
+      "type": "p",
+      "text": "Qui un programma può essere aggiornato e tuttavia descrivere il calcolo in modo più stretto del testo. Blumatica, nella nota di Pitagora 9.5.0 rilasciata il 10 dicembre 2026, scrive che se la variazione supera il 3 per cento il software applica all'importo maturato nel periodo il 90 per cento della sola quota eccedente. L'articolo 60 e l'allegato parlano di prestazioni da eseguire, non di una formula unica sull'importo del periodo. In sede di stato di avanzamento la quadratura si fa sul testo e sul contratto, non sulla frase di una release. Gli indici di costo di costruzione che l'ISTAT pubblica per altre serie non sono, da soli, l'indice sintetico revisionale: la differenza è la stessa che questa testata ha già ricostruito per gli [indici dei costi di costruzione e i prezzi dei materiali](https://www.mediaedile.it/mercato/indici-costi-costruzione-prezzi-materiali). Il [caro materiali](https://www.mediaedile.it/mercato/caro-materiali-costruzione-2026) spiega perché la clausola esiste; non sostituisce il decreto 743."
+    },
+    {
+      "type": "h2",
+      "id": "la-classifica",
+      "text": "I cinque software per computo, preventivi e contabilità"
+    },
+    {
+      "type": "p",
+      "text": "La graduatoria mette in cima gli strumenti la cui documentazione copre, nello stesso prodotto o in un pacchetto dichiarato, il computo, l'interscambio dei file e un percorso IFC, e che uno studio o un'impresa possono adottare senza aspettare un listino nascosto per capire almeno il modello di licenza. Non è l'elenco di tutto il mercato. Restano fuori i modellatori, i gestionali che partono dalla commessa operativa senza gli atti del computo estimativo, e i quantity takeoff internazionali che non dichiarano i prezzari regionali italiani."
+    },
+    {
+      "type": "ranking",
+      "title": "Cinque software per computo metrico e contabilità di cantiere",
+      "items": [
+        {
+          "rank": 1,
+          "name": "ACCA PriMus",
+          "url": "https://www.acca.it/software-computo-metrico-contabilita-lavori",
+          "text": "Sulla scheda consultata l'11 dicembre 2026 ACCA descrive PriMus per computo, prezzari, capitolati, cronoprogramma, direzione lavori e contabilità di opere pubbliche e private. Il computo si collega a DXF e DWG e a modelli IFC. PriMus-IFC, nel Power Pack, lavora nel browser dentro usBIM: apre l'IFC o una federazione di modelli, associa le entità alle voci e ricalcola se il modello cambia. L'interscambio dichiarato è il formato XPWE, con specifiche libere. Le edizioni sono tre: PriMus completo, PriMus-P per stima e preventivi, PriMus-DCF gratuito per listini e computi. La banca dati in pagina è indicata in «oltre 8 milioni» di voci. Un prezzo in euro non è pubblicato sulla scheda: il Power Pack è un abbonamento annuale, incluso quattro mesi all'acquisto e dodici mesi con l'aggiornamento."
+        },
+        {
+          "rank": 2,
+          "name": "TeamSystem Construction Project Management",
+          "url": "https://cpm.teamsystemconstruction.com/",
+          "text": "TeamSystem presenta la piattaforma come l'evoluzione di STR Vision CPM e di Alyante Costruzioni. Il modulo QTO importa IFC architettonici, strutturali e impiantistici, li naviga senza plug-in e tiene l'articolo di computo legato agli oggetti, così il preventivo si aggiorna se il modello cambia. La pagina di contabilità elenca libretto delle misure, registro, stato di avanzamento, sommario, certificato di pagamento e libretto dei ferri, e cita ancora il decreto del Ministero delle infrastrutture 7 marzo 2018, n. 49. I prezzari regionali e camerali si trascinano nel preventivo; la brochure ufficiale aggiunge l'import da Excel, SIX e XPWE. Sul sito CPM l'azienda dichiara la certificazione IFC di buildingSMART International. Un listino pubblico non risulta sulle pagine lette."
+        },
+        {
+          "rank": 3,
+          "name": "Blumatica Pitagora",
+          "url": "https://www.blumatica.it/software-gratuito-computo-metrico-e-contabilita-lavori/",
+          "text": "Pitagora è descritto come software completo e gratuito a tempo indeterminato, con prezzari regionali e camerali inclusi e compatibilità XPWE. La versione 9.5.0, in pagina come rilasciata il 10 dicembre 2026, calcola la revisione in sede di stato di avanzamento con gli indici adottati dal decreto direttoriale MIT n. 743/2026 e con la tabella B dell'allegato II.2-bis. Un unico file copre computo di progetto, prezzi di contratto, libretto, varianti e stampe in PDF, RTF, DOCX, XLSX e HTML. Il computo da IFC sta in un prodotto distinto, Blumatica BIM Computo, che federa più file e può creare o aggiornare un file Pitagora. I prezzari DEI, sulla stessa sezione listini, si acquistano presso l'editore e si importano in formato dedicato."
+        },
+        {
+          "rank": 4,
+          "name": "Euclide Computo & Contabilità",
+          "url": "https://www.geonetwork.it/software/euclide-computo-contabilita",
+          "text": "Geo Network descrive Euclide come il gestore di computi, analisi prezzi, quadri economici, cronoprogramma, varianti e contabilità, aggiornato al D.Lgs. 36/2023. Sulla scheda dell'11 dicembre 2026 il prezzo esposto è 359 euro. Euclide IFC, applicativo gratuito da installare su un PC dove Euclide è già presente, collega le entità alle voci, ricalcola le misure a ogni revisione del modello e, nella versione 2, richiede Euclide 2027. Sono documentati anche Euclide for Revit e la piattaforma web Euclide GDL per il giornale dei lavori. La scheda dichiara i CAM del decreto 24 novembre 2025, in vigore dal 2 febbraio 2026, funzioni per i bonus fiscali e la congruità secondo il decreto MITE 75/2022."
+        },
+        {
+          "rank": 5,
+          "name": "Namirial Regolo",
+          "url": "https://www.edilizianamirial.it/software-computo-metrico-contabilita-lavori-regolo/",
+          "text": "Regolo copre elenco prezzi, computo, analisi, cronoprogramma e la contabilità pubblica a misura, a corpo e in economia, con libretto, registro, sommario, stato di avanzamento, certificato di pagamento e libretto dei ferri. Gli elenchi regionali, provinciali, comunali, delle Camere di commercio e ANAS sono nel programma e, per chi è in assistenza, nell'area riservata. Si importano i prezzari DEI e Legislazione Tecnica nel formato proprietario. Il BIM sulla scheda attuale è Regolo BIM dentro Archicad. L'app LibrettoMisure, gratuita per Android e iOS, riporta le misure dal cantiere. La licenza è modulare e, sul negozio ufficiale, solo Windows, con protezione software su un PC. Il prezzo del kit va letto il giorno dell'acquisto: in vetrina convivono un listino e un importo promozionale."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "primus-acca",
+      "text": "PriMus: tre edizioni, un formato di scambio, l'IFC nel browser"
+    },
+    {
+      "type": "p",
+      "text": "ACCA, a Bagnoli Irpino, presenta PriMus come la prima scelta di professionisti, imprese e pubbliche amministrazioni. È una frase commerciale, non una misura della redazione: non esiste, in questa inchiesta, un censimento degli studi. Quello che la scheda rende verificabile è il perimetro. In un unico file stanno computo, listino ed elenco prezzi, e la modifica del computo aggiorna il quadro economico. Per i lavori privati la stessa immissione produce elenco prezzi, stima, richiesta di offerta, quadro comparativo, quadro economico, incidenza di manodopera e di sicurezza, disciplinare. Per le opere pubbliche la scheda elenca libretto delle misure, registro di contabilità e stato di avanzamento, «in linea con le norme vigenti», senza citare in quella pagina il decreto 743."
+    },
+    {
+      "type": "p",
+      "text": "Le tre edizioni contano più dello slogan. PriMus è la soluzione completa. PriMus-P è il software di computo, stima e preventivi, per chi non tiene la contabilità pubblica. PriMus-DCF è il freeware per creare e scambiare listini, elenchi prezzi e computi: è lo strumento con cui ACCA dice di consultare i prezzari regionali e delle Camere di commercio pubblicati nel 2026 e negli anni precedenti, in formato DCF. Un file nato in un altro programma si apre in PriMus se è XPWE o PWE. ACCA definisce l'XPWE come il proprio formato di interscambio, libero, con specifiche a disposizione di altre software house. Se il file è in un formato diverso, il freeware PW-CONV lo converte. È il motivo pratico per cui PriMus resta il primo nome quando il committente chiede «il file del computo»: non perché gli altri non contino, ma perché il formato che gli altri dichiarano di leggere è, nella descrizione di ACCA, il suo."
+    },
+    {
+      "type": "h3",
+      "text": "Dal modello IFC al Power Pack"
+    },
+    {
+      "type": "p",
+      "text": "PriMus-IFC, sulla [pagina BIM 5D](https://www.acca.it/bim-5d-software), lavora nel browser dentro usBIM, senza installare un'applicazione desktop. Si apre il modello o la federazione di IFC, si sceglie la lavorazione dall'elenco, si selezionano le entità sul 3D, si scrive la regola con proprietà e variabili, si controlla il risultato e lo si completa in PriMus online. Le regole si riusano su altri progetti. La stessa pagina parla di Prezzari-net con «oltre 10 milioni» di voci. La scheda generale di PriMus, letta lo stesso giorno, parla di «oltre 8 milioni». Le due cifre non si conciliano da fuori: si registra lo scarto e si chiede al produttore quale banca dati sia inclusa nella licenza che si sta comprando."
+    },
+    {
+      "type": "p",
+      "text": "Il Power Pack, in abbonamento annuale a rinnovo tacito, include PriMus-A per l'analisi prezzi e PriMus-IFC. ACCA lo include per i primi quattro mesi all'acquisto del software e per i primi dodici mesi se si compra l'aggiornamento. La scheda dice anche che il pacchetto dà una seconda copia senza chiave hardware e un servizio cloud per le app mobile: la chiave, dunque, fa parte della licenza principale, anche se il prezzo della chiave non è in pagina. L'assistenza telefonica è indicata come gratuita, nei giorni feriali dalle 9 alle 13, insieme a tutorial, forum e assistenza tecnica online. ACCA si definisce inoltre l'azienda con il maggior numero di software certificati IFC da buildingSMART international: è un'affermazione dell'azienda sull'insieme dei prodotti, non una certificazione che questa scheda attribuisca in proprio a PriMus-IFC."
+    },
+    {
+      "type": "h2",
+      "id": "teamsystem-str",
+      "text": "TeamSystem CPM: la linea STR dentro la commessa"
+    },
+    {
+      "type": "p",
+      "text": "Chi cerca ancora «STR Vision» trova, nelle pagine TeamSystem, un prodotto che ha cambiato nome e allargato il perimetro. La brochure di Construction dice che la piattaforma nasce dall'esperienza di Alyante Costruzioni e di STR Vision CPM, per imprese che lavorano per commessa. Non è un visualizzatore di computi con un modulo contabile aggiunto in fondo. Il preventivo, il QTO, la programmazione e la contabilità stanno nello stesso ambiente, e il sito [CPM](https://cpm.teamsystemconstruction.com/) divide il racconto in BIM 4D per la pianificazione e BIM 5D per costi e contabilità."
+    },
+    {
+      "type": "p",
+      "text": "Il [quantity takeoff](https://www.teamsystem.com/construction/project-management/funzionalita/bim-per-il-4d-e-il-5d-quantity-take-off/) importa l'IFC di architettura, strutture e impianti e lo naviga senza plug-in. Le misure di ogni articolo escono dal modello. Le parti non ancora usate restano visibili, che è il controllo minimo prima di chiudere un computo: ciò che non è colorato come computato non è nel preventivo. Poiché l'articolo resta collegato agli oggetti, una nuova versione del modello aggiorna il preventivo. La stessa pagina cita l'interoperabilità IFC con Revit, Archicad, Allplan e Tekla, e una versione mobile per libretto misure e rapportini. La certificazione IFC di buildingSMART International è dichiarata sul sito CPM. Non abbiamo interrogato il registro buildingSMART in questa inchiesta: la frase si riporta come dichiarazione del produttore."
+    },
+    {
+      "type": "p",
+      "text": "Sulla [contabilità di cantiere](https://www.teamsystem.com/construction/project-management/funzionalita/contabilita-di-cantiere/) il programma gestisce ribassi, oneri della sicurezza, ritenute di garanzia, opere a misura, a corpo e in economia, e stampa libretto, registro, stato di avanzamento, sommario e certificato da modelli che la pagina dice aggiornati «alle ultime normative» e tuttavia ancora «in conformità» al decreto 7 marzo 2018, n. 49. Il richiamo a quel decreto, anteriore al codice del 2023, va chiesto in dimostrazione: quali modelli di stampa seguono l'allegato del codice vigente e quali conservano la veste del 2018. I [prezzari online](https://www.teamsystem.com/construction/prezzari-cpm/) si cercano nel preventivo e si trascinano nella voce. La brochure aggiunge prezzari regionali e camerali e l'import di listini Excel, SIX e XPWE, più la computazione parametrica: una regola riusabile assegna la voce di listino a un materiale e ricalcola quando si ricarica l'IFC. Il prezzo di licenza non è sulle pagine consultate. Per un'impresa strutturata il dato che manca è il canone; il dato che c'è è il perimetro di commessa, più largo di un computo da studio."
+    },
+    {
+      "type": "h2",
+      "id": "pitagora-blumatica",
+      "text": "Pitagora: licenza a zero e una release del 10 dicembre"
+    },
+    {
+      "type": "p",
+      "text": "Blumatica descrive Pitagora come il software gratuito di computo e contabilità, attivo a tempo indeterminato in tutte le funzioni, con i prezzari d'Italia inclusi e aggiornati. Non è una prova a tempo. La pagina lo scrive due volte, e la nota della versione 9 aggiunge «prezzo sempre 0». Il formato di compatibilità dichiarato è l'XPWE. Dopo il download è attivo un solo prezzario, per leggerezza; gli altri si scaricano dalla sezione listini, con un avviso email quando ne esce uno nuovo. Si può chiedere la conversione gratuita di un prezzario di un altro editore, e Blumatica si riserva di rifiutarla se motivi tecnici o legali lo impediscono."
+    },
+    {
+      "type": "p",
+      "text": "La release 9.5.0.0 è datata, sulla stessa pagina, 10 dicembre 2026, il giorno prima di questo articolo. Integra la revisione secondo la tabella B dell'allegato II.2-bis, con gli indici mensili ISTAT adottati dal decreto direttoriale n. 743/2026. Il flusso descritto ha tre passi. Nel computo di progetto le voci si classificano per tipologie omogenee di lavorazioni e il programma riepiloga importi e incidenze, che diventano i pesi dell'indice sintetico. Nei prezzi di contratto si verificano le incidenze dopo l'aggiudicazione: un ribasso uniforme non sposta i pesi, un'offerta a prezzi unitari li ricalcola, e il mese di riferimento è di regola quello del provvedimento di aggiudicazione. Nel SAL si confronta l'indice del periodo con quello di riferimento. È il punto in cui la frase sul «90 per cento dell'importo maturato» va riletta accanto all'articolo 60, come sopra."
+    },
+    {
+      "type": "p",
+      "text": "Il resto del ciclo, nella descrizione di Blumatica, sta in un file: computo di progetto, prezzi di contratto, atti contabili, analisi dei nuovi prezzi riusabili, scelta degli importi soggetti a ribasso secondo il codice o secondo regole da lavori privati, costi della sicurezza a corpo o a misura, anche acquisiti dalla suite di sicurezza cantieri, WBS per il cronoprogramma, categorie e sottocategorie omogenee per le lavorazioni a corpo. Le varianti si fanno modificando il computo associato alla nuova versione dei prezzi, con riallineamento della contabilità già emessa. Le stampe nascono nel file e si esportano in PDF, RTF, DOCX, XLSX e HTML. Dal file si alimentano, in altri programmi della stessa casa, cronoprogramma, piano di manutenzione, capitolato, piani di sicurezza, fascicolo e corrispettivi. La versione 8.0, del 22 gennaio 2024, è indicata come l'adeguamento al D.Lgs. 36/2023, con la possibilità di tenere anche i riferimenti normativi precedenti."
+    },
+    {
+      "type": "h3",
+      "text": "L'IFC è un altro prodotto, il DEI non è nel gratuito"
+    },
+    {
+      "type": "p",
+      "text": "[Blumatica BIM Computo](https://www.blumatica.it/software-computo-metrico-estimativo-da-bim-ifc/) è il programma, distinto, che federa più IFC, mostra proprietà e oggetti non computati, e associa a un filtro più articoli di prezzario: l'esempio in pagina è un filtro sui muri che computa insieme muratura e tinteggiature. Le stampe sono il computo, l'elenco prezzi, la stima, la lista lavorazioni. Il risultato può creare o aggiornare un file Pitagora. I prezzari sono gli stessi di Pitagora. Il prezzo di BIM Computo non è in pagina: c'è un modulo di richiesta. Sui [listini](https://www.blumatica.it/prezzari-listini/) i prezzari DEI della Tipografia del Genio Civile sono disponibili in formato del programma grazie a una partnership, ma la pagina dice che si acquistano presso l'editore e declina la responsabilità per asseverazioni fondate su file non originali. «Gratis» vale per Pitagora e per i prezzari che Blumatica distribuisce, non per ogni banca dati che il programma sa leggere."
+    },
+    {
+      "type": "h2",
+      "id": "euclide-geonetwork",
+      "text": "Euclide: 359 euro in scheda, IFC gratuito, giornale in cloud"
+    },
+    {
+      "type": "p",
+      "text": "La scheda di [Euclide Computo & Contabilità](https://www.geonetwork.it/software/euclide-computo-contabilita), società Geo Network di Sarzana, elenca computi a misura e a corpo, aggiornamento dai prezzari, quadri economici, stime, richieste di offerta, analisi con materiali, semilavorati, spese generali, oneri e utile, poi libretti, stati di avanzamento, certificati, registri e varianti. Il cronoprogramma è un Gantt con zone di cantiere e calendari. La pagina dice il programma aggiornato al codice del 2023, integrato con i moduli di sicurezza cantieri, capitolati e piani di manutenzione, e affiancato a Euclide GDL, piattaforma web per la direzione lavori. Una sezione è dedicata alla revisione prezzi e un'altra alle tipologie omogenee di lavorazioni: la scheda non nomina, nel testo letto, il decreto 743. Non si attribuisce quindi a Euclide il calcolo del SAL secondo quel decreto solo perché la sezione esiste."
+    },
+    {
+      "type": "p",
+      "text": "Il prezzo esposto accanto al nome, l'11 dicembre 2026, è 359 euro. La pagina non precisa in quella riga se l'importo è imponibile o ivato, né che cosa includa l'anno di manutenzione. Le condizioni di licenza pubblicate sulla scheda di Euclide IFC descrivono una licenza per un singolo computer, licenze aggiuntive per l'uso contemporaneo, e una chiave hardware USB; l'assistenza telefonica, via ticket e email è gratuita per chi ha l'ultima versione ed è in regola con il canone di manutenzione annuale, se previsto. Sono condizioni da rileggere in offerta, perché la scheda del computo e la scheda dell'IFC non sono lo stesso documento."
+    },
+    {
+      "type": "p",
+      "text": "[Euclide IFC](https://www.geonetwork.it/software/euclide-ifc/caratteristiche) è gratuito e non modifica il file originale. Apre l'IFC, colora ciò che è computato, seleziona gli elementi simili o per condizioni, scrive le misure come formule sulle proprietà e conserva regole e template. A una nuova versione del modello ricalcola e segnala i collegamenti orfani. L'esportazione porta il computo in Euclide. Le note della versione 2027 dicono che Euclide IFC 2 richiede quella versione del computo, apre anche il formato IFCZIP e, nell'elenco misure, marca con un'icona le righe collegate all'IFC o a Euclide for Revit. L'installazione, nella guida in linea, si lancia da dentro Euclide e pretende che il computo sia già sul PC. La scheda principale aggiunge il recepimento dei criteri ambientali minimi del decreto 24 novembre 2025, in vigore dal 2 febbraio 2026, la classificazione delle lavorazioni per i bonus fiscali e la verifica di congruità dei prezzi secondo il decreto del Ministero della transizione ecologica 75/2022. Anche qui: sono funzioni dichiarate, non una certificazione di un ente terzo letta in questa inchiesta."
+    },
+    {
+      "type": "h2",
+      "id": "regolo-namirial",
+      "text": "Regolo: moduli separati, misure in cantiere, BIM dentro Archicad"
+    },
+    {
+      "type": "p",
+      "text": "Namirial, a Senigallia, descrive Regolo come il foglio di computo per professionisti ed enti: trascinamento delle voci, capitoli, lavori a misura, a corpo e in economia, grafici per corpi d'opera. In contabilità il libretto si confronta con il computo di progetto e, per i corpi d'opera, usa un brogliaccio per le aliquote. Libretto, registro, sommario, SAL, certificato e libretto dei ferri escono in automatico. Il cronoprogramma si genera dal computo e si esporta in DXF, con il confronto fra importi stimati e importi riscontrati. I modelli di capitolato accettano variabili: importi, estremi, durata, voci, soggetti. Le stampe vanno in RTF e PDF; elenco, analisi, computo, libretto e certificato anche in Excel con formule. È prevista la verifica dei criteri ambientali minimi dei decreti 23 giugno 2022 e 24 novembre 2025 per i componenti edilizi e del decreto 5 agosto 2024 per le strade, con scambio dati verso Namirial CAM Building. Un'integrazione con il software Termo esporta il computo degli interventi di riqualificazione."
+    },
+    {
+      "type": "p",
+      "text": "I prezzari regionali, provinciali, comunali, delle Camere di commercio e ANAS si aprono dal menu oppure si scaricano dall'area riservata di chi è in assistenza, in formato della versione 3. Si importano anche DEI e Legislazione Tecnica nel formato proprietario di quegli editori. Una voce si cerca per parola, prezzo o codice, e le voci già usate in un computo o in un libretto si aggiornano da una edizione nuova del prezzario. È la funzione che evita di rifare a mano un elenco quando la regione pubblica la revisione annuale prevista dall'articolo 41."
+    },
+    {
+      "type": "p",
+      "text": "Sul BIM la scheda attuale non promette un visualizzatore IFC autonomo. [Regolo BIM](https://www.edilizianamirial.it/regolo-bim/) è descritto dentro Archicad: il menu Namirial legge geometrie, proprietà, materiali e stratigrafie, e l'elemento selezionato nel modello si ritrova nel computo. Una pagina Namirial sulla progettazione BIM descrive anche il passaggio da un IFC importato in ARCHLine.XP, con il comando di computazione del modello e regole per entità. Sono due flussi documentati dalla stessa casa, non un unico pulsante «apri qualsiasi IFC» come nelle schede di PriMus-IFC, del QTO TeamSystem, di BIM Computo e di Euclide IFC. Per uno studio che già modella in Archicad il legame diretto è un vantaggio. Per uno studio che riceve IFC da Revit o da un altro autore, la domanda da fare in prova è se il file entra senza passare dall'authoring."
+    },
+    {
+      "type": "p",
+      "text": "L'app LibrettoMisure è gratuita per Android e iOS: in cantiere si associano misure e foto alle voci, poi si importano in Regolo. Il negozio ufficiale vende il modulo elenco, computo e analisi insieme alla contabilità, oppure la contabilità solo in coppia con quel modulo, non da sola. L'attivazione in pagina è una protezione software su un PC Windows; la chiave USB è un'opzione a pagamento, da chiedere al commerciale. Non riportiamo gli importi esposti in vetrina: nello stesso riquadro convivono un prezzo pieno e un prezzo barrato, e un articolo non deve fissare una promozione del giorno."
+    },
+    {
+      "type": "h2",
+      "id": "tabella-confronto",
+      "text": "Funzioni a confronto, solo se la scheda le scrive"
+    },
+    {
+      "type": "p",
+      "text": "La tabella riassume ciò che le pagine citate dichiarano. Una cella vuota di senso, scritta «non in pagina», non significa che la funzione manchi: significa che l'11 dicembre 2026 non era nella scheda letta. Chiederla in dimostrazione è parte della scelta, non un difetto automatico del prodotto."
+    },
+    {
+      "type": "table",
+      "caption": "Confronto sulle schede ufficiali consultate l'11 dicembre 2026",
+      "headers": [
+        "Software",
+        "Contabilità pubblica dichiarata",
+        "Percorso IFC documentato",
+        "Prezzari in pagina",
+        "Licenza in pagina"
+      ],
+      "rows": [
+        [
+          "ACCA PriMus",
+          "Libretto, registro, SAL; edizioni P e DCF più strette",
+          "PriMus-IFC nel browser, nel Power Pack",
+          "Banca dati online; regionali in DCF con PriMus-DCF",
+          "Power Pack in abbonamento; prezzo base non in scheda"
+        ],
+        [
+          "TeamSystem CPM",
+          "Libretto, registro, SAL, certificato, economie; cita il d.m. 49/2018",
+          "QTO IFC senza plug-in, misure collegate",
+          "Regionali e camerali; Excel, SIX, XPWE",
+          "Non pubblicato sulle pagine lette"
+        ],
+        [
+          "Blumatica Pitagora",
+          "File unico fino agli atti; revisione SAL in 9.5.0",
+          "Prodotto separato BIM Computo",
+          "Regionali e camerali inclusi; DEI presso l'editore",
+          "Pitagora a prezzo zero; BIM Computo su richiesta"
+        ],
+        [
+          "Euclide",
+          "Libretti, SAL, certificati, registri, varianti",
+          "Euclide IFC gratuito, richiede Euclide installato",
+          "Regionali, provinciali, di settore",
+          "359 euro esposti in scheda"
+        ],
+        [
+          "Namirial Regolo",
+          "Libretto, registro, SAL, certificato, libretto ferri",
+          "Regolo BIM dentro Archicad",
+          "Regionali, provinciali, CCIAA, ANAS, DEI",
+          "Moduli; listino sul negozio, solo Windows"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "verificare-ifc",
+      "text": "Prima di comprare il 5D: che cosa provare su un IFC vero"
+    },
+    {
+      "type": "p",
+      "text": "Il computo dal modello non è il computo metrico estimativo. È una fonte di quantità. L'articolo 31 vuole comunque prezzi di prezzario, quantità parziali ricostruibili e, se la voce manca, l'analisi. Un IFC senza classi, senza materiali e senza un'unità coerente produce un elenco di solidi, non una stima. L'obbligo di modellazione informativa negli appalti, ricostruito nella guida sul [BIM negli appalti pubblici](https://www.mediaedile.it/innovazione/bim-obbligatorio-appalti-2026), aumenta i file che arrivano in studio: non garantisce che quei file siano misurabili."
+    },
+    {
+      "type": "p",
+      "text": "La prova, su un file che il cliente autorizza a usare, dura meno di un acquisto sbagliato. Si apre l'IFC nello strumento di computo, non nel modellatore. Si controlla se servono plug-in, se il browser basta, se il programma di authoring deve essere installato. Si computa una classe sola, per esempio i muri di un piano, con una regola esplicita: lunghezza per altezza al netto dei vuoti, o superficie lorda, e si scrive la regola nel verbale di prova. Si esporta, si modifica il modello, si reimporta e si vede se le righe si aggiornano o se si duplicano. Si chiede l'elenco degli oggetti non computati. Si esporta in XPWE, si riapre con PriMus-DCF o con Pitagora e si verifica che codici, unità e quantità siano ancora quelli di partenza."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Il visualizzatore è nel programma di computo o pretende Revit, Archicad o un altro authoring",
+        "La regola di misura è leggibile e riusabile, non solo un totale sul 3D",
+        "Gli elementi non computati si vedono, e una nuova versione dell'IFC non rompe i collegamenti in silenzio",
+        "Il file che esce si riapre nel software del committente, in XPWE o nel formato che il bando chiede",
+        "Le quantità che non stanno nel modello, scavi a sezione obbligata, oneri, apprestamenti, restano inseribili a mano"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Un caso di lavoro, non un cantiere reale. Uno studio riceve l'IFC architettonico di un ampliamento e deve consegnare il computo estimativo alla stazione appaltante, più un file apribile dal rup che usa PriMus. Se la prova fallisce al passaggio XPWE, lo studio non ha un problema di modellazione: ha un problema di consegna. In quel caso PriMus, o un programma che la scheda dice capace di scrivere XPWE, è la scelta del formato, anche se il takeoff IFC piace di più altrove. Se invece il modello nasce e resta in Archicad nello stesso studio, Regolo BIM è il percorso che Namirial documenta senza cambio di software. Se l'impresa deve tenere preventivo, acquisti e SAL sulla stessa commessa, la scheda da aprire è quella di TeamSystem, e la prova include il rapportino mobile, non solo l'IFC."
+    },
+    {
+      "type": "h2",
+      "id": "prezzari-formati",
+      "text": "Prezzari regionali e formati: la voce giusta è un'edizione, non un nome"
+    },
+    {
+      "type": "p",
+      "text": "L'articolo 41 non chiede «un prezzario italiano». Chiede il prezzario aggiornato della regione o della provincia autonoma territorialmente competente, alla data di approvazione del progetto, salvo autorizzazione del Ministero a usarne un altro. Due studi nello stesso comune, su due opere in due regioni, non condividono l'elenco. Una voce copiata dal prezzario della regione vicina può servire come indizio in un'analisi, non come prezzo unitario al posto del prezzario competente. Il programma deve quindi mostrare edizione, anno e territorio della voce, e deve poter aggiornare le voci già inserite quando esce la nuova edizione. Regolo lo descrive in modo esplicito. Gli altri dichiarano l'accesso alle banche dati e il trascinamento nel computo: in prova si verifica che l'aggiornamento non sovrascriva una analisi prezzi scritta a mano."
+    },
+    {
+      "type": "p",
+      "text": "I formati non sono un dettaglio da informatici. L'XPWE è, nella definizione di ACCA, il formato libero di PriMus, ed è il formato che Blumatica indica per la compatibilità e che la brochure TeamSystem include tra gli import. Il DCF è il formato in cui ACCA pubblica i prezzari regionali da leggere con PriMus-DCF. Il SIX compare nell'import TeamSystem. L'Excel con formule è l'uscita che Regolo documenta per elenco, analisi, computo, libretto e certificato. Nessuna di queste sigle, da sola, prova che due file siano identici: le specifiche XPWE sono pubbliche secondo ACCA, ma un'importazione può perdere immagini, WBS o categorie. Il collaudo è un file di andata e ritorno, conservato insieme all'offerta del software."
+    },
+    {
+      "type": "p",
+      "text": "I prezzari degli editori privati restano fuori dal «tutto incluso». DEI è nominato da Blumatica come acquisto presso la Tipografia del Genio Civile e da Regolo come import del formato proprietario. Non risulta, nelle schede ACCA lette per questo articolo, un'affermazione equivalente sul DEI dentro la banca dati gratuita: non si deduce il contrario, semplicemente non si scrive. Per un computo privato il listino dell'impresa può bastare. Per un'opera pubblica la fonte è quella dell'articolo 41, e il listino interno dell'impresa non la sostituisce."
+    },
+    {
+      "type": "h2",
+      "id": "modelli-licenza",
+      "text": "Licenze: gratuito, 359 euro, moduli, abbonamento, prezzo non pubblicato"
+    },
+    {
+      "type": "p",
+      "text": "Cinque modelli, cinque schede. Pitagora è a prezzo zero, a tempo indeterminato, per le funzioni di computo e contabilità descritte; BIM Computo si chiede a parte. Euclide espone 359 euro sulla scheda del computo, con Euclide IFC gratuito a condizione che Euclide sia installato, e con una chiave hardware descritta nelle condizioni della scheda IFC. Regolo si compra a moduli, la contabilità non si compra da sola, il sistema è Windows, la protezione ordinaria è software su un posto, la chiave USB è opzione. PriMus separa l'edizione completa, l'edizione preventivi e il freeware DCF, e mette analisi prezzi e IFC nel Power Pack in abbonamento, con i mesi iniziali inclusi. TeamSystem non pubblica, sulle pagine lette, né un canone né una licenza perpetua."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Se il listino non c'è, si chiede un'offerta scritta con posti, durata, chiavi e moduli IFC, e non si riempie il buco con il prezzo di un rivenditore",
+        "Il gratuito si legge fino in fondo: quali prezzari, quale IFC, quale aggiornamento normativo sono dentro e quali no",
+        "L'abbonamento si legge sulla scadenza: quattro mesi di Power Pack inclusi non sono la licenza perpetua del motore di computo",
+        "Il modulo contabilità si compra solo se si firmano libretto e SAL; per i soli preventivi privati l'edizione stretta basta, se la scheda la prevede",
+        "Posto singolo, chiave USB e seconda copia senza chiave cambiano il costo di uno studio con due rilevatori, anche quando il prezzo base è basso"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Un secondo caso di lavoro, di nuovo senza un committente reale. Uno studio di tre persone fa computi per ristrutturazioni private e, due volte l'anno, la contabilità di un lavoro pubblico sotto soglia. Il preventivo privato non ha bisogno del registro di contabilità. Il lavoro pubblico sì, e dal 27 aprile 2026 le procedure nuove portano con sé gli indici per tipologie omogenee. Pitagora copre entrambi i piani a prezzo di licenza zero, con la release del 10 dicembre che nomina il decreto 743, e sposta il costo sull'IFC solo se i modelli arrivano. Euclide copre il ciclo a 359 euro esposti, con l'IFC gratuito e il giornale lavori su GDL, e lascia da verificare in offerta che cosa il canone di manutenzione aggiunga. PriMus-P copre il preventivo; la contabilità pubblica, nella tabella che ACCA rimanda al confronto fra edizioni, sta nell'edizione completa, e l'IFC sta nel Power Pack. Pagare l'edizione completa per due SAL l'anno può essere razionale se i file in arrivo sono XPWE, e irrazionale se non lo sono. Il conto si fa sull'offerta, non su questa pagina."
+    },
+    {
+      "type": "h2",
+      "id": "come-scegliere",
+      "text": "Come scegliere fra studio, impresa e stazione appaltante"
+    },
+    {
+      "type": "p",
+      "text": "Lo studio che consegna il progetto esecutivo ha bisogno del computo estimativo, dell'elenco prezzi, delle analisi e del quadro economico, più del file che la stazione appaltante riesce ad aprire. La direzione lavori ha bisogno degli atti, del confronto fra quanto stimato e quanto misurato, e di una revisione prezzi che si possa ricostruire con gli indici ISTAT del decreto 743, non con un indice generico incollato in un foglio. L'impresa ha bisogno del preventivo di commessa, dei ribassi, degli oneri di sicurezza e, se gestisce il cantiere in proprio, di rapportini che tornino nel gestionale. Sono tre documenti. Un programma può farli tutti, come le cinque schede promettono in misura diversa, ma la prova va fatta sul documento che quella organizzazione firma davvero."
+    },
+    {
+      "type": "p",
+      "text": "La stazione appaltante che riceve i file ha un interesse simmetrico. Se chiede l'XPWE, sta chiedendo il formato che ACCA pubblica come libero e che almeno Blumatica e TeamSystem dichiarano di trattare. Se chiede l'IFC, deve dire nel capitolato informativo quali quantità il modello è tenuto a contenere, altrimenti il 5D misura il vuoto. Il capitolato informativo non si scrive in questa guida: si ricorda solo che il software di computo non ripara un modello senza proprietà. La [classifica dei modellatori](https://www.mediaedile.it/innovazione/top-10-software-bim-edilizia) serve a chi produce l'IFC; questa serve a chi lo deve prezzare."
+    },
+    {
+      "type": "p",
+      "text": "Tre controlli, prima dell'ordine. Si fa redigere l'elenco dei modelli di stampa della contabilità e si confronta un SAL di prova con l'articolo 60 e con l'allegato II.2-bis, non con la dicitura «norme vigenti». Si annota l'edizione del prezzario regionale usata in prova e la data di approvazione del progetto a cui dovrebbe riferirsi. Si conserva il file di andata e ritorno nel formato del committente. Chi non può fare queste tre cose non ha ancora un confronto: ha un depliant."
+    },
+    {
+      "type": "h2",
+      "id": "conclusione",
+      "text": "Conclusione: il migliore è quello che firma il documento giusto"
+    },
+    {
+      "type": "p",
+      "text": "PriMus resta in cima perché la scheda copre il ciclo, pubblica un formato di scambio che gli altri nominano, offre un freeware per leggere listini e computi e un percorso IFC nel browser, pur senza un prezzo base in pagina e con due cifre diverse per la stessa banca dati. TeamSystem CPM, erede di STR Vision, è la piattaforma da commessa: QTO collegato, contabilità, prezzari, certificazione IFC dichiarata, listino assente e un richiamo ancora aperto al decreto del 2018. Pitagora è la licenza a zero con la release più esplicita sul decreto 743, e con l'IFC spostato su un prodotto distinto. Euclide è il ciclo completo con 359 euro esposti, IFC gratuito e giornale lavori in cloud. Regolo è il computo modulare, i prezzari fino all'ANAS, le misure sul telefono e il BIM dentro Archicad."
+    },
+    {
+      "type": "p",
+      "text": "Nessuno di questi cinque «vince» un appalto al posto di chi lo usa. L'articolo 31 e l'articolo 41 restano a carico del progettista, l'articolo 60 a carico della stazione appaltante e dell'esecutore che deve leggere il SAL. Il software che vale l'acquisto, l'11 dicembre 2026, è quello che supera la prova sul file vero: prezzario dell'anno e del territorio, regola IFC rileggibile, stampa contabile confrontabile con il codice, formato che l'altra parte apre. Il resto è un listino, e il listino si chiede al produttore."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Qual è il miglior software per il computo metrico nel 2026?",
+      "a": "Dipende dal documento da firmare. In questo confronto PriMus è il più completo sul ciclo e sul formato XPWE, TeamSystem CPM è la piattaforma da commessa erede di STR Vision, Pitagora è il computo e la contabilità a prezzo di licenza zero, Euclide espone 359 euro con un IFC gratuito, Regolo lavora a moduli e dentro Archicad. Non è una quota di mercato."
+    },
+    {
+      "q": "PriMus, Pitagora e gli altri aprono lo stesso file?",
+      "a": "ACCA definisce l'XPWE come formato libero di PriMus e dice di aprire XPWE e PWE. Blumatica indica l'XPWE come formato di compatibilità. La brochure TeamSystem include l'XPWE tra gli import. L'identità del file si verifica con un andata e ritorno: codici, unità e quantità devono restare quelli di partenza. Il DCF è il formato in cui ACCA pubblica i prezzari da leggere con PriMus-DCF."
+    },
+    {
+      "q": "Il computo estratto dall'IFC sostituisce il computo metrico estimativo?",
+      "a": "No. L'IFC è una fonte di quantità. L'allegato I.7, articolo 31, del D.Lgs. 36/2023 chiede prezzi di prezzario, quantità parziali ricostruibili dagli elaborati e, per le voci mancanti, l'analisi. Scavi, oneri e apprestamenti che non sono nel modello si inseriscono a mano. Un modello senza proprietà misurabili non diventa una stima solo perché il software lo apre."
+    },
+    {
+      "q": "Quale prezzario regionale bisogna usare?",
+      "a": "L'articolo 41, comma 13, del codice rimanda ai prezzari aggiornati annualmente dalla regione o dalla provincia autonoma territorialmente competente, alla data di approvazione del progetto, salvo autorizzazione del MIT a usarne un altro. In mancanza si usano listini ufficiali o della camera di commercio locale e, in ultimo, i prezzi di mercato nel luogo dei lavori. Il prezzario della regione dello studio non segue l'opera in un'altra regione."
+    },
+    {
+      "q": "Quanto costano questi software?",
+      "a": "Sulle schede lette l'11 dicembre 2026 Pitagora è a prezzo zero, Euclide espone 359 euro, PriMus non pubblica il prezzo base e descrive il Power Pack in abbonamento, TeamSystem non pubblica un listino, Regolo vende moduli sul proprio negozio con un prezzo pieno e uno promozionale. Gli importi assenti non sono stati stimati: si chiedono in offerta scritta, con posti, chiavi e moduli IFC."
+    },
+    {
+      "q": "La revisione prezzi del 3 per cento si calcola da sola nel SAL?",
+      "a": "L'articolo 60 del codice, dopo il D.Lgs. 209/2024, attiva la clausola dei lavori oltre il 3 per cento e riconosce il 90 per cento dell'eccedenza sulle prestazioni da eseguire. Gli indici delle tipologie omogenee sono quelli del decreto direttoriale MIT n. 743 del 30 marzo 2026, pubblicato il 27 aprile 2026. Pitagora 9.5 descrive un calcolo sull'importo maturato nel periodo: va riconciliato con il testo e con il contratto, non copiato dalla nota di release."
+    }
+  ],
+  "noInfographic": true,
+  "coverCaption": "Grafica originale della redazione: computo metrico, modello e cinque software a confronto. Non è una schermata dei programmi né un listino.",
+  "coverAlt": "Grafica de Il Media Edile con il titolo sul computo metrico 2026, un foglio di misurazioni stilizzato e un volume architettonico, per il confronto tra cinque software di preventivi e contabilità di cantiere",
+  "socialImage": {
+    "src": "/images/top-5-software-computo-metrico-2026-og.webp",
+    "width": 1200,
+    "height": 630
+  }
+}

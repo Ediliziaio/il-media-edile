@@ -103,7 +103,7 @@
       "permanent": true
     },
     {
-      "source": "/tag/:legacyTag(BIM|IFC|appalti pubblici|appalti%20pubblici|appalti-pubblici|automazione|bim|codice|codice appalti|codice%20appalti|codice-appalti|digitalizzazione|digitalizzazione cantieri|digitalizzazione%20cantieri|digitalizzazione-cantieri|domotica|ifc|innovazione|progettazione|risparmio energetico|risparmio%20energetico|risparmio-energetico|smart|smart home|smart%20home|smart-home|software edilizia|software%20edilizia|software-edilizia)",
+      "source": "/tag/:legacyTag(BIM|IFC|appalti pubblici|appalti%20pubblici|appalti-pubblici|automazione|bim|codice|codice appalti|codice%20appalti|codice-appalti|computo metrico|computo%20metrico|computo-metrico|contabilit%C3%A0%20lavori|contabilita-lavori|contabilità lavori|digitalizzazione|digitalizzazione cantieri|digitalizzazione%20cantieri|digitalizzazione-cantieri|domotica|ifc|innovazione|prezzari|progettazione|risparmio energetico|risparmio%20energetico|risparmio-energetico|smart|smart home|smart%20home|smart-home|software edilizia|software%20edilizia|software-edilizia)",
       "destination": "/innovazione",
       "permanent": true
     },

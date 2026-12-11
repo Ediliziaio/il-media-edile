@@ -2,7 +2,7 @@
 
 > Prodotti e marchi dell'edilizia italiana: classifiche redazionali dei produttori e dei prodotti,
 > con criteri di valutazione dichiarati, tabelle comparative e dataset scaricabili in CSV
-> (licenza CC BY 4.0). 20 classifiche, 150 produttori e prodotti valutati.
+> (licenza CC BY 4.0). 21 classifiche, 155 produttori e prodotti valutati.
 
 Nessuna posizione in classifica e' acquistabile. Metodo pubblicato in /chi-siamo.
 Editore: Domus Group S.r.l. - P.IVA 13132010961. Contatti: redazione@mediaedile.it
@@ -57,6 +57,7 @@ https://www.mediaedile.it/impianti
 ## Innovazione e BIM
 https://www.mediaedile.it/innovazione
 
+- [Software per computo metrico 2026: i 5 migliori per imprese e studi](https://www.mediaedile.it/innovazione/top-5-software-computo-metrico-2026): Confronto dell'11 dicembre 2026 tra ACCA PriMus, TeamSystem Construction Project Management (già STR Vision CPM), Blumatica Pitagora, Euclide Computo & Contabilità e Namirial Regolo. Funzioni dichiarate, lettura IFC, prezzari regionali e modelli di licenza. I prezzi non pubblicati dai produttori non sono stimati.
 - [I 5 migliori sistemi di domotica per la casa: classifica e confronto 2026](https://www.mediaedile.it/innovazione/top-5-sistemi-domotica-casa): I migliori sistemi di domotica per la casa disponibili in Italia sono BTicino MyHome, Vimar By-me Plus, ABB-free@home, Gewiss e il sistema Wiser di Schneider Electric. Si tratta di piattaforme cablate o ibride, professionali e affidabili, che gestiscono luci, tapparelle, clima, sicurezza ed energia da un'unica app. Il costo per un appartamento di 100 mq varia indicativamente da 3.000 a 10.000 euro in base alle funzioni.
 - [Migliori software BIM per l'edilizia: la top 10 per progettisti e imprese nel 2026](https://www.mediaedile.it/innovazione/top-10-software-bim-edilizia): I migliori software BIM per l'edilizia nel 2026 sono Autodesk Revit, Graphisoft Archicad, ACCA Edificius, Allplan, Vectorworks Architect, Tekla Structures, BricsCAD BIM, EdiLus, Autodesk Navisworks e Solibri. Revit resta lo standard più diffuso a livello internazionale, Archicad è apprezzato per l'usabilità architettonica, Edificius ed EdiLus dominano nel mercato italiano per pratiche edilizie e computi integrati, mentre Tekla è il riferimento per le strutture.
 - [BIM obbligatorio negli appalti pubblici: cosa devono sapere le imprese](https://www.mediaedile.it/innovazione/bim-obbligatorio-appalti-2026): Il BIM obbligatorio negli appalti pubblici è previsto dal Codice dei contratti pubblici con un percorso progressivo per soglie di importo: le stazioni appaltanti devono richiedere i metodi e gli strumenti della modellazione digitale per le nuove opere e per le opere di ristrutturazione al di sopra delle soglie fissate dai decreti attuativi, con estensione graduale nel tempo. Per imprese e professionisti significa investire in software, figure specializzate (BIM manager, BIM coordinator, BIM specialist) e procedure di gestione informativa certificabili.

@@ -58,6 +58,25 @@ export const brands: Brand[] = [
     ]
   },
   {
+    "nome": "ACCA PriMus",
+    "url": "https://www.acca.it/software-computo-metrico-contabilita-lavori",
+    "sezioni": [
+      "Innovazione e BIM"
+    ],
+    "bestRank": 1,
+    "voci": [
+      {
+        "rank": 1,
+        "titolo": "Software per computo metrico 2026: i 5 migliori per imprese e studi",
+        "slug": "top-5-software-computo-metrico-2026",
+        "sectionSlug": "innovazione",
+        "sezione": "Innovazione e BIM",
+        "classifica": "Cinque software per computo metrico e contabilità di cantiere",
+        "descrizione": "Sulla scheda consultata l'11 dicembre 2026 ACCA descrive PriMus per computo, prezzari, capitolati, cronoprogramma, direzione lavori e contabilità di opere pubbliche e private. Il computo si collega a DXF e DWG e a modelli IFC. PriMus-IFC, nel Power Pack, lavora nel browser dentro usBIM: apre l'IFC o una federazione di modelli, associa le entità alle voci e ricalcola se il modello cambia. L'interscambio dichiarato è il formato XPWE, con specifiche libere. Le edizioni sono tre: PriMus completo, PriMus-P per stima e preventivi, PriMus-DCF gratuito per listini e computi. La banca dati in pagina è indicata in «oltre 8 milioni» di voci. Un prezzo in euro non è pubblicato sulla scheda: il Power Pack è un abbonamento annuale, incluso quattro mesi all'acquisto e dodici mesi con l'aggiornamento."
+      }
+    ]
+  },
+  {
     "nome": "Allplan",
     "url": "https://www.allplan.com",
     "sezioni": [
@@ -282,6 +301,25 @@ export const brands: Brand[] = [
         "sezione": "Materiali e Prodotti",
         "classifica": "La classifica completa: i 5 migliori produttori di parquet in Italia",
         "descrizione": "Azienda veneta con sede a Villa del Conte, Berti è sinonimo di parquet artigianale e di intarsio: accanto alle collezioni di prefinito produce pavimenti su disegno, spina e quadrotte per ambienti di rappresentanza, hotel e residenze storiche. La capacità di personalizzazione è tra le più alte del settore, con essenze pregiate e lavorazioni su misura. È il marchio che la committenza di pregio e il mondo dell'hôtellerie conoscono bene, con un posizionamento medio-alto e premium."
+      }
+    ]
+  },
+  {
+    "nome": "Blumatica Pitagora",
+    "url": "https://www.blumatica.it/software-gratuito-computo-metrico-e-contabilita-lavori/",
+    "sezioni": [
+      "Innovazione e BIM"
+    ],
+    "bestRank": 3,
+    "voci": [
+      {
+        "rank": 3,
+        "titolo": "Software per computo metrico 2026: i 5 migliori per imprese e studi",
+        "slug": "top-5-software-computo-metrico-2026",
+        "sectionSlug": "innovazione",
+        "sezione": "Innovazione e BIM",
+        "classifica": "Cinque software per computo metrico e contabilità di cantiere",
+        "descrizione": "Pitagora è descritto come software completo e gratuito a tempo indeterminato, con prezzari regionali e camerali inclusi e compatibilità XPWE. La versione 9.5.0, in pagina come rilasciata il 10 dicembre 2026, calcola la revisione in sede di stato di avanzamento con gli indici adottati dal decreto direttoriale MIT n. 743/2026 e con la tabella B dell'allegato II.2-bis. Un unico file copre computo di progetto, prezzi di contratto, libretto, varianti e stampe in PDF, RTF, DOCX, XLSX e HTML. Il computo da IFC sta in un prodotto distinto, Blumatica BIM Computo, che federa più file e può creare o aggiornare un file Pitagora. I prezzari DEI, sulla stessa sezione listini, si acquistano presso l'editore e si importano in formato dedicato."
       }
     ]
   },
@@ -757,6 +795,25 @@ export const brands: Brand[] = [
         "sezione": "Materiali e Prodotti",
         "classifica": "La classifica completa dei produttori di ceramica italiani",
         "descrizione": "Gruppo di Solignano (Parma) con marchi come Emilceramica, Ergon, Provenza e Viva, presente in decine di Paesi. Emilgroup coniuga flessibilità produttiva e forte identità stilistica: le collezioni effetto legno, pietra e cemento sono tra le più riconoscibili del mercato. L'azienda ha investito negli anni in tecnologie di decorazione digitale e in capacità di servizio per il canale progettuale e la grande distribuzione specializzata."
+      }
+    ]
+  },
+  {
+    "nome": "Euclide Computo & Contabilità",
+    "url": "https://www.geonetwork.it/software/euclide-computo-contabilita",
+    "sezioni": [
+      "Innovazione e BIM"
+    ],
+    "bestRank": 4,
+    "voci": [
+      {
+        "rank": 4,
+        "titolo": "Software per computo metrico 2026: i 5 migliori per imprese e studi",
+        "slug": "top-5-software-computo-metrico-2026",
+        "sectionSlug": "innovazione",
+        "sezione": "Innovazione e BIM",
+        "classifica": "Cinque software per computo metrico e contabilità di cantiere",
+        "descrizione": "Geo Network descrive Euclide come il gestore di computi, analisi prezzi, quadri economici, cronoprogramma, varianti e contabilità, aggiornato al D.Lgs. 36/2023. Sulla scheda dell'11 dicembre 2026 il prezzo esposto è 359 euro. Euclide IFC, applicativo gratuito da installare su un PC dove Euclide è già presente, collega le entità alle voci, ricalcola le misure a ogni revisione del modello e, nella versione 2, richiede Euclide 2027. Sono documentati anche Euclide for Revit e la piattaforma web Euclide GDL per il giornale dei lavori. La scheda dichiara i CAM del decreto 24 novembre 2025, in vigore dal 2 febbraio 2026, funzioni per i bonus fiscali e la congruità secondo il decreto MITE 75/2022."
       }
     ]
   },
@@ -1491,6 +1548,25 @@ export const brands: Brand[] = [
     ]
   },
   {
+    "nome": "Namirial Regolo",
+    "url": "https://www.edilizianamirial.it/software-computo-metrico-contabilita-lavori-regolo/",
+    "sezioni": [
+      "Innovazione e BIM"
+    ],
+    "bestRank": 5,
+    "voci": [
+      {
+        "rank": 5,
+        "titolo": "Software per computo metrico 2026: i 5 migliori per imprese e studi",
+        "slug": "top-5-software-computo-metrico-2026",
+        "sectionSlug": "innovazione",
+        "sezione": "Innovazione e BIM",
+        "classifica": "Cinque software per computo metrico e contabilità di cantiere",
+        "descrizione": "Regolo copre elenco prezzi, computo, analisi, cronoprogramma e la contabilità pubblica a misura, a corpo e in economia, con libretto, registro, sommario, stato di avanzamento, certificato di pagamento e libretto dei ferri. Gli elenchi regionali, provinciali, comunali, delle Camere di commercio e ANAS sono nel programma e, per chi è in assistenza, nell'area riservata. Si importano i prezzari DEI e Legislazione Tecnica nel formato proprietario. Il BIM sulla scheda attuale è Regolo BIM dentro Archicad. L'app LibrettoMisure, gratuita per Android e iOS, riporta le misure dal cantiere. La licenza è modulare e, sul negozio ufficiale, solo Windows, con protezione software su un PC. Il prezzo del kit va letto il giorno dell'acquisto: in vetrina convivono un listino e un importo promozionale."
+      }
+    ]
+  },
+  {
     "nome": "New Holland (gamma compatta)",
     "url": "https://www.newholland.com",
     "sezioni": [
@@ -2046,6 +2122,25 @@ export const brands: Brand[] = [
         "sezione": "Impianti ed Efficienza",
         "classifica": "La classifica completa delle migliori pompe di calore",
         "descrizione": "Azienda tedesca con decenni di esperienza nel riscaldamento elettrico e nelle pompe di calore. La gamma comprende monoblocco ad alta efficienza e modelli ad alta temperatura per radiatori, con un approccio ingegneristico molto curato. Stiebel Eltron è apprezzata per la robustezza e la qualità del supporto tecnico, con un posizionamento premium coerente con la produzione europea."
+      }
+    ]
+  },
+  {
+    "nome": "TeamSystem Construction Project Management",
+    "url": "https://cpm.teamsystemconstruction.com/",
+    "sezioni": [
+      "Innovazione e BIM"
+    ],
+    "bestRank": 2,
+    "voci": [
+      {
+        "rank": 2,
+        "titolo": "Software per computo metrico 2026: i 5 migliori per imprese e studi",
+        "slug": "top-5-software-computo-metrico-2026",
+        "sectionSlug": "innovazione",
+        "sezione": "Innovazione e BIM",
+        "classifica": "Cinque software per computo metrico e contabilità di cantiere",
+        "descrizione": "TeamSystem presenta la piattaforma come l'evoluzione di STR Vision CPM e di Alyante Costruzioni. Il modulo QTO importa IFC architettonici, strutturali e impiantistici, li naviga senza plug-in e tiene l'articolo di computo legato agli oggetti, così il preventivo si aggiorna se il modello cambia. La pagina di contabilità elenca libretto delle misure, registro, stato di avanzamento, sommario, certificato di pagamento e libretto dei ferri, e cita ancora il decreto del Ministero delle infrastrutture 7 marzo 2018, n. 49. I prezzari regionali e camerali si trascinano nel preventivo; la brochure ufficiale aggiunge l'import da Excel, SIX e XPWE. Sul sito CPM l'azienda dichiara la certificazione IFC di buildingSMART International. Un listino pubblico non risulta sulle pagine lette."
       }
     ]
   },
