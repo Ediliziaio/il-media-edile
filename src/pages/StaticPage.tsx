@@ -49,7 +49,7 @@ const content: Record<Props['page'], { body: ReactElement }> = {
           </li>
           <li>
             <strong>Correzioni.</strong> Se rilevi un errore o un dato non aggiornato, scrivici a{' '}
-            <strong>redazione@mediaedile.it</strong>: verifichiamo e, se la segnalazione è fondata, correggiamo
+            <a className="font-semibold underline" href="mailto:redazione@mediaedile.it">redazione@mediaedile.it</a>: verifichiamo e, se la segnalazione è fondata, correggiamo
             indicando l&apos;intervento.
           </li>
         </ul>
@@ -76,7 +76,7 @@ const content: Record<Props['page'], { body: ReactElement }> = {
         <p>
           Manteniamo una separazione netta tra contenuto redazionale e spazi pubblicitari: gli eventuali spazi a
           pagamento sono sempre identificati come tali e non influenzano la selezione né l&apos;ordine dei contenuti.
-          Per informazioni commerciali: <strong>advertising@mediaedile.it</strong>.
+          Per informazioni commerciali: <a className="font-semibold underline" href="mailto:advertising@mediaedile.it">advertising@mediaedile.it</a>.
         </p>
 
         <h2>Editore</h2>
@@ -100,7 +100,7 @@ const content: Record<Props['page'], { body: ReactElement }> = {
         <h2>Redazione</h2>
         <p>
           Per comunicati stampa, segnalazioni, correzioni e proposte di collaborazione:{' '}
-          <strong>redazione@mediaedile.it</strong>
+          <a className="font-semibold underline" href="mailto:redazione@mediaedile.it">redazione@mediaedile.it</a>
         </p>
         <p>
           Se segnali un errore in un articolo, indicaci l&apos;URL della pagina e il dato che ritieni sbagliato:
@@ -111,13 +111,13 @@ const content: Record<Props['page'], { body: ReactElement }> = {
         <p>
           Il Media Edile offre spazi pubblicitari in formati IAB standard: leaderboard 728×90, billboard 970×250,
           medium rectangle 300×250, half page 300×600 e posizioni in-feed native. Per il media kit e le tariffe:{' '}
-          <strong>advertising@mediaedile.it</strong>
+          <a className="font-semibold underline" href="mailto:advertising@mediaedile.it">advertising@mediaedile.it</a>
         </p>
 
         <h2>Ufficio stampa e partnership</h2>
         <p>
           Aziende e associazioni di categoria interessate a partnership editoriali possono scrivere a{' '}
-          <strong>partnership@mediaedile.it</strong>
+          <a className="font-semibold underline" href="mailto:partnership@mediaedile.it">partnership@mediaedile.it</a>
         </p>
 
         <h2>Dati dell&apos;editore</h2>

@@ -270,6 +270,40 @@
     return config && !scopeReason() ? w.location.pathname : '';
   }
 
+  // Reuse the GTM-managed destination and the same consent and page boundary.
+  // Never copy form values, message payloads, query strings or link targets.
+  var lastAction = Object.create(null);
+  function measure(name, channel) {
+    try {
+      if (!isTrackable() || fatalConflict || !requested ||
+          (status !== 'loading' && status !== 'loaded') || !Array.isArray(w.dataLayer)) return;
+      var context = getPageContext();
+      if (!context.page_location) return;
+      var key = name + ':' + channel;
+      var now = Date.now();
+      if (now - (lastAction[key] || 0) < (name === 'contact_click' ? 1000 : 5000)) return;
+      lastAction[key] = now;
+      context.send_to = config.measurementId;
+      context.contact_method = channel;
+      (function () { w.dataLayer.push(arguments); })('event', name, context);
+    } catch (_) { /* Measurement must never interrupt a submission. */ }
+  }
+
+  w.addEventListener('click', function (e) {
+    if (!e.isTrusted || !isTrackable()) return;
+    var link = e.target && e.target.closest && e.target.closest('a[href]');
+    if (!link || link.closest('[data-share]')) return;
+    var url;
+    try { url = new URL(link.href); } catch (_) { return; }
+    if (url.protocol === 'tel:') measure('contact_click', 'phone');
+    if (url.protocol === 'mailto:' && !url.search && /^[^?@]+@[^?@]+$/.test(url.pathname))
+      measure('contact_click', 'email');
+    if (url.protocol === 'https:' && ((url.hostname === 'wa.me' && /^\/\d+\/?$/.test(url.pathname)) ||
+        (url.hostname === 'api.whatsapp.com' && url.searchParams.has('phone'))))
+      measure('contact_click', 'whatsapp');
+  }, true);
+  w.addEventListener('eic:newsletter-accepted', function () { measure('newsletter_signup', 'newsletter'); });
+
   var api = Object.freeze({ version: 1, configure: configure, updateConsent: updateConsent, subscribeConsent: subscribeConsent, getState: getState, getPageContext: getPageContext, isTrackable: isTrackable, safePath: safePath });
   Object.defineProperty(w, KEY, { value: api });
   w.EICAnalytics = api;

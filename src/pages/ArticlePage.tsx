@@ -119,6 +119,11 @@ export default function ArticlePage() {
               </nav>
             )}
 
+            {article.slug === "top-10-imprese-costruzione-italiane" && (<aside className="my-7 border-l-4 border-current pl-5 py-2" aria-labelledby="esempio-operativo">
+              <h2 id="esempio-operativo" className="text-2xl font-bold leading-tight">Come confrontare due imprese senza confondere ricavi e ordini</h2>
+              <p className="my-4 leading-relaxed">Esempio ipotetico in milioni di euro. Il gruppo A dichiara 900 di ricavi consolidati, di cui 360 in Italia. Il gruppo B dichiara 600, di cui 480 in Italia. A è più grande per ricavi complessivi, mentre B ha realizzato 120 milioni in più sul mercato italiano.</p><p className="my-4 leading-relaxed">Per verificare una posizione annota esercizio, bilancio consolidato o individuale e ripartizione geografica. Se manca il dato italiano, lascialo vuoto. Il valore degli ordini ancora da eseguire va in una colonna distinta.</p>
+              <a className="font-semibold underline underline-offset-4" href="/mercato/classifiche-imprese-costruzioni-leggere-dati">Leggi i criteri per confrontare i bilanci</a>
+            </aside>)}
             {/* Download CSV della classifica */}
             {ranking && (
               <div className="mt-6 flex items-center gap-3 border border-dashed border-[#0e9447]/50 bg-[#f2faf5] rounded-xl px-4 py-3">
