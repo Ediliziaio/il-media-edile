@@ -46,6 +46,7 @@ for a in articles:
 # pagine di servizio (bassa priorita, freschezza rara)
 urls += [("/newsletter", latest_all, "0.5", "monthly"),
          ("/chi-siamo", "2026-07-21", "0.4", "yearly"),
+         ("/diventa-autore", "2026-12-16", "0.5", "monthly"),
          ("/contatti", "2026-07-21", "0.4", "yearly"),
          ("/privacy", "2026-07-21", "0.2", "yearly"),
          ("/cookie-policy", "2026-07-21", "0.2", "yearly")]

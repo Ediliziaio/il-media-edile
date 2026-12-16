@@ -132,6 +132,26 @@ export function newsletterSeo(): SeoOptions {
   }
 }
 
+/** Candidature degli autori. */
+export function diventaAutoreSeo(): SeoOptions {
+  const url = `${SITE_URL}/diventa-autore`
+  return {
+    title: `Diventa autore — ${SITE_NAME}`,
+    description: "Prodotti, marchi e tecnologie per costruire: Il Media Edile accoglie nuovi autori indipendenti. Invia la candidatura e la tua idea di articolo.",
+    canonical: url,
+    jsonLd: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+          { '@type': 'ListItem', position: 2, name: 'Diventa autore', item: url },
+        ],
+      },
+    ],
+  }
+}
+
 /** Shell della pagina di ricerca: la query è client-side. */
 export function searchSeo(): SeoOptions {
   return {
@@ -364,6 +384,7 @@ export function getSeoForPath(path: string): SeoOptions | null {
   }
   if (p === '/dati') return datiSeo()
   if (p === '/newsletter') return newsletterSeo()
+  if (p === '/diventa-autore') return diventaAutoreSeo()
   if (p === '/cerca') return searchSeo()
   const staticId = p.slice(1) as StaticPageId
   if (staticId in STATIC_PAGES) return staticPageSeo(staticId)
@@ -483,6 +504,7 @@ export function getAllPrerenderPaths(): string[] {
     '/newsletter',
     '/cerca',
     '/chi-siamo',
+    '/diventa-autore',
     '/contatti',
     '/privacy',
     '/cookie-policy',

@@ -11,6 +11,7 @@ import ClassifichePage from '@/pages/ClassifichePage'
 import SearchPage from '@/pages/SearchPage'
 import StaticPage from '@/pages/StaticPage'
 import NewsletterPage from '@/pages/NewsletterPage'
+import DiventaAutorePage from '@/pages/DiventaAutorePage'
 import NotFound from '@/pages/NotFound'
 import { PartnerDirectoryPage, PartnerProfilePage } from '@/pages/PartnerPages'
 
@@ -39,6 +40,7 @@ export default function App() {
           <Route path="/dati" element={<DatiPage />} />
           <Route path="/newsletter" element={<NewsletterPage />} />
           <Route path="/chi-siamo" element={<StaticPage page="chi-siamo" />} />
+          <Route path="/diventa-autore" element={<DiventaAutorePage />} />
           <Route path="/contatti" element={<StaticPage page="contatti" />} />
           <Route path="/privacy" element={<StaticPage page="privacy" />} />
           <Route path="/cookie-policy" element={<StaticPage page="cookie-policy" />} />

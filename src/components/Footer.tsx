@@ -43,6 +43,7 @@ export function Footer() {
             <li><Link to="/aziende-partner" className="hover:text-white">Aziende partner</Link></li>
             <li><Link to="/dati" className="hover:text-white">Dati aperti (CSV)</Link></li>
             <li><Link to="/newsletter" className="hover:text-white">Newsletter</Link></li>
+            <li><Link to="/diventa-autore" className="hover:text-white">Diventa autore</Link></li>
             <li><Link to="/contatti" className="hover:text-white">Contatti e pubblicità</Link></li>
             <li><Link to="/privacy" className="hover:text-white">Privacy policy</Link></li>
             <li><Link to="/cookie-policy" className="hover:text-white">Cookie policy</Link></li>
