@@ -1,0 +1,413 @@
+{
+  "slug": "top-5-piattaforme-cde-openbim-2026",
+  "title": "CDE e OpenBIM: le 5 piattaforme per imprese e studi nel 2026",
+  "seoTitle": "CDE e OpenBIM 2026: top 5 | Media Edile",
+  "metaDescription": "Cinque piattaforme CDE e OpenBIM per imprese e studi tecnici: costi dichiarati, IFC, ACDat, Codice appalti e varianti di cantiere nel 2026.",
+  "category": "Top 5",
+  "categorySlug": "top-5",
+  "section": "Innovazione e BIM",
+  "sectionSlug": "innovazione",
+  "tags": [
+    "CDE",
+    "OpenBIM",
+    "IFC",
+    "ACDat",
+    "appalti pubblici"
+  ],
+  "author": "Redazione Il Media Edile",
+  "date": "2026-12-18",
+  "updated": "2026-12-18",
+  "readTime": 24,
+  "answerBox": "Nel confronto del 18 dicembre 2026 le cinque piattaforme CDE con il percorso OpenBIM più documentato per imprese e studi italiani sono usBIM.platform di ACCA, Catenda Hub, Dalux Box, Autodesk Forma Data Management (già Autodesk Docs) e Trimble Connect. L'ordine è un giudizio redazionale su ACDat, formati aperti, tracciabilità delle revisioni e trasparenza del prezzo pubblicato. Non è una quota di mercato e non stima i listini assenti dalle schede.",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "La piattaforma CDE non si sceglie dal nome del modellatore con cui lo studio disegna. Si sceglie dal luogo in cui la stazione appaltante, il progettista e l'impresa devono poter leggere la stessa versione di un modello, di un elaborato e di una decisione. Il 18 dicembre 2026 la redazione ha confrontato cinque ambienti di condivisione dati usati, o proponibili, a imprese di costruzioni e studi tecnici italiani: usBIM.platform di ACCA, Catenda Hub, Dalux Box, Autodesk Forma Data Management (il nome attuale di Autodesk Docs) e Trimble Connect. L'ordine pesa ciò che le schede ufficiali documentano su ACDat, formati aperti, revisioni e prezzo. Non è una classifica di fatturato."
+    },
+    {
+      "type": "p",
+      "text": "La guida resta nel perimetro OpenBIM. I software con cui si modella l'opera sono un'altra decisione, già ricostruita nella [top 10 dei software BIM](https://www.mediaedile.it/innovazione/top-10-software-bim-edilizia). Il passaggio dal modello alle quantità di computo è un'altra ancora, trattata nel [confronto sui software di computo metrico](https://www.mediaedile.it/innovazione/top-5-software-computo-metrico-2026). Qui il file IFC entra come contenitore che le parti devono poter aprire, commentare e versionare senza obbligare tutti alla stessa licenza di authoring. Le pagine dei produttori sono state lette il 18 dicembre 2026. Un listino, una ridenominazione o una soglia di norma possono cambiare il giorno dopo."
+    },
+    {
+      "type": "h2",
+      "id": "perche-adesso",
+      "text": "Perché il CDE è diventato un atto dell'appalto, non un optional del BIM"
+    },
+    {
+      "type": "p",
+      "text": "Il perno è l'articolo 43 del [decreto legislativo 31 marzo 2023, n. 36](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2023-03-31;36), il codice dei contratti pubblici. Nel testo vigente, letto su Normattiva, dal 1° gennaio 2025 le stazioni appaltanti e gli enti concedenti adottano metodi e strumenti di gestione informativa digitale per la progettazione e la realizzazione delle opere di nuova costruzione e per gli interventi su costruzioni esistenti, quando la stima del costo presunto dei lavori supera 2 milioni di euro. Per gli interventi sugli edifici di cui all'articolo 10, comma 1, del codice dei beni culturali (decreto legislativo 22 gennaio 2004, n. 42) la soglia richiamata è quella dell'articolo 14, comma 1, lettera a), del codice dei contratti. La manutenzione ordinaria e straordinaria resta fuori, salvo che riguardi opere già eseguite con quegli stessi metodi."
+    },
+    {
+      "type": "p",
+      "text": "La soglia dei 2 milioni non è quella originaria del codice. Le [linee guida del Ministero delle infrastrutture e dei trasporti](https://www.mit.gov.it/comunicazione/news/pubblicate-le-linee-guida-per-la-gestione-informativa-digitale-per-le-stazioni-0), datate 20 febbraio 2026 e pubblicate il 23 febbraio 2026 dopo il parere del Consiglio superiore dei lavori pubblici, ricordano che l'articolo 15, comma 1, lettera a), del decreto legislativo 31 dicembre 2024, n. 209, ha innalzato la soglia da 1 a 2 milioni di euro. Lo stesso correttivo ha scritto l'articolo 225-bis. Il comma 2 esclude l'articolo 43 per i procedimenti di programmazione superiori alle soglie dell'articolo 14 già avviati alla data di entrata in vigore di quella disposizione, se per essi è stato redatto il documento di fattibilità delle alternative progettuali secondo l'articolo 2, comma 5, dell'allegato I.7. Prima di comprare una piattaforma conviene quindi chiedere al responsabile unico del progetto se il procedimento è dentro l'obbligo, dentro la facoltà del comma 2 dell'articolo 43, o nel transitorio."
+    },
+    {
+      "type": "p",
+      "text": "Il comma 3 dell'articolo 43 aggiunge il vincolo che interessa questa classifica. Gli strumenti usano piattaforme interoperabili a mezzo di formati aperti non proprietari, per non limitare la concorrenza tra fornitori di tecnologie e per consentire il trasferimento dei dati tra amministrazioni e operatori. Il codice, in quel comma, non scrive la sigla IFC. Scrive un obbligo di formato aperto. L'IFC, Industry Foundation Classes, è lo standard aperto che le cinque schede documentano in modo diverso, e che la norma UNI EN ISO 16739 descrive come modello di dati. Confondere l'obbligo di formato aperto con l'obbligo di un marchio di software è l'errore che l'articolo 43 vuole evitare."
+    },
+    {
+      "type": "quote",
+      "text": "Gli strumenti indicati ai commi 1 e 2 utilizzano piattaforme interoperabili a mezzo di formati aperti non proprietari al fine di non limitare la concorrenza tra i fornitori di tecnologie e il coinvolgimento di specifiche progettualità tra i progettisti.",
+      "source": "Articolo 43, comma 3, decreto legislativo 31 marzo 2023, n. 36, testo vigente su Normattiva"
+    },
+    {
+      "type": "h2",
+      "id": "acdat-non-e-un-software",
+      "text": "ACDat: le linee guida MIT del 2026 lo descrivono come ecosistema, non come un singolo programma"
+    },
+    {
+      "type": "p",
+      "text": "L'ambiente di condivisione dei dati, ACDat, è il nome italiano del common data environment, CDE. Le linee guida MIT del 20 febbraio 2026, nel capitolo dedicato, dicono che la definizione introdotta con il correttivo nell'allegato I.1 formula il concetto di ecosistema digitale di piattaforme interoperabili. L'ACDat non va letto come una piattaforma unica. È un sistema di strumenti governato in modo unitario dalla stazione appaltante, adattabile alle fasi del ciclo di vita, nel rispetto dell'interoperabilità e della neutralità tecnologica. Il testo rinvia all'articolo 3, comma 1, lettera q-bis, dell'allegato I.1 per sicurezza degli accessi, tracciabilità delle modifiche, conservazione, attribuzione delle responsabilità e tutela della proprietà intellettuale."
+    },
+    {
+      "type": "p",
+      "text": "La stessa sezione elenca caratteristiche che un'impresa può trasformare in domande di gara, senza aspettare che il produttore si autocertifichi «a norma». I contenuti vanno distinti, ad esempio, tra materiali in elaborazione, condivisi, validati o approvati e archiviati. Ogni modifica deve poter essere ricostruita, attribuita a un soggetto e collocata nel tempo. Gli accessi si profilano sui ruoli. I dati, quando non sono riservati, devono poter essere estratti e scambiati in modo standardizzato con le banche dati pubbliche: l'obbligo di interoperabilità, scrivono le linee guida, riguarda i dati e non l'ambiente in quanto tale. Un archivio di file senza stati, senza autore e senza estrazione non diventa un ACDat perché qualcuno lo chiama cloud."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Governo unitario della stazione appaltante, anche se i modellatori delle imprese restano diversi",
+        "Stati informativi riconoscibili: elaborazione, condivisione, validazione o approvazione, archivio",
+        "Storia delle versioni con autore, data e responsabilità",
+        "Profili di accesso coerenti con i ruoli del contratto",
+        "Estrazione dei dati in formati aperti, oltre alla consultazione nel browser"
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "uni-11337-iso-19650",
+      "text": "UNI 11337 e ISO 19650: che cosa chiedere senza comprare la norma al posto del software"
+    },
+    {
+      "type": "p",
+      "text": "La [UNI 11337-5:2017](https://unistore.uni.com/uni-11337-5-2017), in vigore dal 26 gennaio 2017, si intitola «Edilizia e opere di ingegneria civile - Gestione digitale dei processi informativi delle costruzioni - Parte 5: Flussi informativi nei processi digitalizzati». Il sommario UNI dice che definisce ruoli, regole e flussi per produrre, gestire e trasmettere le informazioni. Nella [brochure UNI sulle costruzioni digitali](https://www.uni.com/wp-content/uploads/BrochureBIM2024-1.pdf) la parte 5 ha tra le parole chiave l'ambiente di condivisione dei dati e indica, come norme collegate, la serie UNI EN ISO 19650, parti 1 (2019), 2 (2019), 3 (2021), 4 (2022) e 5 (2020). La parte 4 della UNI 11337, del 2017, riguarda l'evoluzione informativa di modelli ed elaborati. La parte 7, del 2018, riguarda conoscenze e competenze delle figure, tra le quali il glossario della brochure colloca il gestore dell'ambiente di condivisione dei dati."
+    },
+    {
+      "type": "p",
+      "text": "Le schede dei produttori citano spesso la ISO 19650 come se bastasse il logo. Le linee guida MIT traducono l'esigenza in comportamento dell'ambiente: stati, tracciabilità, ruoli. Sulle pagine lette il 18 dicembre, Dalux Box parla di aree Shared e Published, di flussi di approvazione e di una convenzione di denominazione applicabile «to enable ISO 19650 compliance». Catenda Hub scrive che ogni caricamento diventa una revisione tracciata e che i flussi di stato portano il documento da WIP a pubblicato, e dichiara di avere verificato Hub rispetto a ogni requisito CDE della ISO 19650. Sono dichiarazioni dei produttori. La conformità di una commessa nasce dal capitolato informativo, dal piano di gestione informativa e da come l'ambiente è configurato, non dalla frase in homepage. Il quadro degli obblighi per chi esegue l'appalto è ricostruito nella guida sul [BIM negli appalti pubblici](https://www.mediaedile.it/innovazione/bim-obbligatorio-appalti-2026)."
+    },
+    {
+      "type": "h2",
+      "id": "criteri",
+      "text": "CDE e OpenBIM: i cinque criteri usati in questo confronto"
+    },
+    {
+      "type": "p",
+      "text": "Cinque domande, le stesse per tutte, e tutte ancorate a una pagina ufficiale letta il 18 dicembre 2026. La prima: la scheda descrive un ambiente di condivisione, con ruoli, revisioni e un percorso di approvazione, oppure un visualizzatore di modelli? La seconda: nomina l'IFC, e se sì come lettura, come federazione, come BCF o solo come formato tra i tanti? La terza: collega il prodotto all'ACDat della UNI 11337, alla ISO 19650 o al codice dei contratti, e con quali parole verificabili? La quarta: il prezzo è pubblicato, è un esempio, è assente, ed è per utente, per opera o gratuito in una parte del ciclo? La quinta: un soggetto esterno all'impresa, il subappaltatore o il direttore dei lavori, può entrare senza una licenza di authoring?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Ambiente di condivisione: stati, audit, permessi, flussi di approvazione",
+        "OpenBIM: IFC in lettura o in federazione, BCF, esportazione dei dati",
+        "Aggancio dichiarato a UNI 11337, ISO 19650 o al D.Lgs. 36/2023",
+        "Prezzo pubblicato il 18 dicembre 2026, con l'unità di misura del canone",
+        "Accesso delle altre parti del cantiere, oltre al posto di chi modella"
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "classifica",
+      "text": "Le 5 piattaforme CDE e OpenBIM: la classifica"
+    },
+    {
+      "type": "p",
+      "text": "La graduatoria mette in cima gli ambienti la cui documentazione, letta insieme, copre il processo ACDat e un percorso IFC esplicito, e che uno studio o un'impresa possono confrontare senza inventare un canone. Restano fuori i modellatori, i comuni dischi cloud senza stati informativi, e i CDE di cui non è stata letta una scheda sufficiente il 18 dicembre 2026. L'assenza di un marchio non è un giudizio sulla sua qualità."
+    },
+    {
+      "type": "ranking",
+      "title": "La classifica delle piattaforme CDE e OpenBIM",
+      "items": [
+        {
+          "rank": 1,
+          "name": "usBIM.platform (ACCA)",
+          "url": "https://www.acca.it/common-data-environment",
+          "text": "Sulla scheda ACCA, usBIM.platform è descritto come ambiente di condivisione dati secondo la UNI 11337 e come CDE allineato alla UNI EN ISO 19650. La pagina elenca controllo degli accessi, audit delle revisioni, gate di validazione, visualizzatore IFC nel browser, file BCF e il richiamo al D.Lgs. 36/2023 insieme al decreto del Ministero delle infrastrutture 1° dicembre 2017, n. 560, come modificato dal decreto 2 agosto 2021, n. 312. Il prezzo non è pubblicato su quella scheda. Le frasi sulla certificazione buildingSMART restano dichiarazioni del produttore: il registro non è stato interrogato in questa inchiesta."
+        },
+        {
+          "rank": 2,
+          "name": "Catenda Hub",
+          "url": "https://catenda.com/products/catenda-hub",
+          "text": "Catenda, società norvegese, presenta Hub come open CDE nel browser: federazione di IFC da qualunque authoring, issue in BCF 2.1 e 3.0, IDS ed esportazione in formati aperti. I flussi di stato vanno da WIP a pubblicato, con audit. La pagina dei prezzi, letta lo stesso giorno, vende per valore dell'opera e con utenti illimitati: un esempio indica circa 400 euro al mese per un'opera da 10 milioni e circa 1.100 euro al mese per una da 50 milioni. Oltre 100 milioni di valore il preventivo è su misura. L'hosting di default è indicato in Unione europea, regioni Norvegia e Germania."
+        },
+        {
+          "rank": 3,
+          "name": "Dalux Box",
+          "url": "https://www.dalux.com/products/dalux-box/",
+          "text": "Dalux, società danese, chiama Box un common data environment costruito intorno al BIM, con aree Shared e Published, flussi di approvazione, metadati e una convenzione di nome file per abilitare la conformità alla ISO 19650. Il confronto fra versioni vale per disegni 2D e per il modello 3D. Il BIM Viewer, prodotto distinto e gratuito, dichiara il supporto di modelli nativi, IFC e disegni, con plugin per Revit, Navisworks, Tekla e Archicad. Il prezzo di Box non compare sulla scheda letta il 18 dicembre 2026. Field Basic è indicato come seconda soluzione gratuita, per segnalazioni in cantiere."
+        },
+        {
+          "rank": 4,
+          "name": "Autodesk Forma Data Management",
+          "url": "https://www.autodesk.com/products/forma-data-management/overview",
+          "text": "Autodesk scrive che Forma Data Management è il nuovo nome di Autodesk Docs, common data environment in cloud per il ciclo di vita AECO. La pagina di dettaglio pubblica 70 dollari per utente al mese oppure 540 dollari per utente all'anno; la pagina di overview, lo stesso giorno, scrive «starting at 45 dollars a month». Le due cifre non si conciliano da fuori. La versione completa include revisioni, approvazioni e naming standard; Essentials è incluso in abbonamenti selezionati, tra cui Revit, e non si compra da solo. Il file .ifc è nell'elenco dei formati visualizzabili sul web nell'help Autodesk. La residenza dei dati può essere UE o Germania."
+        },
+        {
+          "rank": 5,
+          "name": "Trimble Connect",
+          "url": "https://www.trimble.com/en/products/trimble-connect",
+          "text": "Trimble presenta Connect come CDE che resta il fondamento della piattaforma, con viewer 2D e 3D, commenti, pacchetti di dati versionati e combinazione di modelli di discipline diverse. L'IFC è citato come formato di settore per chi non usa software Trimble. La pagina prodotto, il 18 dicembre 2026, indica Pro a 349 dollari per utente all'anno e Innovate a 499, tasse escluse, più un piano su misura oltre 30 utenti, e dice che la visione gratuita non cambia. Una seconda pagina ufficiale, Trimble Geospatial, elenca ancora Business a 12,99 dollari per utente al mese e Business Premium a 23,95. I due listini non coincidono: il prezzo italiano si chiede al distributore."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "usbim-platform",
+      "text": "usBIM.platform: la scheda che parla la lingua dell'ACDat italiano"
+    },
+    {
+      "type": "p",
+      "text": "ACCA software, con sede a Bagnoli Irpino, mette sulla [scheda del CDE](https://www.acca.it/common-data-environment) la frase che le altre quattro non scrivono nello stesso modo: usBIM.platform non è un semplice cloud ma un ambiente di condivisione dati secondo la UNI 11337, e soddisfa i requisiti della UNI EN ISO 19650. La pagina elenca livelli di accesso in sola lettura, modifica, controllo completo e download; login e successione storica delle revisioni; workflow e gate di revisione collegati, nelle parole dell'azienda, ai protocolli BIM della ISO 19650. Nel browser si aprono IFC, DWG, DXF, PDF, OBJ, SKP, 3DS, RVT e altri formati. Si federano modelli, si annotano issue e markup, si lavora su file BCF. La scheda cita anche GEOJSON e un editor di testi interno."
+    },
+    {
+      "type": "p",
+      "text": "Sul cantiere, la stessa pagina dice che i modelli nel CDE si aggiornano con le informazioni di esecuzione raccolte nel giornale dei lavori: annotazioni, registrazioni, riserve, ordini di servizio, sopralluoghi, fotografie. È il passaggio che l'azienda descrive dal project information model all'asset information model. Non è una prova che il giornale tenuto in piattaforma coincida con il giornale previsto dal codice: è una funzione dichiarata, da verificare su un atto vero. La scheda aggiunge backup e disaster recovery, HTTPS, registrazione allo STAR della Cloud Security Alliance, adesione al codice di condotta CISPE per il GDPR, e la presenza nel marketplace dell'Agenzia per la cybersicurezza nazionale come servizio cloud qualificato. Dice anche «software SaaS certificato da AGID». Sono tutte qualificazioni che la pagina attribuisce al prodotto. Non le abbiamo riscontrate una per una sui registri."
+    },
+    {
+      "type": "h3",
+      "text": "Certificazione IFC e prezzo: che cosa è scritto e che cosa manca"
+    },
+    {
+      "type": "p",
+      "text": "In apertura la scheda definisce usBIM.platform «l'unico certificato da buildingSMART International sugli standard openBIM». Più sotto si definisce «la prima piattaforma collaborativa italiana certificata IFC da buildingSMART international». Le due formule non dicono la stessa cosa, e questa inchiesta non ha aperto il registro buildingSMART per contarle. Si riportano come slogan del produttore. Sul prezzo la scheda rinvia a un contatto telefonico, 0827.69504, e a uno store in cui si sceglierebbero spazio e applicazioni. Un importo in euro non è stampato nella pagina letta. Non lo stimiamo. L'elenco di enti «che hanno già scelto usBIM» include, tra gli altri, l'Agenzia interregionale per il fiume Po, l'Ufficio speciale per la ricostruzione dell'Aquila e il Genio militare di Torino. La didascalia dice usBIM, non distingue riga per riga il modulo CDE dagli altri strumenti della suite."
+    },
+    {
+      "type": "h2",
+      "id": "catenda-hub",
+      "text": "Catenda Hub: IFC, BCF e un prezzo per opera, non per posto"
+    },
+    {
+      "type": "p",
+      "text": "Hub, già noto come Bimsync, è descritto da [Catenda](https://catenda.com/products/catenda-hub) come open CDE in cui modelli, documenti e issue stanno nello stesso browser. Si carica l'IFC da qualsiasi authoring, si federano le discipline, si sezionano i modelli, si salvano viste. Le quantità si filtrano per proprietà e si esportano verso fogli propri: è un estratto di misure, non il computo metrico estimativo richiesto dall'allegato I.7. I topic sono ancorati all'elemento, al disegno o al documento, e viaggiano in BCF 2.1 e 3.0 verso Solibri, Navisworks e gli authoring, con viewpoint e selezione. La scheda cita anche IDS, API REST e webhook. L'azienda scrive che Hub è stato provato contro ogni requisito CDE della ISO 19650 e li soddisfa tutti. È una dichiarazione di Catenda, non un certificato allegato alla pagina."
+    },
+    {
+      "type": "p",
+      "text": "Il punto commerciale, sulla [pagina prezzi](https://catenda.com/pricing) letta il 18 dicembre 2026, è l'unità di misura. Si paga un prezzo per progetto, commisurato al valore di costruzione, con utenti illimitati. Gli esempi pubblicati: un'opera da 10 milioni di euro costa circa 400 euro al mese; una da 50 milioni circa 1.100 euro al mese. Il preventivo reale «dipende dalle specificità del progetto». Sopra 100 milioni di valore il listino diventa un preventivo enterprise, anche con deployment on-prem su richiesta. L'implementazione, l'avvio e il supporto sono indicati come inclusi. I dati sono in UE per default, regioni Norvegia e Germania; per i committenti pubblici che chiedono hosting nazionale è offerto un deployment nel Paese, su richiesta. La pagina annuncia isolamento del tenant e regione AWS preferita come voci del 2027, quindi non come funzioni già attive alla data di questa lettura."
+    },
+    {
+      "type": "p",
+      "text": "Per un'impresa italiana il modello per opera risponde a una domanda concreta dell'ACDat: il subappaltatore e il consulente antincendio devono entrare senza che il BIM coordinator razionare i posti. Catenda lo scrive in questi termini. Non scrive, sulla pagina letta, il D.Lgs. 36/2023 né la UNI 11337. Chi risponde a un capitolato informativo italiano deve quindi verificare denominazione dei contenitori, stati e lingua dell'interfaccia in prova, non dedurli dalla ISO citata in inglese. Le percentuali di risparmio sui costi e sui tempi pubblicate nella stessa pagina prezzi sono stime dell'azienda, fondate su «ricerche pubblicate» che la pagina non cita: non entrano in questo confronto."
+    },
+    {
+      "type": "h2",
+      "id": "dalux-box",
+      "text": "Dalux Box: aree Shared e Published, e un visualizzatore IFC gratuito accanto"
+    },
+    {
+      "type": "p",
+      "text": "La [scheda di Dalux Box](https://www.dalux.com/products/dalux-box/) lo definisce un common data environment vero, costruito intorno al BIM e integrato con il resto di Dalux. La voce ISO 19650 enabled elenca aree Shared e Published facili da usare, flussi di approvazione e una file naming convention applicabile. Si aggiungono metadati, permessi, commenti 2D e 3D, plugin dagli authoring, modifica di Word, Excel e PowerPoint in Microsoft 365, e il confronto tra versioni di disegni e di modelli. Una sezione sulla validazione parla di controlli su proprietà e geometria, clash hard e soft, e di un'automazione che rilancia i controlli quando arriva un modello nuovo. Il ritorno su Revit è nominato come Switch Back. Sono funzioni della scheda, da provare sul file dell'opera, non una graduatoria di accuratezza."
+    },
+    {
+      "type": "p",
+      "text": "Il [BIM Viewer](https://www.dalux.com/products/bim-viewer/) è un prodotto gratuito a parte. La pagina dichiara supporto di BIM nativo, IFC e disegni, su desktop e mobile, con misura, filtri, sezioni e proprietà. I plugin gratuiti citati sono per Revit, Navisworks, Tekla e Archicad. I commenti hanno un responsabile e un audit trail. Field Basic, anch'esso indicato come gratuito, aggiunge le segnalazioni in cantiere e i task. La tabella della pagina distingue ciò che sta nel viewer da ciò che sta nei task. Il prezzo di Box, cioè del CDE, non è sulla scheda. Chi deve compilare un quadro economico non può quindi chiudere il confronto con il solo «gratis» del viewer: il viewer legge e commenta, le aree Shared e Published stanno nel prodotto a pagamento."
+    },
+    {
+      "type": "p",
+      "text": "Il centro assistenza Dalux, in una guida sulle cartelle, conferma che Box è l'ambiente di condivisione e che i permessi si impostano per gruppo su lettura, scrittura e modifica della cartella. Un'altra guida spiega il caricamento di file IFC e di disegni 2D, con disciplina, metadati e stato del file, e la lettura dei livelli dal modello. Per una variante di cantiere il confronto tra versioni del modello, dichiarato sulla scheda Box, è la funzione da far vedere in demo: la versione pubblicata prima del rinvenimento e la versione dopo la modifica devono restare entrambe apribili. La pagina non dice se ogni impresa in subappalto paga un posto. Si chiede in offerta."
+    },
+    {
+      "type": "h2",
+      "id": "autodesk-forma",
+      "text": "Autodesk Forma Data Management: il CDE ex Docs, con due prezzi in due pagine"
+    },
+    {
+      "type": "p",
+      "text": "Il 18 dicembre 2026 la [pagina overview](https://www.autodesk.com/products/forma-data-management/overview) intitola Forma Data Management come common data environment per l'AECO e scrive che è il nuovo nome di Autodesk Docs. Chi ha già Docs non deve migrare: accessi, progetti e permessi restano. Le funzioni descritte includono organizzazione dei file, markup, issue, versioni con ripristino, controlli di accesso, Bridge tra progetti, e, sulla versione completa, revisioni e approvazioni, metadati e accesso mobile. Essentials copre archiviazione, visione di disegni e modelli, markup e issue, ed è incluso senza costo aggiuntivo in abbonamenti selezionati, tra cui Revit, Revit LT, AutoCAD e Civil 3D. Non si acquista da solo. La versione completa aggiunge approvazioni, workflow basati sui metadati, automazione, Insights e API."
+    },
+    {
+      "type": "p",
+      "text": "I prezzi pubblicati quel giorno non coincidono. L'overview apre con «Starting at $45 / month». La [tabella di dettaglio](https://www.autodesk.com/products/forma-data-management/product-details) indica, per Forma Data Management, 70 dollari per utente al mese e 540 dollari per utente all'anno. Non abbiamo una terza pagina Autodesk che spieghi lo scarto. Si registrano entrambe le cifre e si chiede allo store italiano quale sia il canone, se sia imponibile, e se il naming standard e le approvazioni siano nella licenza che si sta comprando o solo nella versione completa. Le regioni di hosting elencate includono Unione europea e Germania, oltre a Stati Uniti, Regno Unito e altre. Per un appalto pubblico la regione si sceglie prima del primo caricamento: la pagina rimanda a una FAQ regionale per capire dove stia il progetto."
+    },
+    {
+      "type": "p",
+      "text": "Sull'OpenBIM la pagina commerciale parla di «drawing and model viewing» senza scrivere IFC. L'help «Supported Files on Web», nella tabella dei file visualizzabili, include l'estensione .ifc con authoring «Multiple», insieme a RVT, DWG, NWD, NWC e PDF. Il formato si può quindi caricare e aprire nel strumento Files sul web, stando a quell'help. Non è, sulla pagina letta, una federazione IFC descritta come in Catenda o in Dalux, né un flusso BCF. L'accesso è a utente nominativo: la FAQ dice che solo l'utente nominato può accedere, su un computer alla volta. Per il subappaltatore che deve solo guardare, Autodesk richiama in altre pagine viewer gratuiti, ma il CDE di commessa resta legato ai posti della subscription. È il punto da mettere nel confronto con Catenda, che pubblica utenti illimitati, e con Trimble, che su una delle due pagine parla di collaboratori esterni senza licenza."
+    },
+    {
+      "type": "h2",
+      "id": "trimble-connect",
+      "text": "Trimble Connect: IFC come formato di scambio, e due listini ufficiali diversi"
+    },
+    {
+      "type": "p",
+      "text": "La [pagina Trimble Connect](https://www.trimble.com/en/products/trimble-connect) del 18 dicembre 2026 racconta un allargamento della piattaforma, annunciato a Dimensions 2026, oltre il CDE storico. Alla domanda se Connect stia per sparire, la pagina risponde che il CDE resta il fondamento e che i team continuano a usarlo per condividere, revisionare e coordinare. Si commentano file e modelli 3D, si condividono pacchetti versionati, si uniscono modelli di discipline diverse in una vista 2D o 3D, si usano property set per filtrare per fase e oggetto. L'integrazione citata comprende SketchUp, ProjectSight, Tekla e FieldPoints, oltre ad applicazioni di terzi. Chi usa software non Trimble è rinviato a «open integrations and industry-standard file formats such as IFC». Il viewer apre «more than 45 file types»."
+    },
+    {
+      "type": "p",
+      "text": "I piani sulla stessa pagina sono tre, più l'enterprise. Pro costa 349 dollari per utente all'anno e include viewer 2D e 3D, commenti, tag, condivisione, property set, app mobile, desktop e Mirror, e lo shared object model. Innovate costa 499 dollari per utente all'anno e aggiunge analisi, Visualizer, applicazione Revit e Object Manager. La prova di Innovate dura 30 giorni. Oltre 30 utenti il prezzo è su misura. La pagina scrive «Excludes tax and VAT» e avvisa che i pagamenti variano per area. Una riga dice che, per chi usa la versione gratuita, visione, coordinamento e condivisione file non cambiano. Trimble dichiara anche «over 24 million projects already created»: è un dato dell'azienda, non un censimento indipendente."
+    },
+    {
+      "type": "p",
+      "text": "La [pagina piani di Trimble Geospatial](https://geospatial.trimble.com/en/products/software/trimble-connect/subscription-plans), letta lo stesso giorno, descrive un altro listino, in dollari USA, MSRP, tasse escluse, con l'avvertenza che il prezzo varia per regione e che per la valuta locale si chiama il distributore. Business è a 12,99 dollari per utente al mese: progetti illimitati, collaboratori esterni illimitati, dati illimitati, task, clash detection e BIM coordination, su web, Windows e mobile. Business Premium è a 23,95 dollari per utente al mese e aggiunge strumenti BIM avanzati. I titolari di licenza Business invitano collaboratori esterni senza costo aggiuntivo. L'interfaccia è disponibile in 17 lingue, italiano compreso; le email di notifica, scrive la pagina, non sono tradotte. Un'impresa italiana non può quindi citare «349 dollari» o «12,99 dollari» come se fossero lo stesso contratto. Sono due pagine ufficiali, due nomenclature, due unità di tempo. Il confronto si chiude solo con l'offerta del distributore italiano, in euro, con l'elenco dei moduli IFC e dei posti dei subappaltatori."
+    },
+    {
+      "type": "h2",
+      "id": "tabella",
+      "text": "Tabella: prezzo pubblicato, IFC e stati, al 18 dicembre 2026"
+    },
+    {
+      "type": "p",
+      "text": "La tabella registra solo ciò che le schede mostrano. Dove il prezzo manca, la cella dice che manca. I dollari sono quelli scritti dai produttori, non convertiti in euro: il cambio e l'IVA non sono stati stimati. «Dichiarato» significa che la frase è del produttore."
+    },
+    {
+      "type": "table",
+      "caption": "Confronto sulle schede ufficiali lette il 18 dicembre 2026",
+      "headers": [
+        "Piattaforma",
+        "Prezzo sulla scheda",
+        "IFC documentato",
+        "Stati e revisioni",
+        "Accesso dei terzi"
+      ],
+      "rows": [
+        [
+          "usBIM.platform",
+          "Non pubblicato; contatto e store",
+          "Viewer IFC, BCF, federazione dichiarata",
+          "Audit, gate, ruoli",
+          "Permessi per ruolo; canone non in pagina"
+        ],
+        [
+          "Catenda Hub",
+          "Per valore d'opera; esempi circa 400 €/mese (10 mln) e 1.100 €/mese (50 mln)",
+          "IFC, BCF 2.1 e 3.0, IDS",
+          "Da WIP a pubblicato, audit",
+          "Utenti illimitati dichiarati"
+        ],
+        [
+          "Dalux Box",
+          "Box non in pagina; Viewer e Field Basic gratuiti",
+          "IFC sul viewer e in caricamento",
+          "Shared, Published, naming, confronto versioni",
+          "Posti del Box da chiedere in offerta"
+        ],
+        [
+          "Forma Data Management",
+          "Overview da 45 $/mese; dettaglio 70 $/utente/mese o 540 $/utente/anno",
+          ".ifc visualizzabile nell'help web",
+          "Versioni; approvazioni sulla versione completa",
+          "Utente nominativo"
+        ],
+        [
+          "Trimble Connect",
+          "Pro 349 $/utente/anno e Innovate 499; altra pagina Business 12,99 $/utente/mese",
+          "IFC citato come formato di settore",
+          "Pacchetti versionati; stati ISO non descritti sulla pagina prodotto",
+          "Visione gratuita confermata; collaboratori esterni senza posto sulla pagina Geospatial"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "prova-ifc",
+      "text": "Prima dell'ordine: la prova su un IFC vero, non sulla brochure"
+    },
+    {
+      "type": "p",
+      "text": "Un IFC aperto nel browser non è ancora un ACDat. La prova minima, la stessa per i cinque, usa un file esportato dallo strumento con cui lo studio lavora davvero, più un secondo IFC di un'altra disciplina. Si controlla se le proprietà arrivano, se i piani e le griglie si leggono, se due modelli si federano senza un plug-in a pagamento non dichiarato, e se un'annotazione resta agganciata all'elemento quando il file viene sostituito da una revisione. Si esporta poi il contenitore e lo si riapre fuori dalla piattaforma. L'articolo 43, comma 3, chiede il trasferimento dei dati, non la sola consultazione."
+    },
+    {
+      "type": "p",
+      "text": "Il secondo controllo è amministrativo. Si carica lo stesso PDF di un elaborato, gli si assegna uno stato di elaborazione e poi uno stato approvato, e si verifica che la versione precedente resti leggibile con autore e data. Si invita un utente esterno con un permesso di sola lettura e si annota se quel posto costa, se scade, e se vede soltanto l'area pubblicata. Si chiede infine in quale regione stanno i file e se il contratto consente l'estrazione integrale a fine commessa, in IFC e in BCF, senza un canone di uscita. Catenda scrive che l'esportazione è libera. Le altre schede vanno lette sul contratto, non sul banner."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Due IFC di discipline diverse, proprietà e federazione visibili nel browser",
+        "Una revisione che non cancella la versione precedente né stacca i commenti",
+        "Un utente in sola lettura, con il costo di quel posto scritto in offerta",
+        "Regione di hosting e copia integrale dei dati a fine contratto",
+        "Un elaborato approvato distinguibile da uno ancora in elaborazione"
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "varianti-cantiere",
+      "text": "Varianti di cantiere: l'articolo 120 chiede un atto, l'ACDat deve conservare le due versioni"
+    },
+    {
+      "type": "p",
+      "text": "L'articolo 120 del codice disciplina la modifica dei contratti in corso di esecuzione. Le varianti in corso d'opera, al comma 1, lettera c), sono le modifiche rese necessarie da circostanze imprevedibili: nuove disposizioni, eventi naturali straordinari e forza maggiore, rinvenimenti imprevedibili in fase di progettazione, difficoltà geologiche, idriche e simili non prevedibili con la diligenza dovuta allo stato delle conoscenze. Il comma 13 stabilisce che, salvo il caso di rinegoziazione del comma 8, le modifiche e le varianti sono autorizzate dal responsabile unico del progetto con le modalità dell'ordinamento della stazione appaltante. Le modifiche progettuali consentite dal comma 7 sono approvate dalla stazione appaltante su proposta del RUP, secondo l'allegato II.14. Il comma 15 pone in capo al RUP gli oneri di comunicazione e trasmissione all'ANAC individuati da quell'allegato."
+    },
+    {
+      "type": "p",
+      "text": "Nessuna delle cinque schede lette il 18 dicembre 2026 afferma di «gestire le varianti ai sensi dell'articolo 120». Sarebbe una frase vuota. Ciò che l'ACDat può fare, se è configurato, è tenere distinti il modello e gli elaborati pubblicati prima della variante e quelli che la incorporano, con la data in cui il RUP ha autorizzato. Le linee guida MIT chiedono proprio questa ricostruibilità, anche per il contenzioso. Il giornale dei lavori, gli ordini di servizio e le riserve che ACCA dice di poter agganciare al modello, o il confronto di versione che Dalux mette sulla scheda di Box, sono strumenti tecnici. L'autorizzazione resta un atto del RUP. Il software non la sostituisce."
+    },
+    {
+      "type": "h3",
+      "text": "Esempio di lettura, non un cantiere reale"
+    },
+    {
+      "type": "p",
+      "text": "Esempio costruito in redazione, con date e importi di fantasia. Il 3 marzo è pubblicato nell'area approvata l'IFC architettonico della revisione C, quella di contratto. Il 20 marzo in scavo emerge un collettore non indicato negli elaborati. L'impresa carica in area di elaborazione una proposta: nuovo tracciato, rilievo, fotografia, stima. Il direttore dei lavori commenta l'elemento in BCF. Il RUP, se riconosce una circostanza dell'articolo 120, autorizza la variante con il proprio atto e la stazione appaltante approva la modifica progettuale nei casi del comma 7. Solo allora la revisione D passa allo stato pubblicato. La revisione C resta apribile, con la data del 3 marzo. Se invece il file viene sovrascritto, il 20 marzo nessuno ricostruisce quale modello fosse contrattuale il giorno del rinvenimento, e la comunicazione ad ANAC perde il supporto documentale. I cinque ambienti vanno provati su questa sequenza, non sul rendering."
+    },
+    {
+      "type": "h2",
+      "id": "casi-2026",
+      "text": "Che cosa ha premiato il BIM&Digital Award 2026, senza attribuire una piattaforma"
+    },
+    {
+      "type": "p",
+      "text": "Il [BIM&Digital Award 2026](https://www.bimportale.com/bimdigital-award-2026-tutti-i-vincitori-della-decima-edizione/), decima edizione promossa da Clust-ER Build, SAIE e ASSOBIM, ha annunciato i vincitori il 26 novembre 2026 al DAMA, Tecnopolo Data Manifattura Emilia-Romagna, a Bologna, durante il convegno «Costruire il cambiamento: intelligenza artificiale, persone e competenze». Nella categoria edifici la giuria ha premiato RPBW per il progetto Komorebi, il campus dei gasometri, citando l'interoperabilità tra discipline e i controlli di qualità assistiti dall'ambiente di condivisione dei dati. Nella categoria infrastrutture ha premiato ID Group per la passerella ciclopedonale sul Po di Levante, per l'integrazione tra modello informativo, dati di produzione e documentazione di cantiere, con effetti dichiarati sulla tracciabilità delle forniture e sugli stati di avanzamento."
+    },
+    {
+      "type": "p",
+      "text": "BIMportale, nella pagina letta per questo articolo, non scrive quale dei cinque CDE fosse in uso a RPBW o a ID Group. Non lo scriviamo nemmeno noi. Le motivazioni servono come specifica di fatto: un committente complesso guarda ai controlli dentro l'ambiente di condivisione e alla traccia tra modello, produzione e cantiere. Nella categoria tecnologie, Terna Rete Italia è stata premiata per un BIM Construction Progress Monitoring Tool che collega gli oggetti del modello alle attività di cantiere e alle evidenze di campo. È un caso d'uso del 2026, contiguo al controllo dell'avanzamento, e non una quinta scheda di prodotto. Chi deve scegliere una piattaforma può usare quelle motivazioni come lista di prova: controllo di qualità nel CDE, traccia delle forniture, evidenza di campo agganciata all'oggetto. Poi verifica se la scheda del fornitore descrive quella funzione o se occorre un sviluppo a parte."
+    },
+    {
+      "type": "h2",
+      "id": "come-scegliere",
+      "text": "Come scegliere tra le cinque, secondo il documento che si deve firmare"
+    },
+    {
+      "type": "p",
+      "text": "Uno studio che risponde a capitolati informativi di stazioni appaltanti italiane parte dalla scheda che nomina UNI 11337, ISO 19650 e il codice: oggi è usBIM.platform. Poi chiede il prezzo per iscritto, perché la pagina non lo dà, e chiede quale modulo sia coperto dalla dichiarazione buildingSMART, perché gli slogan in homepage sono due. Un raggruppamento con molti subappaltatori guarda il modello per opera di Catenda Hub, con gli esempi di 400 e 1.100 euro al mese da confermare in preventivo, e verifica hosting e lingua. Un'impresa che vive di segnalazioni in cantiere e di confronto tra revisioni del modello parte da Dalux, separando il viewer gratuito dal Box a pagamento."
+    },
+    {
+      "type": "p",
+      "text": "Chi ha già i posti Revit guarda Forma Data Management perché Essentials è descritto come incluso in abbonamenti selezionati, e compra la versione completa solo se gli servono approvazioni e naming standard. Prima allinea i 45 dollari dell'overview ai 70 dollari o ai 540 dollari annui della tabella. Chi coordina strutture in Tekla, rilievi e squadre di cantiere Trimble guarda Connect, e non chiude il budget finché il distributore italiano non dice se il contratto è Pro/Innovate o Business/Business Premium, e se il subappaltatore entra nel gratuito. In tutti e cinque i casi la prova dell'articolo 120 illustrata sopra vale più della posizione in questa pagina."
+    },
+    {
+      "type": "h2",
+      "id": "conclusione",
+      "text": "Conclusione: vince l'ambiente che conserva la versione autorizzata"
+    },
+    {
+      "type": "p",
+      "text": "usBIM.platform resta in cima perché è l'unica scheda, tra le cinque, che nomina insieme l'ACDat della UNI 11337, la ISO 19650, il codice del 2023 e un visualizzatore IFC con BCF, pur senza un prezzo in pagina e con certificazioni da leggere come dichiarazioni. Catenda Hub è il CDE aperto con utenti illimitati e con esempi di prezzo per valore d'opera, senza il lessico del capitolato italiano scritto in homepage. Dalux Box è l'ambiente che mostra aree Shared e Published e il confronto di versione, con un viewer IFC gratuito che non va scambiato per il CDE. Forma Data Management è il CDE ex Docs, con prezzo pubblicato in due cifre diverse e IFC nell'help. Trimble Connect è il CDE che cita l'IFC come formato di scambio e che, lo stesso giorno, mostra due listini."
+    },
+    {
+      "type": "p",
+      "text": "Nessuna di queste piattaforme autorizza una variante al posto del RUP, e nessuna rende conforme un appalto se il capitolato informativo non è stato scritto. L'articolo 43 fissa quando la gestione informativa è obbligatoria e impone i formati aperti. Le linee guida del 20 febbraio 2026 dicono che l'ACDat è un ecosistema governato dalla stazione appaltante, con stati e storia delle modifiche. Il software che vale l'acquisto, il 18 dicembre 2026, è quello che supera la prova sul file vero: IFC riapribile fuori dalla piattaforma, versione precedente ancora leggibile dopo la variante, posto del subappaltatore con un prezzo scritto, dati estraibili a fine contratto. Il resto è un depliant, e il depliant si confronta con l'offerta."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Qual è la migliore piattaforma CDE per un'impresa italiana nel 2026?",
+      "a": "Dipende dal documento da presidiare. In questo confronto usBIM.platform è la scheda più esplicita su ACDat, UNI 11337, ISO 19650 e codice dei contratti. Catenda Hub pubblica un prezzo per opera con utenti illimitati. Dalux Box documenta aree Shared e Published e affianca un viewer IFC gratuito. Forma Data Management e Trimble Connect pubblicano listini in dollari, ma ciascuno su pagine che il 18 dicembre 2026 non coincidono al loro interno. Non è una quota di mercato."
+    },
+    {
+      "q": "Il Codice degli appalti obbliga a usare il formato IFC?",
+      "a": "L'articolo 43, comma 3, del D.Lgs. 36/2023 obbliga a piattaforme interoperabili a mezzo di formati aperti non proprietari. Il comma non cita la sigla IFC. L'IFC, standard UNI EN ISO 16739, è il formato aperto che queste schede documentano in modo diseguale: viewer e BCF per ACCA, federazione e BCF per Catenda, viewer e caricamento per Dalux, estensione visualizzabile nell'help Autodesk, formato di settore citato da Trimble. La prova è riaprire il file fuori dalla piattaforma."
+    },
+    {
+      "q": "Quanto costa un ambiente di condivisione dati?",
+      "a": "Sulle pagine lette il 18 dicembre 2026 Catenda indica esempi di circa 400 euro al mese per un'opera da 10 milioni e circa 1.100 euro al mese per una da 50 milioni, utenti illimitati, preventivo oltre 100 milioni. Autodesk pubblica sia 45 dollari al mese in apertura sia 70 dollari per utente al mese o 540 dollari all'anno in tabella. Trimble pubblica 349 e 499 dollari per utente all'anno e, su un'altra pagina, 12,99 e 23,95 dollari per utente al mese. ACCA e Dalux Box non mostrano un importo. Gli assenti non sono stati stimati."
+    },
+    {
+      "q": "Come si gestisce una variante di cantiere dentro l'ACDat?",
+      "a": "L'articolo 120 del codice riserva l'autorizzazione delle varianti al responsabile unico del progetto e, per le modifiche progettuali del comma 7, l'approvazione della stazione appaltante, con comunicazioni ad ANAC secondo l'allegato II.14. Nell'ambiente di condivisione la versione pubblicata prima della variante deve restare leggibile, e la nuova versione passa allo stato approvato solo dopo l'atto. Nessuna delle cinque schede sostituisce quell'atto. Le linee guida MIT del 20 febbraio 2026 chiedono la storia di autore, data e responsabilità."
+    },
+    {
+      "q": "Un visualizzatore IFC gratuito sostituisce il CDE?",
+      "a": "No. Dalux dichiara gratuiti il BIM Viewer e Field Basic, e Trimble conferma che la visione gratuita non cambia, ma le aree Shared e Published, i flussi di approvazione e la naming convention stanno, per Dalux, nel Box, il cui prezzo non è in pagina. Un viewer fa leggere il modello. L'ACDat, nelle linee guida MIT, distingue elaborazione, condivisione, validazione e archivio e conserva la successione delle modifiche. Senza quegli stati il file condiviso per email resta un file condiviso per email."
+    }
+  ],
+  "noInfographic": true,
+  "coverCaption": "Grafica originale della redazione: ambiente di condivisione dati, modello IFC e cinque piattaforme a confronto. Non è una schermata dei software né un listino.",
+  "coverAlt": "Grafica de Il Media Edile con il titolo sulle piattaforme CDE e OpenBIM del 2026, un volume architettonico stilizzato e gli stati di un ambiente di condivisione dati",
+  "socialImage": {
+    "src": "/images/top-5-piattaforme-cde-openbim-2026-og.webp",
+    "width": 1200,
+    "height": 630
+  }
+}

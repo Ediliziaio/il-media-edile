@@ -191,6 +191,25 @@ export const brands: Brand[] = [
     ]
   },
   {
+    "nome": "Autodesk Forma Data Management",
+    "url": "https://www.autodesk.com/products/forma-data-management/overview",
+    "sezioni": [
+      "Innovazione e BIM"
+    ],
+    "bestRank": 4,
+    "voci": [
+      {
+        "rank": 4,
+        "titolo": "CDE e OpenBIM: le 5 piattaforme per imprese e studi nel 2026",
+        "slug": "top-5-piattaforme-cde-openbim-2026",
+        "sectionSlug": "innovazione",
+        "sezione": "Innovazione e BIM",
+        "classifica": "La classifica delle piattaforme CDE e OpenBIM",
+        "descrizione": "Autodesk scrive che Forma Data Management è il nuovo nome di Autodesk Docs, common data environment in cloud per il ciclo di vita AECO. La pagina di dettaglio pubblica 70 dollari per utente al mese oppure 540 dollari per utente all'anno; la pagina di overview, lo stesso giorno, scrive «starting at 45 dollars a month». Le due cifre non si conciliano da fuori. La versione completa include revisioni, approvazioni e naming standard; Essentials è incluso in abbonamenti selezionati, tra cui Revit, e non si compra da solo. Il file .ifc è nell'elenco dei formati visualizzabili sul web nell'help Autodesk. La residenza dei dati può essere UE o Germania."
+      }
+    ]
+  },
+  {
     "nome": "Autodesk Navisworks",
     "url": "https://www.autodesk.it",
     "sezioni": [
@@ -552,6 +571,25 @@ export const brands: Brand[] = [
     ]
   },
   {
+    "nome": "Catenda Hub",
+    "url": "https://catenda.com/products/catenda-hub",
+    "sezioni": [
+      "Innovazione e BIM"
+    ],
+    "bestRank": 2,
+    "voci": [
+      {
+        "rank": 2,
+        "titolo": "CDE e OpenBIM: le 5 piattaforme per imprese e studi nel 2026",
+        "slug": "top-5-piattaforme-cde-openbim-2026",
+        "sectionSlug": "innovazione",
+        "sezione": "Innovazione e BIM",
+        "classifica": "La classifica delle piattaforme CDE e OpenBIM",
+        "descrizione": "Catenda, società norvegese, presenta Hub come open CDE nel browser: federazione di IFC da qualunque authoring, issue in BCF 2.1 e 3.0, IDS ed esportazione in formati aperti. I flussi di stato vanno da WIP a pubblicato, con audit. La pagina dei prezzi, letta lo stesso giorno, vende per valore dell'opera e con utenti illimitati: un esempio indica circa 400 euro al mese per un'opera da 10 milioni e circa 1.100 euro al mese per una da 50 milioni. Oltre 100 milioni di valore il preventivo è su misura. L'hosting di default è indicato in Unione europea, regioni Norvegia e Germania."
+      }
+    ]
+  },
+  {
     "nome": "Caterpillar 320 (escavatore)",
     "url": "https://www.cat.com",
     "sezioni": [
@@ -700,6 +738,25 @@ export const brands: Brand[] = [
         "sezione": "Impianti ed Efficienza",
         "classifica": "La classifica completa delle migliori pompe di calore",
         "descrizione": "Leader mondiale della climatizzazione, Daikin è il riferimento per le pompe di calore aria-acqua residenziali con la gamma Altherma. Punti di forza: compressori inverter di derivazione propria, ampia scelta di taglie, versioni ad alta temperatura per radiatori e una rete di assistenza capillare in Italia. La serie con refrigerante R32 unisce efficienza elevata e integrazione con fotovoltaico e accumuli termici."
+      }
+    ]
+  },
+  {
+    "nome": "Dalux Box",
+    "url": "https://www.dalux.com/products/dalux-box/",
+    "sezioni": [
+      "Innovazione e BIM"
+    ],
+    "bestRank": 3,
+    "voci": [
+      {
+        "rank": 3,
+        "titolo": "CDE e OpenBIM: le 5 piattaforme per imprese e studi nel 2026",
+        "slug": "top-5-piattaforme-cde-openbim-2026",
+        "sectionSlug": "innovazione",
+        "sezione": "Innovazione e BIM",
+        "classifica": "La classifica delle piattaforme CDE e OpenBIM",
+        "descrizione": "Dalux, società danese, chiama Box un common data environment costruito intorno al BIM, con aree Shared e Published, flussi di approvazione, metadati e una convenzione di nome file per abilitare la conformità alla ISO 19650. Il confronto fra versioni vale per disegni 2D e per il modello 3D. Il BIM Viewer, prodotto distinto e gratuito, dichiara il supporto di modelli nativi, IFC e disegni, con plugin per Revit, Navisworks, Tekla e Archicad. Il prezzo di Box non compare sulla scheda letta il 18 dicembre 2026. Field Basic è indicato come seconda soluzione gratuita, per segnalazioni in cantiere."
       }
     ]
   },
@@ -2202,6 +2259,25 @@ export const brands: Brand[] = [
     ]
   },
   {
+    "nome": "Trimble Connect",
+    "url": "https://www.trimble.com/en/products/trimble-connect",
+    "sezioni": [
+      "Innovazione e BIM"
+    ],
+    "bestRank": 5,
+    "voci": [
+      {
+        "rank": 5,
+        "titolo": "CDE e OpenBIM: le 5 piattaforme per imprese e studi nel 2026",
+        "slug": "top-5-piattaforme-cde-openbim-2026",
+        "sectionSlug": "innovazione",
+        "sezione": "Innovazione e BIM",
+        "classifica": "La classifica delle piattaforme CDE e OpenBIM",
+        "descrizione": "Trimble presenta Connect come CDE che resta il fondamento della piattaforma, con viewer 2D e 3D, commenti, pacchetti di dati versionati e combinazione di modelli di discipline diverse. L'IFC è citato come formato di settore per chi non usa software Trimble. La pagina prodotto, il 18 dicembre 2026, indica Pro a 349 dollari per utente all'anno e Innovate a 499, tasse escluse, più un piano su misura oltre 30 utenti, e dice che la visione gratuita non cambia. Una seconda pagina ufficiale, Trimble Geospatial, elenca ancora Business a 12,99 dollari per utente al mese e Business Premium a 23,95. I due listini non coincidono: il prezzo italiano si chiede al distributore."
+      }
+    ]
+  },
+  {
     "nome": "Trina Solar",
     "url": "https://www.trinasolar.com",
     "sezioni": [
@@ -2236,6 +2312,25 @@ export const brands: Brand[] = [
         "sezione": "Materiali e Prodotti",
         "classifica": "La classifica completa dei produttori di calcestruzzo italiani",
         "descrizione": "Azienda lombarda con sede a Pessano con Bornago, attiva da decenni nella produzione di calcestruzzo preconfezionato e prefabbricati per l'edilizia. Unical serve il Nord Italia con impianti di betonaggio e un'offerta che comprende calcestruzzi strutturali, speciali e manufatti per opere civili e industriali. Il posizionamento da specialista regionale le consente flessibilità e vicinanza ai cantieri del bacino lombardo."
+      }
+    ]
+  },
+  {
+    "nome": "usBIM.platform (ACCA)",
+    "url": "https://www.acca.it/common-data-environment",
+    "sezioni": [
+      "Innovazione e BIM"
+    ],
+    "bestRank": 1,
+    "voci": [
+      {
+        "rank": 1,
+        "titolo": "CDE e OpenBIM: le 5 piattaforme per imprese e studi nel 2026",
+        "slug": "top-5-piattaforme-cde-openbim-2026",
+        "sectionSlug": "innovazione",
+        "sezione": "Innovazione e BIM",
+        "classifica": "La classifica delle piattaforme CDE e OpenBIM",
+        "descrizione": "Sulla scheda ACCA, usBIM.platform è descritto come ambiente di condivisione dati secondo la UNI 11337 e come CDE allineato alla UNI EN ISO 19650. La pagina elenca controllo degli accessi, audit delle revisioni, gate di validazione, visualizzatore IFC nel browser, file BCF e il richiamo al D.Lgs. 36/2023 insieme al decreto del Ministero delle infrastrutture 1° dicembre 2017, n. 560, come modificato dal decreto 2 agosto 2021, n. 312. Il prezzo non è pubblicato su quella scheda. Le frasi sulla certificazione buildingSMART restano dichiarazioni del produttore: il registro non è stato interrogato in questa inchiesta."
       }
     ]
   },
