@@ -1,0 +1,161 @@
+{
+  "slug": "scanner-pareti-radar-rilevatore-cavi-tubi-confronto",
+  "title": "Scanner per pareti: come confrontare cavi e tubi rilevabili",
+  "seoTitle": "Scanner per pareti: confronto cavi e tubi | Media Edile",
+  "metaDescription": "Due scanner per pareti da 120 mm possono rilevare oggetti diversi. Confronta cavi, tubi, supporto e limiti dichiarati con una prova ripetibile.",
+  "category": "News",
+  "categorySlug": "news",
+  "section": "Materiali e Prodotti",
+  "sectionSlug": "materiali-prodotti",
+  "tags": [
+    "finiture",
+    "materiali e prodotti"
+  ],
+  "author": "Redazione Il Media Edile",
+  "date": "2026-12-18",
+  "updated": "2026-12-18",
+  "readTime": 11,
+  "answerBox": "Confronta scanner per pareti per tipo di oggetto, supporto e profondità dichiarata in quella condizione. Un massimo comune di 120 mm non rende uguali due modelli. Una lettura negativa non dimostra l’assenza di impianti.",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Per scegliere uno scanner per pareti non basta confrontare il numero di millimetri stampato sulla confezione. La domanda utile è: quale oggetto deve individuare, dietro quale supporto, e come riconosceremo il limite della lettura? Il Bosch GMS 120-27 e il Bosch D-tect 120 riportano entrambi una profondità massima di 120 millimetri, ma dichiarano capacità diverse. Il primo distingue metalli, cavi sotto tensione e montanti di legno nel cartongesso; il secondo dichiara anche cavi non sotto tensione e tubi di plastica pieni d’acqua. Sono differenze che cambiano la specifica d’acquisto, non una garanzia che la parete sia libera quando lo schermo non mostra ostacoli."
+    },
+    {
+      "type": "p",
+      "text": "Il confronto qui usa le schede e il [manuale del GMS 120-27](https://www.bosch-professional.com/binary/manualsmedia/o486023v21_160992AA0S_202410.pdf) consultati il 18 dicembre 2026. Non abbiamo misurato i dispositivi in laboratorio, non stimiamo la percentuale di rilevazioni riuscite e non classifichiamo le offerte commerciali. I modelli servono a mostrare come si confrontano strumenti con finalità diverse anche all’interno dello stesso catalogo. Non ci sono link di affiliazione per questi strumenti. La scelta si gioca sul lavoro reale, sulla qualità delle informazioni già disponibili e sul tipo di dubbio che la squadra deve poter registrare e consegnare a chi prende la decisione."
+    },
+    {
+      "type": "h2",
+      "text": "Prima riga: definisci che cosa stai cercando",
+      "id": "prima-riga-definisci-che-cosa-stai-cercando"
+    },
+    {
+      "type": "p",
+      "text": "La parola «tubo» non basta in un capitolato d’acquisto. Un tratto di rame, una tubazione di plastica piena d’acqua e un corrugato vuoto possono richiedere capacità diverse. Lo stesso vale per un percorso elettrico: il fatto che uno strumento riporti «cavi» non dice da solo se quel campo includa cavi senza tensione. Inizia dalla classe dell’oggetto, annota il supporto e tieni distinta la profondità prevista dall’affidabilità del dato di partenza. Una planimetria arretrata o una foto che non identifica la stanza non danno la stessa informazione di un tracciato verificato."
+    },
+    {
+      "type": "p",
+      "text": "Definisci anche lo scopo della ricerca: riconoscere una zona che merita approfondimento, trovare il centro di un elemento che conosci già oppure documentare una lettura discordante. Sono compiti diversi. L’icona del rilevatore aiuta a produrre un’ipotesi, ma non trasforma tre simboli simili nello schema dei servizi nascosti. Se il lavoro richiede di distinguere una linea del gas da un tubo dell’acqua, non formulare la richiesta come se bastasse una funzione generica di localizzazione. La decisione va rimessa al responsabile e allo specialista competente con le informazioni disponibili, prima di qualsiasi intervento invasivo."
+    },
+    {
+      "type": "p",
+      "text": "Nelle ristrutturazioni di interni, prima di confrontare le schede, può bastare riprendere tre attività ricorrenti e scrivere in fila oggetto, parete e informazione mancante. Per una parete in cartongesso il ricercato può essere un montante; in una parete finita di un bagno può interessare una tubazione non metallica; un terzo caso può richiedere il confronto con un cavo fuori servizio. Non promettere che ciascuno di questi compiti si risolva con la stessa passata e non confondere la descrizione del lavoro più comune con quella dell’intervento più delicato."
+    },
+    {
+      "type": "h2",
+      "text": "Come confrontare due scanner che riportano entrambi 120 millimetri",
+      "id": "come-confrontare-due-scanner-che-riportano-entrambi-120-millimetri"
+    },
+    {
+      "type": "p",
+      "text": "La [documentazione ufficiale Bosch del GMS 120-27](https://www.bosch-professional.com/it/it/detector-gms-120-27/) pubblica quattro valori distinti nel materiale informativo ufficiale: fino a 120 millimetri per i metalli non ferrosi come il rame, 100 per i ferrosi, 50 per i cavi sotto tensione nelle condizioni indicate e 30 per i montanti in legno nelle pareti in cartongesso. Sono massimi dichiarati per categorie diverse, non quattro risultati ottenuti sulla stessa parete. In particolare, il riquadro di confronto va letto con le note del produttore: condizioni sfavorevoli possono ridurre il campo utile, e la capacità riservata ai cavi sotto tensione non va riclassificata come capacità generale su qualunque percorso nascosto."
+    },
+    {
+      "type": "p",
+      "text": "Nella [scheda Bosch D-tect 120](https://www.bosch-professional.com/it/it/products/wallscanner-d-tect-120-0601081301) il produttore dichiara l’impiego del radar e la rilevabilità di tubi di plastica pieni d’acqua e di cavi non sotto tensione, oltre alle altre categorie elencate. Non attribuiamo a questo modello la rilevazione di tubi di plastica vuoti per il solo fatto che la dichiara un altro scanner. Il massimo di 120 millimetri non equivale a una profondità valida per ogni oggetto della lista. Metti in una colonna «classe dichiarata» e, in un’altra, «supporto e limite applicabili da scheda o manuale». Se manca il secondo dato, chiedilo per iscritto invece di copiare il massimo nella casella."
+    },
+    {
+      "type": "p",
+      "text": "Per un confronto a tre, la [scheda Bosch D-tect 200 C](https://www.bosch-professional.com/it/it/products/wallscanner-d-tect-200-c-0601081608) esplicita, fra le altre classi, anche i tubi di plastica vuoti. Sulla variante consultata pubblica come massimi 200 millimetri nel calcestruzzo asciutto, 60 nel calcestruzzo a inizio indurimento e 80 negli altri tipi di parete. Non sono limiti da sommare né una promessa su ogni classe di oggetto. È un esempio di perché perfino due numeri presi dalla scheda dello stesso apparecchio non si sostituiscono fra loro: prima bisogna sapere se il supporto del lavoro appartiene alla condizione descritta e se le altre note consentono il confronto."
+    },
+    {
+      "type": "h2",
+      "text": "Il limite che pesa di più può essere il supporto",
+      "id": "il-limite-che-pesa-di-piu-puo-essere-il-supporto"
+    },
+    {
+      "type": "p",
+      "text": "Una rete o un elemento metallico possono interferire con l’interpretazione della lettura. Per i cavi, Bosch segnala per il GMS 120-27 circostanze in cui il segnale non arriva allo strumento: fra gli esempi figurano una parete umida e una lamina metallica. Non serve convincersi che queste condizioni siano sempre presenti; serve non comprare il rilevatore ipotizzando che non capitino mai. Se la squadra lavora spesso su rivestimenti o pareti di composizione incerta, chiedi che il venditore spieghi cosa è possibile dedurre e cosa non lo è in quello scenario."
+    },
+    {
+      "type": "p",
+      "text": "Una pittura fresca, una controparete e uno strato aggiunto per una vecchia ristrutturazione non raccontano da soli la composizione dietro il fronte. Ciò che cambia per l’acquisto è se riuscite a classificare il supporto prima della lettura. Per esempio, un’attrezzatura destinata a interventi in serie sugli allestimenti conosciuti può essere valutata su un campione rappresentativo; uno strumento che viaggia tra edifici diversi avrà bisogno di un metodo per riconoscere quando il campione non è rappresentativo affatto. Non inserire nella richiesta «risolve tutte le pareti» come se fosse una classe misurabile."
+    },
+    {
+      "type": "p",
+      "text": "Fai spazio anche a due esiti che vengono troppo spesso confusi: «l’apparecchio non ha segnalato un oggetto nel punto esaminato» e «non abbiamo potuto esaminare adeguatamente quel punto». Nel secondo caso possono mancare contatto, accesso o condizioni compatibili con le istruzioni; nel primo la risposta può comunque essere condizionata dal bersaglio e dal supporto. In entrambi i casi non si è dimostrata l’assenza di impianti. Dare a questi esiti due righe separate nella scheda della squadra rende il confronto tra strumenti più utile di un giudizio ridotto a una spunta verde."
+    },
+    {
+      "type": "h2",
+      "text": "Un confronto ripetibile, senza usare una parete reale come banco prova",
+      "id": "un-confronto-ripetibile-senza-usare-una-parete-reale-come-banco-prova"
+    },
+    {
+      "type": "p",
+      "text": "Ecco un esempio ipotetico di valutazione d’acquisto. Una ditta dispone di un campione dimostrativo inerte preparato dal fornitore e documentato su un disegno, con cinque posizioni distinte: legno dietro lastra, rame, tubo di plastica pieno d’acqua e isolato dal resto dell’impianto, tubo di plastica vuoto, una posizione priva di inserti. Il campione non è una parete occupata, non contiene circuiti alimentati e non viene forato. Si misura la capacità di leggere un oggetto noto e di riferire il dubbio, non la condotta da tenere su dispositivi in tensione o su un impianto vero."
+    },
+    {
+      "type": "p",
+      "text": "Nel piano di prova, ogni addetto riceve la stessa scheda e le istruzioni del modello, senza conoscere in anticipo la matrice delle posizioni. Prima si registra la lettura, poi si confronta con il disegno. Tre annotazioni sono sufficienti per iniziare: oggetto indicato, area o punto segnalato e grado d’incertezza secondo le categorie del costruttore. Quando la modalità selezionata non rende confrontabili due letture, il risultato va marcato come non comparabile. Tenere traccia dell’ordine evita che chi prova il secondo rilevatore riconosca la posizione solo perché l’ha già vista con il primo."
+    },
+    {
+      "type": "p",
+      "text": "Supponiamo che l’addetto debba soprattutto confrontare una posizione dove è presente un tubo pieno e una dove c’è soltanto la lastra. Se uno strumento non dichiara quella classe di oggetti, il risultato non è il modo per reinserirla surrettiziamente nella sua scheda: anche un segnale sul campione resta un segnale, non una specifica garantita. Se un apparecchio la dichiara, una mancata indicazione va invece registrata insieme a materiale, modalità e condizioni per capire se il campione rientrava nel campo di applicazione. Non assegnare un punteggio complessivo che permetta a tre letture facili di nascondere la mancata risposta sul requisito che ti interessa."
+    },
+    {
+      "type": "p",
+      "text": "Una posizione senza inserto è utile per osservare come si gestisce un avviso spurio nel campione, ma non dimostra niente sull’assenza di servizi nella parete del cliente. Cambiare il materiale davanti all’oggetto può modificare la risposta; anche questo è un criterio per evitare di generalizzare il risultato. Una prova dimostrativa serve a scegliere cosa approfondire nel preventivo, non a trasferire un tasso di successo al cantiere. Dichiararla come comparazione di laboratorio o incorporarla come unica prova di sicurezza produrrebbe un risultato più preciso in apparenza e meno utile nella pratica."
+    },
+    {
+      "type": "h2",
+      "text": "Che cosa mettere a confronto nel preventivo",
+      "id": "che-cosa-mettere-a-confronto-nel-preventivo"
+    },
+    {
+      "type": "p",
+      "text": "In una richiesta al fornitore, identifica il codice preciso, il manuale di riferimento, le categorie di oggetti dichiarate e i limiti relativi al supporto prevalente. Indica se hai bisogno di un riferimento di posizione semplice oppure di conservare un’immagine associabile a un punto di una parete. Per esempio, nella [scheda Bosch D-tect 200 C](https://www.bosch-professional.com/it/it/products/wallscanner-d-tect-200-c-0601081608) è dichiarata la documentazione mediante screenshot. Un’immagine priva di riferimenti non ha però lo stesso valore di una traccia con data, luogo e nella quale sia chiaro che cosa il dispositivo stava visualizzando. Decidi chi raccoglie queste informazioni se la dotazione viene acquistata."
+    },
+    {
+      "type": "p",
+      "text": "Controlla poi come l’attrezzatura entra nella giornata di lavoro: batteria e caricatore inclusi, custodia, possibilità di individuare il manuale per codice, tempo di familiarizzazione e percorso per l’assistenza. Non diamo un prezzo medio perché la dotazione e le condizioni possono differire. È più utile chiedere due offerte comparabili su quel codice che due cifre per strumenti genericamente chiamati radar. Se richiedi una dimostrazione, dichiara prima il muro o la parete rappresentativa e il bersaglio rilevante: una bella schermata su un campione scelto senza questi vincoli non risponde al fabbisogno."
+    },
+    {
+      "type": "p",
+      "text": "Se il bisogno di documentare è raro, un’offerta di noleggio o assistenza specialistica può meritare un confronto separato dall’acquisto. Scrivi quale parte del compito rimane alla squadra, chi fornisce la lettura e chi si assume la decisione tecnica. Confrontare uno strumento da solo con un servizio senza distinguere i due perimetri spesso porta a giudicare il prodotto per qualcosa che il venditore non offre. Un servizio di approfondimento è particolarmente utile quando prevalgono supporti sconosciuti o casi anomali e l’uso al banco non rappresenta il lavoro che fate."
+    },
+    {
+      "type": "h2",
+      "text": "La decisione da riportare alla squadra",
+      "id": "la-decisione-da-riportare-alla-squadra"
+    },
+    {
+      "type": "p",
+      "text": "Prima di consegnare il rilevatore a chi lo userà, chiarisci cosa si può citare sul verbale: modello, zona osservata, supporto conosciuto o presunto, modalità usata, indizio trovato ed eventuali punti non leggibili. Allegare informazioni di progetto, fotografie identificabili e verifiche specialistiche aiuta a non ripetere una prova senza sapere dove o perché. Una schermata può essere una prova utile dell’osservazione, ma non è una qualificazione di un oggetto ignoto. In presenza di informazioni discordanti, sospendi le lavorazioni che potrebbero interessare il manufatto fino a verifica competente: non lasciare a chi deve usare l’utensile l’onere di interpretare da solo la sicurezza del punto."
+    },
+    {
+      "type": "p",
+      "text": "Se due dispositivi promettono la stessa classe, non eliminare subito quello che sembra meno immediato. Chiedi a un secondo operatore di leggere lo stesso risultato già registrato, senza sentire l’interpretazione del collega. Se entrambi descrivono lo stesso limite, la documentazione è abbastanza chiara per il passaggio di consegne. Se uno vede una tubazione e l’altro vede soltanto un’indicazione non classificata, conserva la seconda formulazione finché non hai un riscontro. Valutare la coerenza di questa consegna non richiede stabilire un vincitore assoluto e separa la facilità d’uso dalla capacità di classificazione."
+    },
+    {
+      "type": "p",
+      "text": "Anche dopo l’acquisto, stabilisci quando ripetere una prova sul campione. Una squadra nuova, un prodotto sostituito con una variante o un cambiamento dei supporti prevalenti possono giustificare la ripetizione. Riporta sia il tipo di dubbio sia il riferimento al manuale, e non fissare una frequenza universale che prescinda dal modello e dall’uso. Se lo stesso equivoco emerge in più verbali, prima di cambiare fornitore controlla se nel modulo manca la distinzione tra dato letto e ipotesi dell’operatore. È la stessa cautela che serve quando si confrontano [misuratori di umidità con puntali o scansione](https://www.mediaedile.it/materiali-prodotti/misuratori-umidita-pareti-puntali-scansione): uno strumento produce un’informazione, non sostituisce la decisione tecnica."
+    },
+    {
+      "type": "p",
+      "text": "Prima di decidere, rileggi le tre colonne della tua matrice: classi effettivamente richieste, prove disponibili sul supporto rilevante e limiti da dichiarare quando la lettura non basta. Un rilevatore semplice è sensato se fa quello che serve e accetti esplicitamente le esclusioni; passare a un radar ha senso se aggiunge una capacità dichiarata pertinente al lavoro, non perché mostra una profondità massima diversa. Se nessuna scheda chiude il dubbio, fermati al confronto o richiedi un approfondimento. L’acquisto migliore non è quello che produce l’icona più convincente, ma quello che aiuta chi lavora a distinguere bene un dato da una supposizione."
+    }
+  ],
+  "faq": [
+    {
+      "q": "120 mm significa la stessa portata per tutti gli oggetti?",
+      "a": "No. Il massimo si riferisce alle condizioni e alle classi descritte dal produttore. Verifica la voce riferita al tuo oggetto e al supporto."
+    },
+    {
+      "q": "Lo scanner distingue ogni tubo in plastica?",
+      "a": "No. Verifica se il modello dichiara tubi pieni, vuoti o entrambi, poi leggi le condizioni di impiego."
+    },
+    {
+      "q": "Se non appare nulla, posso ritenere libera la parete?",
+      "a": "No. Un mancato segnale non esclude un servizio nascosto; verifica gli elaborati e chiedi conferma al tecnico competente."
+    }
+  ],
+  "noInfographic": true,
+  "coverCaption": "Immagine illustrativa generata con IA: non raffigura un modello commerciale né documenta una prova.",
+  "coverAlt": "Una mano guantata presenta uno scanner senza marchio contro una parete da verificare.",
+  "socialImage": {
+    "src": "/images/scanner-pareti-radar-rilevatore-cavi-tubi-confronto-og.jpg",
+    "width": 1200,
+    "height": 630
+  }
+}
