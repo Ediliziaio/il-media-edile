@@ -1,0 +1,442 @@
+{
+  "slug": "computo-metrico-contabilita-lavori-2027",
+  "title": "Computo metrico e contabilità lavori 2027: sei piattaforme a confronto",
+  "seoTitle": "Computo e contabilità 2027: 6 software | Media Edile",
+  "metaDescription": "Confronto 2027 di sei piattaforme per computo e contabilità: PriMus, STR Vision CPM, Regolo, Pitagora, Mosaico e Allplan. Prezzari, IFC, SAL e licenze.",
+  "category": "News",
+  "categorySlug": "news",
+  "section": "Innovazione e BIM",
+  "sectionSlug": "innovazione",
+  "tags": [
+    "computo metrico",
+    "contabilità lavori",
+    "software edilizia",
+    "BIM",
+    "prezzari",
+    "IFC"
+  ],
+  "author": "Redazione Il Media Edile",
+  "date": "2026-12-19",
+  "updated": "2026-12-19",
+  "readTime": 22,
+  "answerBox": "Al 19 dicembre 2026 le sei piattaforme da confrontare per il computo metrico estimativo e la contabilità dei lavori nel 2027 sono ACCA PriMus, TeamSystem Construction Project Management (già STR Vision CPM), Namirial Regolo, Blumatica Pitagora, DigiCorp CONCANT nella Suite Mosaico e Allplan con lo SmartCatalog. L'ordine è un giudizio redazionale sul ciclo documentato, dai prezzari regionali agli atti del SAL. L'allegato I.14 del codice dei contratti regola i prezzari; gli atti contabili stanno nell'allegato II.14. I listini assenti dalle schede non sono stati stimati.",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Il software di computo metrico estimativo, alla vigilia del 2027, non si sceglie dal nome che lo studio ha sempre usato. Si sceglie dal documento che dovrà restare coerente quando cambia l'edizione del prezzario, quando il modello IFC viene sostituito e quando il direttore dei lavori firma il libretto delle misure. Il 19 dicembre 2026 la redazione ha confrontato sei piattaforme indicate per imprese edili e studi tecnici: ACCA PriMus, TeamSystem Construction Project Management, la linea che prosegue STR Vision CPM, Namirial Regolo, Blumatica Pitagora, DigiCorp CONCANT dentro la Suite Mosaico, e Allplan con il percorso di computo 5D basato sullo SmartCatalog. L'ordine pesa ciò che le pagine ufficiali documentano. Non è una quota di mercato."
+    },
+    {
+      "type": "p",
+      "text": "Il confronto dell'11 dicembre, pubblicato in questa testata come [top 5 dei software di computo metrico 2026](https://www.mediaedile.it/innovazione/top-5-software-computo-metrico-2026), riguardava cinque programmi e includeva Euclide. Qui il perimetro è un altro: sei piattaforme, l'orizzonte dei prezzari 2026 e 2027, e la distinzione tra l'allegato che forma i prezzi e l'allegato che tiene la contabilità. Le pagine dei produttori e i testi normativi sono stati letti il 19 dicembre 2026. Un listino, una delibera regionale o una release possono cambiare il giorno dopo. Dove la scheda non pubblica un prezzo, il prezzo non compare."
+    },
+    {
+      "type": "h2",
+      "id": "due-allegati",
+      "text": "Prezzari e SAL non stanno nello stesso allegato del codice"
+    },
+    {
+      "type": "p",
+      "text": "Una precisazione evita un errore di capitolato. L'allegato I.14 del [decreto legislativo 31 marzo 2023, n. 36](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2023-03-31;36), richiamato dall'articolo 41, comma 13, si intitola «Criteri di formazione ed aggiornamento dei prezzari regionali». Non è l'allegato dei documenti contabili. Il libretto delle misure, il registro di contabilità, lo stato di avanzamento e il conto finale sono disciplinati dall'allegato II.14, articolo 12, sulla direzione dei lavori. Un programma che «è aggiornato al codice» deve dire quale dei due testi copre: la formazione del prezzo di progetto, la tenuta degli atti in esecuzione, oppure entrambi."
+    },
+    {
+      "type": "p",
+      "text": "L'articolo 41, comma 13, stabilisce che il costo dei prodotti, delle attrezzature e delle lavorazioni si determina, alla data di approvazione del progetto, con i prezzari aggiornati ogni anno dalle regioni e dalle province autonome, oppure con prezzari di stazioni appaltanti autorizzate dal Ministero delle infrastrutture e dei trasporti. L'allegato I.7, articolo 31, chiede che al computo metrico estimativo si applichino quei prezzi unitari e che le quantità si ricostruiscano dagli elaborati. Se la voce manca, l'analisi usa i costi elementari, le spese generali e l'utile. L'allegato I.14, articolo 5, scrive la stessa catena in formula: il prezzo della lavorazione è il costo tecnico più le spese generali più l'utile. Le spese generali stanno tra il 13 e il 17 per cento del costo tecnico. L'utile è il 10 per cento della somma dei due. L'intervallo che ne risulta è tra 1,243 e 1,287 volte il costo tecnico. Tutti i prezzi pubblicati sono al netto dell'IVA."
+    },
+    {
+      "type": "p",
+      "text": "Un esempio aritmetico, non un prezzo di listino. Se il costo tecnico di una voce è 100 e si adotta il 15 per cento di spese generali, la spesa generale è 15. L'utile è il 10 per cento di 115, cioè 11,5. Il prezzo della lavorazione è 126,5, pari a 1,265 volte il costo tecnico. Il software che fa l'analisi deve mostrare i tre addendi e la percentuale scelta. Portare le spese generali dal 15 al 17 non è un arrotondamento: l'allegato I.14 lega quella percentuale alle condizioni del lavoro, e la Lombardia, nella pagina del prezzario 2026, conferma la possibilità di rimodulare il coefficiente al 16 o al 17 per cento in funzione delle difficoltà di cantiere."
+    },
+    {
+      "type": "h3",
+      "text": "Validità annuale, open data e codifica verso il BIM"
+    },
+    {
+      "type": "p",
+      "text": "L'articolo 4 dell'allegato I.14 fissa il calendario che nel passaggio d'anno pesa più di qualsiasi funzione del programma. I prezzari cessano di avere validità al 31 dicembre e possono essere usati in via transitoria fino al 30 giugno dell'anno successivo per i progetti a base di gara la cui approvazione sia intervenuta entro quella data. Per un progetto di fattibilità tecnica ed economica approvato entro il 30 giugno si può usare il prezzario dell'anno precedente; dopo il 30 giugno il progetto a base di gara si rivede con il prezzario vigente. Per un esecutivo approvato entro il 30 giugno si usa l'elenco prezzi del livello precedente; i prezzi ulteriori possono venire dal prezzario dell'anno precedente. La versione ufficiale è quella pubblicata sul bollettino regionale, sul sito della regione e sul Servizio Contratti Pubblici del Ministero. L'articolo 1 chiede che i prezzari siano gratuiti e disponibili in formato open data."
+    },
+    {
+      "type": "p",
+      "text": "Lo stesso allegato, all'articolo 2, comma 7, nel testo vigente, prevede che nei prezzari le voci siano redatte in modo progressivo anche con codifiche capaci di interagire con i metodi di gestione informativa digitale. La definizione del sistema è demandata al tavolo di coordinamento. Per chi compra un software questo significa una cosa pratica: il prezzario 2027 non è solo un file di prezzi. Può portare codici, analisi e, in alcune regioni, attributi pensati per il modello. Il programma deve mostrare edizione, territorio e codice della voce, e deve poter aggiornare un computo quando esce l'edizione nuova, senza cancellare un'analisi scritta a mano."
+    },
+    {
+      "type": "h2",
+      "id": "prezzari-2026-2027",
+      "text": "Prezzari 2026 e 2027: tre regioni, tre stati di pubblicazione"
+    },
+    {
+      "type": "p",
+      "text": "Al 19 dicembre 2026 le regioni non sono allineate, e il software non può fingere che lo siano. La [Regione Toscana](https://prezzariollpp.regione.toscana.it/2027) ha approvato il prezzario dei lavori 2027 con delibera di giunta n. 1500 del 30 novembre 2026, di concerto con il provveditorato interregionale. La pagina ufficiale lo dichiara valido dal 1° gennaio 2027 al 31 dicembre 2027, con uso transitorio fino al 30 giugno 2028 per i progetti a base di gara approvati entro quella data, alle condizioni che la stessa pagina richiama sull'articolo 17 e sull'allegato I.3. Tra le novità indicate ci sono la riscrittura in ottica BIM degli articoli delle famiglie, ulteriori articoli IFC in tutte le province, e file scaricabili in CSV, XLS, PDF, XML e IFC, oltre agli open data regionali."
+    },
+    {
+      "type": "p",
+      "text": "La [Regione Lombardia](https://www.regione.lombardia.it/infrastrutture-trasporti-e-mobilita/opere-pubbliche/prezzario-regionale-dei-lavori-pubblici/ser-prezzario-infr), nella pagina consultata lo stesso giorno, descrive ancora l'aggiornamento 2026, approvato con D.G.R. n. XII/6071 del 27 aprile 2026 e pubblicato sul BURL n. 19 del 4 maggio 2026. Le voci portano il prefisso LOM261. L'edizione conta circa 40.000 voci, di cui circa la metà di opere compiute, più circa 20.000 analisi in chiaro. Il costo medio orario del lavoro è aggiornato con le tabelle del decreto direttoriale n. 23 del 26 marzo 2026 del Ministero del lavoro. La pagina dice che l'aggiornamento 2026 vale fino al 31 dicembre 2026 e può essere usato in via transitoria fino al 30 giugno 2027, nei limiti dell'articolo 4 dell'allegato I.14. I formati dichiarati sono PDF, XLS, HTML e XML; in caso di contrasto prevale il PDF."
+    },
+    {
+      "type": "p",
+      "text": "In Campania la [pagina del prezzario 2026](https://prezzario.regione.campania.it/2026) indica la delibera di giunta n. 14 del 29 gennaio 2026, pubblicata sul BURC n. 6 del 2 febbraio 2026, con cessazione di validità al 31 dicembre 2026 e uso transitorio fino al 30 giugno 2027. Il portale espone anche una pagina intitolata Prezzario Lavori 2027, consultata il 19 dicembre 2026, che invita a consultare la versione digitale e non riporta, nel testo letto, il numero della delibera di approvazione. Non si scrive quindi che l'edizione campana 2027 sia già l'atto ufficiale al posto della 2026. Si annota che il portale ha aperto quella pagina, e si rilegge la delibera prima di chiudere un computo a base di gara."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Toscana: edizione 2027 approvata il 30 novembre 2026, valida dal 1° gennaio 2027, con file IFC dichiarati per provincia",
+        "Lombardia: la pagina ufficiale, al 19 dicembre 2026, descrive ancora l'aggiornamento 2026 e il transitorio fino al 30 giugno 2027",
+        "Campania: la pagina 2026 documenta la delibera n. 14/2026; la pagina 2027 esiste, senza delibera nel testo letto",
+        "In tutti e tre i casi la fonte del prezzo di progetto resta l'articolo 41, comma 13, non il listino interno dell'impresa"
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "revisione-prezzi",
+      "text": "Revisione prezzi: il SAL del 2027 usa gli indici TOL, non il prezzario nuovo"
+    },
+    {
+      "type": "p",
+      "text": "Il prezzario serve a costruire il costo di progetto. La revisione del contratto in corso è un altro calcolo. L'articolo 60 del codice, come modificato dal decreto legislativo 31 dicembre 2024, n. 209, rende obbligatorie le clausole di revisione. Per i lavori la clausola si attiva se il costo varia, in aumento o in diminuzione, di oltre il 3 per cento, e opera nella misura del 90 per cento del valore eccedente, sulle prestazioni da eseguire. Per servizi e forniture la soglia resta il 5 per cento e la misura l'80 per cento. L'allegato II.2-bis disciplina modalità e indici. Il [decreto direttoriale MIT n. 743 del 30 marzo 2026](https://www.mit.gov.it/normativa/decreto-dirigenziale-n-743-del-30-03-2026), pubblicato il 27 aprile 2026, adotta gli indici ISTAT delle tipologie omogenee di lavorazioni. L'[ISTAT](https://www.istat.it/notizia/i-nuovi-indici-di-costo-per-le-tipologie-omogenee-di-lavorazioni-tol/) ha avviato da aprile 2026 la diffusione mensile di 20 indici. L'[ANCE](https://ance.it/2026/04/pubblicati-gli-indici-di-costo-per-tipologie-omogenee-di-lavorazioni-tol-per-la-revisione-prezzi-nei-lavori-pubblici/) ricorda che i tre precedenti indici di costo di costruzione restano utilizzabili solo a fini statistici."
+    },
+    {
+      "type": "p",
+      "text": "Il decreto, all'articolo 2, applica i nuovi indici alle procedure avviate dalla data di efficacia. Nei limiti del quadro economico, le stazioni appaltanti possono applicarli in via convenzionale anche a contratti non ancora stipulati e a stati di avanzamento relativi a lavorazioni eseguite e contabilizzate da quella data, anche in deroga alle clausole già inserite. Un software che aggiorna il computo al prezzario 2027 non ha, per ciò solo, calcolato la revisione. La revisione si ricostruisce con l'indice sintetico, il mese di riferimento e le prestazioni da eseguire. Il [caro materiali](https://www.mediaedile.it/mercato/caro-materiali-costruzione-2026) spiega perché la clausola esiste. Non sostituisce il decreto 743."
+    },
+    {
+      "type": "quote",
+      "text": "La contabilità dei lavori è effettuata mediante l'utilizzo di programmi di contabilità digitale, che usano formati aperti non proprietari, al fine di non limitare la concorrenza tra i fornitori di tecnologie.",
+      "source": "Allegato II.14, articolo 12, comma 10, decreto legislativo 31 marzo 2023, n. 36, testo vigente"
+    },
+    {
+      "type": "h2",
+      "id": "criteri",
+      "text": "Sei criteri, gli stessi per tutte le piattaforme"
+    },
+    {
+      "type": "p",
+      "text": "Il confronto del 19 dicembre 2026 usa sei domande, tutte ancorate a una pagina ufficiale o a un testo normativo. La prima: il prodotto documenta il computo estimativo e, nello stesso flusso o in un modulo dichiarato, gli atti della contabilità pubblica? La seconda: quale prezzario dichiara di leggere, e se l'aggiornamento di edizione è descritto? La terza: la revisione prezzi o il decreto 743 sono nominati, oppure la scheda si ferma alla formula «norme vigenti»? La quarta: il percorso IFC o BIM 5D è nel prodotto di computo, in un modulo separato, o solo nell'authoring? La quinta: la licenza è gratuita, perpetua, modulare, in abbonamento o cloud, e il prezzo è scritto? La sesta: il file che esce può essere riaperto da un altro soggetto, in un formato che il produttore dichiara di scambio?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Ciclo documentato: elenco prezzi, analisi, computo, quadro economico, libretto, registro, SAL",
+        "Prezzari: regionali e camerali, edizione visibile, aggiornamento del computo già redatto",
+        "Revisione: richiamo verificabile al decreto 743 o all'allegato II.2-bis, non solo uno slogan",
+        "IFC e 5D: lettura del modello, regole di misura, oggetti non computati, aggiornamento se il file cambia",
+        "Licenza e formato di scambio, senza stime della redazione sui prezzi assenti"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Il rapporto qualità-prezzo non è un punteggio. Senza listino ufficiale sarebbe una cifra inventata. Per lo stesso motivo non si vota l'assistenza se l'orario non è in pagina. Il metodo delle classifiche è in [Chi siamo](https://www.mediaedile.it/chi-siamo): nessuna posizione si compra. Chi deve anche scegliere l'ambiente in cui il modello viene condiviso trova il quadro nella guida sulle [piattaforme CDE e OpenBIM](https://www.mediaedile.it/innovazione/top-5-piattaforme-cde-openbim-2026). Qui il file IFC entra solo come fonte di quantità."
+    },
+    {
+      "type": "h2",
+      "id": "confronto",
+      "text": "Le sei piattaforme: il confronto ragionato"
+    },
+    {
+      "type": "p",
+      "text": "La graduatoria mette in cima gli strumenti la cui documentazione, letta insieme, copre il computo, un percorso di scambio e, dove serve, gli atti della contabilità. Allplan resta nel confronto perché il tema assegnato lo include come piattaforma di computo 5D. Non viene trattato come se la scheda italiana descrivesse il libretto e il certificato di pagamento: quelle funzioni, nelle pagine Allplan lette, sono rinviate ai software di contabilità con cui il computo si esporta."
+    },
+    {
+      "type": "ranking",
+      "title": "Sei piattaforme per computo metrico estimativo e contabilità lavori",
+      "items": [
+        {
+          "rank": 1,
+          "name": "ACCA PriMus",
+          "url": "https://www.acca.it/software-computo-metrico-contabilita-lavori",
+          "text": "Sulla scheda consultata il 19 dicembre 2026 ACCA descrive PriMus per computo, prezzari, capitolati, cronoprogramma, direzione lavori e contabilità di opere pubbliche e private, con libretto, registro e stato di avanzamento. Il computo si collega a modelli IFC. PriMus-IFC, nel Power Pack, lavora nel browser dentro usBIM, apre anche una federazione di modelli e ricalcola se il modello cambia. L'interscambio dichiarato è il formato XPWE, con specifiche libere. Le edizioni sono PriMus completo, PriMus-P per stima e preventivi, e PriMus-DCF gratuito. La banca dati in scheda è indicata in oltre 8 milioni di voci; la pagina BIM 5D parla di oltre 10 milioni su Prezzari-net. Un prezzo in euro non è pubblicato."
+        },
+        {
+          "rank": 2,
+          "name": "TeamSystem CPM, già STR Vision CPM",
+          "url": "https://cpm.teamsystemconstruction.com/",
+          "text": "TeamSystem presenta CPM come piattaforma cloud di preventivi, controllo costi, pianificazione BIM e cantiere, evoluzione della linea STR Vision. Il modulo QTO importa IFC architettonici, strutturali e impiantistici, naviga il modello senza plug-in e tiene l'articolo collegato agli oggetti. La pagina di contabilità elenca libretto, registro, SAL, sommario, certificato di pagamento e libretto dei ferri, e dichiara la conformità al decreto 7 marzo 2018, n. 49. Il sito CPM dichiara la certificazione IFC di buildingSMART International. Allplan Italia documenta l'esportazione del computo da SmartCatalog verso TeamSystem CPM. Un listino pubblico non risulta sulle pagine lette."
+        },
+        {
+          "rank": 3,
+          "name": "Blumatica Pitagora",
+          "url": "https://www.blumatica.it/software-gratuito-computo-metrico-e-contabilita-lavori/",
+          "text": "Pitagora è descritto come software completo e gratuito di computo e contabilità, con prezzari d'Italia inclusi e compatibilità XPWE. La pagina, letta il 19 dicembre 2026, indica l'aggiornamento al correttivo D.Lgs. 209/2024 e il calcolo della revisione nei SAL con gli indici del decreto direttoriale MIT n. 743/2026, efficace dal 27 aprile 2026. La versione 9.5.0.0 risulta rilasciata il 10 dicembre 2026. Il computo da IFC sta nel prodotto distinto Blumatica BIM Computo, che può creare o aggiornare un file Pitagora. Il prezzo di BIM Computo non è attribuito in questo articolo a una riga di listino dedicata."
+        },
+        {
+          "rank": 4,
+          "name": "Namirial Regolo",
+          "url": "https://www.edilizianamirial.it/software-computo-metrico-contabilita-lavori-regolo/",
+          "text": "Regolo copre elenco prezzi, computo, analisi, cronoprogramma e contabilità a misura, a corpo e in economia, con libretto, registro, sommario, SAL, certificato di pagamento e libretto dei ferri. Gli elenchi regionali, provinciali, delle camere di commercio e altri enti sono nel programma; si importano i prezzari DEI e Legislazione Tecnica nel formato proprietario. Le voci già usate si aggiornano da una edizione nuova. Il BIM documentato è l'add-on dentro Archicad o Namirial BIM. L'app LibrettoMisure è gratuita per Android e iOS. La licenza è modulare. Gli importi di negozio non sono fissati in questo articolo."
+        },
+        {
+          "rank": 5,
+          "name": "DigiCorp CONCANT, Suite Mosaico",
+          "url": "https://www.digicorp.it/suitemosaico/concant/",
+          "text": "DigiCorp, a Pordenone, descrive CONCANT per elenchi e analisi prezzi, computi, cronoprogramma, contabilità a misura, a corpo e in economia, perizie e quadri comparativi. La scheda richiama il D.Lgs. 36/2023 e, per la fase esecutiva, l'allegato II.14. I prezzari si aggiornano via web. CONCANT LT è gratuito per opere private, senza scadenza dichiarata. Il computo da IFC è documentato sul prodotto JOIN, con moduli 3D, 4D e 5D. MOSAICO 360 è la versione cloud, a canone, che l'azienda dichiara certificata ACN. Un prezzo di CONCANT non è nella scheda letta: l'acquisto passa da telefono o store."
+        },
+        {
+          "rank": 6,
+          "name": "Allplan, SmartCatalog e Design2Cost",
+          "url": "https://www.allplan.com/it/prodotti/allplan-2026-funzionalita/",
+          "text": "Allplan Italia, a Trento, presenta lo SmartCatalog come strumento per un computo preciso, integrabile con le soluzioni di preventivazione. La pagina delle funzioni di ALLPLAN 2026 descrive l'editor del catalogo, la ricerca e l'esportazione di distinte. I webinar ufficiali documentano l'esportazione del computo verso TeamSystem CPM, ACCA PriMus e Mastro di 888 Software Products, e richiamano il metodo Design2Cost. Nelle pagine lette il 19 dicembre 2026 non compare un modulo Allplan che tenga libretto, registro e SAL secondo l'allegato II.14. Il prezzo della licenza Allplan non è pubblicato su quelle pagine."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "primus",
+      "text": "PriMus: il ciclo completo, l'XPWE e due cifre sulla banca dati"
+    },
+    {
+      "type": "p",
+      "text": "ACCA, a Bagnoli Irpino, presenta PriMus come la prima scelta di professionisti, imprese e pubbliche amministrazioni. È una frase commerciale. Quello che la [scheda](https://www.acca.it/software-computo-metrico-contabilita-lavori) rende verificabile è il perimetro: computo di opere pubbliche e private, integrazione BIM, cronoprogramma, giornale dei lavori sul cloud, contabilità con libretto, registro e stato di avanzamento, «in linea con le norme vigenti». La scheda letta il 19 dicembre 2026 non nomina il decreto 743. Non si attribuisce quindi a PriMus il calcolo del SAL secondo quel decreto solo perché la contabilità è dichiarata aggiornata."
+    },
+    {
+      "type": "p",
+      "text": "Le tre edizioni contano più dello slogan. PriMus è la soluzione completa. PriMus-P è il software di computo, stima e preventivi. PriMus-DCF è il freeware per listini, elenchi e computi. Un file nato altrove si apre se è XPWE o PWE. ACCA definisce l'XPWE come formato libero, con specifiche a disposizione di altre software house. Se il file è in un altro formato, il freeware PW-CONV lo converte. È il motivo pratico per cui PriMus resta il primo nome quando il committente chiede il file del computo: non perché gli altri non contino, ma perché il formato che più schede dichiarano di leggere è, nella descrizione di ACCA, il suo."
+    },
+    {
+      "type": "h3",
+      "text": "PriMus-IFC nel browser, e lo scarto tra 8 e 10 milioni"
+    },
+    {
+      "type": "p",
+      "text": "Sulla [pagina BIM 5D](https://www.acca.it/bim-5d-software) PriMus-IFC online lavora nel browser dentro usBIM. Si apre il modello o la federazione, si sceglie la lavorazione, si selezionano le entità, si scrive la regola con proprietà e variabili, si controlla il risultato e lo si completa in PriMus online. Se il modello cambia, il comando di ricalcolo riesegue le regole e produce un report delle variazioni. La stessa pagina parla di Prezzari-net con oltre 10 milioni di voci e definisce il software certificato da buildingSMART international. La scheda generale, letta lo stesso giorno, parla di oltre 8 milioni. Le due cifre non si conciliano da fuori: si registra lo scarto e si chiede quale banca dati sia inclusa nella licenza. La certificazione buildingSMART è una dichiarazione della pagina, non un controllo del registro fatto in questa inchiesta."
+    },
+    {
+      "type": "p",
+      "text": "Il Power Pack, in abbonamento annuale a rinnovo tacito, include PriMus-A per l'analisi prezzi e PriMus-IFC. ACCA lo include per i primi quattro mesi all'acquisto e per i primi dodici mesi se si compra l'aggiornamento. La scheda dice anche che il pacchetto dà una seconda copia senza chiave hardware. L'assistenza telefonica è indicata come gratuita, nei giorni feriali dalle 9 alle 13. Un prezzo base in euro non è sulla scheda. Non lo stimiamo."
+    },
+    {
+      "type": "h2",
+      "id": "teamsystem",
+      "text": "STR Vision CPM oggi: TeamSystem CPM dentro la commessa"
+    },
+    {
+      "type": "p",
+      "text": "Chi cerca ancora STR Vision trova, nelle pagine TeamSystem, un prodotto che ha cambiato nome. La pagina [STR Vision diventa TeamSystem Construction](https://www.teamsystem.com/construction/str-vision-admin/) dice che il cambiamento è di nome e che funzioni e servizio restano. Il sito [CPM](https://cpm.teamsystemconstruction.com/) descrive Construction Project Management come piattaforma cloud su Microsoft Azure, con BIM 4D per la pianificazione e BIM 5D per costi e contabilità. Dichiara la certificazione IFC di buildingSMART International e un plugin per Revit che associa articoli di listino agli oggetti e organizza le associazioni per WBS. I listini citati dal plugin sono camerali, provinciali, regionali e DEI."
+    },
+    {
+      "type": "p",
+      "text": "La pagina del [quantity take-off](https://www.teamsystem.com/construction/project-management/funzionalita/bim-per-il-4d-e-il-5d-quantity-take-off/) chiama il prodotto TeamSystem Construction Project Management AI. Il modulo QTO importa l'IFC e lo naviga senza plug-in. Le parti non ancora usate restano visibili. Poiché l'articolo resta collegato agli oggetti, una nuova versione del modello aggiorna il preventivo. La stessa pagina cita l'interoperabilità IFC con Revit, Archicad, Allplan e Tekla, e l'app mobile per libretto misure e rapportini. La [contabilità di cantiere](https://www.teamsystem.com/construction/project-management/funzionalita/contabilita-di-cantiere/) gestisce ribassi, oneri della sicurezza, ritenute, opere a misura, a corpo e in economia, e stampa i documenti da modelli che la pagina dice aggiornati alle ultime normative e tuttavia «in conformità» al decreto 7 marzo 2018, n. 49. Quel decreto è anteriore al codice del 2023. In dimostrazione va chiesto quali stampe seguono l'allegato II.14 vigente."
+    },
+    {
+      "type": "p",
+      "text": "Allplan Italia, il 28 maggio 2025, ha pubblicato la registrazione di un webinar in cui il computo generato con lo SmartCatalog si esporta verso TeamSystem CPM, per contabilità, cronoprogrammi e analisi. È un ponte documentato da Allplan, non una prova che i due prodotti siano un unico acquisto. Il prezzo di CPM non è sulle pagine consultate il 19 dicembre 2026. Per un'impresa strutturata il dato che manca è il canone; il dato che c'è è il perimetro di commessa, più largo di un computo da studio."
+    },
+    {
+      "type": "h2",
+      "id": "pitagora",
+      "text": "Pitagora: licenza a zero e la release che nomina il decreto 743"
+    },
+    {
+      "type": "p",
+      "text": "Blumatica descrive Pitagora come il software gratuito di computo e contabilità, con i prezzari d'Italia inclusi. La pagina letta il 19 dicembre 2026 scrive che il programma è aggiornato al correttivo appalti e alla revisione prezzi con gli indici ISTAT delle tipologie omogenee, e che calcola la revisione del computo e l'importo revisionale nei SAL con gli indici del decreto direttoriale MIT 30 marzo 2026, n. 743. La versione 9.5.0.0 è indicata come rilasciata il 10 dicembre 2026 e richiama la tabella B dell'allegato II.2-bis. È la scheda, tra le sei, che nomina quel decreto in modo esplicito. La quadratura del SAL resta da fare sul testo dell'articolo 60 e sul contratto, non sulla sola frase di release."
+    },
+    {
+      "type": "p",
+      "text": "Il formato di compatibilità dichiarato è l'XPWE. La versione 9, del 24 febbraio 2026, ha introdotto il motore di stampa con esportazione in PDF, RTF, DOCX, XLSX e HTML, il libretto unico per misure e corpo, e i prezzi di contratto collegati a un computo estimativo. Un unico file può coprire progetto, contratto, atti e varianti. [Blumatica BIM Computo](https://www.blumatica.it/software-computo-metrico-estimativo-da-bim-ifc/) è il programma distinto che federa più IFC, mostra gli oggetti non computati e può creare o aggiornare un file Pitagora. La FAQ della scheda dice che, se il file IFC cambia, si riesegue l'importazione. Il prezzo di BIM Computo non viene fissato qui: la pagina non espone un listino dedicato nel corpo della scheda."
+    },
+    {
+      "type": "h2",
+      "id": "regolo",
+      "text": "Regolo: prezzari aggiornabili, atti contabili e BIM dentro l'authoring"
+    },
+    {
+      "type": "p",
+      "text": "Namirial, a Senigallia, descrive Regolo come il foglio di computo per professionisti ed enti. In contabilità il libretto si confronta con il computo di progetto e, per i corpi d'opera, usa un brogliaccio per le aliquote. Libretto, registro, sommario, SAL, certificato e libretto dei ferri escono in automatico. Il cronoprogramma si genera dal computo e si esporta in DXF. Le stampe vanno in RTF e PDF; elenco, analisi, computo, libretto e certificato anche in Excel con formule. È prevista la verifica dei criteri ambientali minimi dei decreti 23 giugno 2022 e 24 novembre 2025 per i componenti edilizi e del decreto 5 agosto 2024 per le strade."
+    },
+    {
+      "type": "p",
+      "text": "I prezzari regionali, provinciali, comunali, delle camere di commercio e di altri enti si aprono dal programma. Si importano DEI e Legislazione Tecnica nel formato proprietario. Una voce si cerca per parola, prezzo o codice, e le voci già usate in un computo o in un libretto si aggiornano da una edizione nuova. È la funzione che serve quando, tra dicembre e gennaio, la regione pubblica l'edizione prevista dall'articolo 41. Sul BIM la [pagina di Regolo BIM](https://www.edilizianamirial.it/regolo-bim/) descrive l'add-on dentro Archicad o Namirial BIM: geometrie, proprietà, materiali e stratigrafie diventano quantità, e l'elemento selezionato nel modello si ritrova nel computo. Non è, sulla pagina letta, un visualizzatore che apre qualsiasi IFC senza l'authoring. Per uno studio che riceve IFC da Revit o da Allplan, la domanda da fare in prova è se il file entra senza passare dal programma di modellazione."
+    },
+    {
+      "type": "p",
+      "text": "L'app LibrettoMisure è gratuita per Android e iOS: in cantiere si associano misure e foto alle voci, poi si importano in Regolo. Il negozio vende moduli separati. Non riportiamo gli importi esposti in vetrina: un articolo del 19 dicembre non deve fissare una promozione del giorno. La scheda non nomina, nel testo letto, il decreto 743. La revisione si verifica in dimostrazione, sul SAL di prova."
+    },
+    {
+      "type": "h2",
+      "id": "mosaico",
+      "text": "Mosaico DigiCorp: CONCANT per gli atti, JOIN per il 5D, cloud a canone"
+    },
+    {
+      "type": "p",
+      "text": "DigiCorp non vende un solo eseguibile chiamato Mosaico. La [Suite Mosaico](https://www.digicorp.it/suitemosaico/) è un insieme di applicativi: CONCANT per il computo, SICANT per la sicurezza, capitolati, manutenzione, office manager, parcelle, costi di cantiere, scadenzario, il plug-in Revit e il modulo di multiutenza. CONCANT è il pezzo che interessa questo confronto. La [scheda](https://www.digicorp.it/suitemosaico/concant/) elenca elenchi e analisi, computi e stime, cronoprogramma, contabilità a misura, a corpo e in economia, perizie, quadri comparativi e modulistica di progettazione, esecuzione e collaudo. Per le opere pubbliche richiama il D.Lgs. 36/2023 e, in particolare, l'allegato II.14 per la fase esecutiva. È l'unica scheda, tra le sei, che nomina quell'allegato in modo esplicito."
+    },
+    {
+      "type": "p",
+      "text": "I prezzari si cercano su uno o su tutti quelli in banca dati, aggiornabile via web. Quando esce una nuova edizione regionale il computo si aggiorna in blocco o in parte, anche solo sui prezzi o solo sulle descrizioni. L'analisi prezzi è descritta per i prezzari che pubblicano il valore della manodopera sulla voce senza la distinta della risorsa. Il cronoprogramma pianifica gli stati di avanzamento. In contabilità si gestiscono anticipazioni, ritenute, monitoraggio distinto tra misura e corpo, e allegati al SAL per sicurezza e manodopera. Le quantità possono arrivare da formule, da disegni AutoCAD, da Revit o da Allplan. L'integrazione con Revit è dichiarata; la lettura IFC del computo 5D sta invece su [JOIN](https://www.digicorp.it/join-bim-tool-2/costi-5d/), prodotto distinto, con moduli 3D, 4D e 5D, regole sugli oggetti IFC e segnalazione degli elementi non computati."
+    },
+    {
+      "type": "p",
+      "text": "[CONCANT LT](https://www.digicorp.it/concant-lt/) è gratuito, senza scadenza dichiarata, per elenchi, richieste di prezzi, computi e stime di opere private. La pagina LT non descrive la contabilità pubblica. [MOSAICO 360](https://www.digicorp.it/mosaico-360/) è la versione cloud, a canone mensile, utilizzabile da browser, che l'azienda dichiara certificata dall'Agenzia per la cybersicurezza nazionale e inserita nel marketplace cloud. La certificazione si riporta come dichiarazione. Le versioni desktop indicate sono Standard con chiave USB, Online e Rent annuale senza chiave. I requisiti desktop citano Windows Vista o superiore. Un prezzo di CONCANT non è nella scheda: si chiede allo store o ai numeri commerciali pubblicati."
+    },
+    {
+      "type": "h2",
+      "id": "allplan",
+      "text": "Allplan: il 5D nasce nel modello, la contabilità esce verso altri programmi"
+    },
+    {
+      "type": "p",
+      "text": "Allplan è nel confronto perché molti studi lo usano per modellare e perché Allplan Italia documenta un percorso di computo metrico estimativo. Non è, nelle pagine lette il 19 dicembre 2026, un sostituto di PriMus, Pitagora, Regolo, CPM o CONCANT per gli atti dell'allegato II.14. La [pagina delle funzioni di ALLPLAN 2026](https://www.allplan.com/it/prodotti/allplan-2026-funzionalita/) descrive l'esportazione di distinte materiali nel formato richiesto e lo SmartCatalog Editor, con ricerca iterativa e catalogo espandibile. Le note di ALLPLAN 2025 collocano il nuovo editor come strumento per accelerare il calcolo delle quantità e alimentare anche soluzioni QTO locali."
+    },
+    {
+      "type": "p",
+      "text": "L'[archivio webinar](https://www.allplan.com/it/webinar/le-registrazioni-dei-webinar/) di Allplan Italia raccoglie i seminari sul computo: concetti base dello SmartCatalog, regole e formule, documentazione con WBS e raggruppatori, e le esportazioni verso TeamSystem CPM, TeamSystem Cantieri, ACCA PriMus e Mastro. Il metodo Design2Cost è descritto come soluzione integrata «dal progetto al costo», per verificare quantità e costi durante le fasi di progettazione. Un comunicato del 2020, ancora raggiungibile dal sito italiano, presentava l'integrazione con Mastro e il metodo Design2Cost; non viene usato qui come prova delle funzioni 2026. La prova 2026 è la pagina delle funzioni e l'archivio webinar."
+    },
+    {
+      "type": "p",
+      "text": "Per uno studio che modella in Allplan la scelta razionale può essere doppia: SmartCatalog per far nascere le quantità nel modello, e uno dei programmi di contabilità per elenco prezzi regionale, analisi, libretto e SAL. Il file IFC resta il ponte verso chi non ha Allplan. L'obbligo di gestione informativa negli appalti, ricostruito nella guida sul [BIM negli appalti pubblici](https://www.mediaedile.it/innovazione/bim-obbligatorio-appalti-2026), aumenta i modelli che arrivano in studio. Non trasforma un authoring in un programma di contabilità. Il prezzo della licenza Allplan non è sulle pagine lette."
+    },
+    {
+      "type": "h2",
+      "id": "tabella",
+      "text": "Tabella: ciclo, IFC, prezzari e licenza al 19 dicembre 2026"
+    },
+    {
+      "type": "p",
+      "text": "La tabella registra solo ciò che le pagine citate dichiarano. «Non in pagina» significa che quel giorno la funzione o il prezzo non erano nella scheda letta. Non significa che la funzione manchi nel prodotto installato."
+    },
+    {
+      "type": "table",
+      "caption": "Confronto sulle schede ufficiali consultate il 19 dicembre 2026",
+      "headers": [
+        "Piattaforma",
+        "Contabilità pubblica dichiarata",
+        "Percorso IFC o 5D",
+        "Prezzari in pagina",
+        "Licenza in pagina"
+      ],
+      "rows": [
+        [
+          "ACCA PriMus",
+          "Libretto, registro, SAL; edizioni P e DCF più strette",
+          "PriMus-IFC nel browser, nel Power Pack",
+          "Banca dati online; regionali con PriMus-DCF",
+          "Power Pack in abbonamento; prezzo base non in scheda"
+        ],
+        [
+          "TeamSystem CPM",
+          "Libretto, registro, SAL, certificato; cita il d.m. 49/2018",
+          "QTO IFC senza plug-in; plugin Revit",
+          "Regionali, camerali, provinciali, DEI sul plugin",
+          "Non pubblicato sulle pagine lette"
+        ],
+        [
+          "Blumatica Pitagora",
+          "File unico fino agli atti; revisione SAL e decreto 743 in pagina",
+          "Prodotto separato BIM Computo",
+          "Prezzari d'Italia inclusi; XPWE",
+          "Pitagora gratuito; BIM Computo da verificare in offerta"
+        ],
+        [
+          "Namirial Regolo",
+          "Libretto, registro, SAL, certificato, libretto ferri",
+          "Add-on dentro Archicad o Namirial BIM",
+          "Regionali, provinciali, camere; DEI e Legislazione Tecnica",
+          "Moduli; importi di negozio non fissati qui"
+        ],
+        [
+          "DigiCorp CONCANT",
+          "Contabilità a misura, corpo, economia; cita l'allegato II.14",
+          "JOIN, prodotto distinto, IFC e Revit",
+          "Prezzari d'Italia aggiornabili via web",
+          "Desktop, Rent, cloud 360; LT gratuito per il privato"
+        ],
+        [
+          "Allplan SmartCatalog",
+          "Non descritta sulle pagine lette; export verso software di contabilità",
+          "Computo nel modello e SmartCatalog; IFC in uscita",
+          "Listini tramite integrazioni dichiarate nei webinar",
+          "Prezzo non pubblicato sulle pagine lette"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "sal-allegato",
+      "text": "SAL e contabilità: che cosa l'allegato II.14 chiede al programma"
+    },
+    {
+      "type": "p",
+      "text": "L'articolo 12 dell'allegato II.14 elenca i documenti contabili tenuti dal direttore dei lavori. Il giornale dei lavori annota, giorno per giorno, l'ordine delle lavorazioni, operai, attrezzature, provviste, meteo, ordini di servizio, sospensioni, riprese e varianti. I libretti di misura contengono la misurazione e la classificazione delle lavorazioni; il direttore cura che siano aggiornati e firmati dall'esecutore. Per i lavori a corpo il libretto registra, a ogni stato di avanzamento, la quota percentuale dell'aliquota eseguita, desunta da valutazioni del direttore, controllabili sul computo da cui le aliquote sono state dedotte. Il registro di contabilità trascrive i libretti e applica i prezzi contrattuali. Il SAL riassume lavorazioni e somministrazioni dall'inizio dell'appalto, ricavato dal registro."
+    },
+    {
+      "type": "p",
+      "text": "Il comma 10 dello stesso articolo chiede che la contabilità sia effettuata con programmi di contabilità digitale che usano formati aperti non proprietari, capaci di garantire autenticità, sicurezza e provenienza dei dati. Se la direzione lavori è affidata a professionisti esterni, il RUP accetta preventivamente il programma e ne verifica affidabilità, idoneità e conformità all'allegato. Un file proprietario che nessun altro apre è quindi un problema di consegna, oltre che di abitudine. L'XPWE, dichiarato libero da ACCA e indicato come compatibilità da Blumatica, è un formato di scambio del computo. Non è, da solo, la prova che il programma di contabilità soddisfi il comma 10. Quella prova si fa sul formato con cui gli atti vengono consegnati e riaperti."
+    },
+    {
+      "type": "h3",
+      "text": "Esempio di passaggio d'anno, non un cantiere reale"
+    },
+    {
+      "type": "p",
+      "text": "Esempio costruito in redazione. Uno studio toscano deve approvare un esecutivo a base di gara il 15 gennaio 2027. Il prezzario 2027 è già approvato dal 30 novembre 2026 e vale dal 1° gennaio: il computo usa quell'edizione, non la 2026, salvo le regole transitorie se l'approvazione fosse caduta entro il 30 giugno con le condizioni scritte dalla regione. Lo stesso studio, la settimana dopo, apre un incarico in Lombardia. Al 19 dicembre 2026 la pagina lombarda descrive ancora l'edizione 2026, valida fino al 31 dicembre e utilizzabile in via transitoria fino al 30 giugno 2027 per i progetti approvati entro quella data. Il programma deve quindi tenere due edizioni, due territori e due codici, e deve impedire che una voce toscana 2027 finisca per trascinamento in un elenco lombardo. Poi, a marzo, il direttore dei lavori emette un SAL su un contratto la cui procedura è partita dopo il 27 aprile 2026. La revisione non si fa sostituendo i prezzi con il prezzario 2027. Si fa con gli indici TOL del decreto 743, se la clausola e il contratto lo prevedono."
+    },
+    {
+      "type": "h2",
+      "id": "prova",
+      "text": "La prova prima dell'ordine: un prezzario, un IFC, un SAL"
+    },
+    {
+      "type": "p",
+      "text": "La prova dura meno di un acquisto sbagliato. Si importa l'edizione del prezzario che la regione ha pubblicato, non un listino dimostrativo. Si verifica che codice, unità, prezzo e analisi restino leggibili. Si aggiorna il computo a una seconda edizione e si controlla che un'analisi scritta a mano non venga sovrascritta. Si apre un IFC vero, se il lavoro lo prevede, e si scrive la regola di misura: superficie netta o lorda, lunghezza per altezza, detrazione dei vuoti. Si modifica il modello e si vede se le righe si aggiornano o si duplicano. Si chiede l'elenco degli oggetti non computati. Si esporta nel formato del committente e si riapre il file con il programma che userà l'altra parte."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Edizione, anno e territorio del prezzario visibili sulla voce",
+        "Aggiornamento di edizione che non cancella le analisi personalizzate",
+        "Regola IFC rileggibile, con oggetti non computati ancora elencati",
+        "Stampa di libretto e SAL confrontabile con l'articolo 12 dell'allegato II.14",
+        "Revisione prezzi ricostruibile con gli indici TOL, distinta dall'aggiornamento del prezzario",
+        "Formato di consegna riapribile fuori dal programma che lo ha prodotto"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Tre casi, senza un committente reale. Lo studio che consegna l'esecutivo ha bisogno di computo, elenco, analisi e del file che la stazione appaltante apre. Se il rup chiede l'XPWE, PriMus o un programma che dichiara quel formato è la scelta del file, anche se il take-off IFC piace di più altrove. L'impresa che tiene preventivo, acquisti e SAL sulla stessa commessa guarda CPM, e in prova include il rapportino mobile. Lo studio che modella in Allplan o in Archicad può tenere il 5D dentro l'authoring, Allplan o Regolo BIM, e portare gli atti in un programma di contabilità. Pitagora copre computo e contabilità a prezzo di licenza zero, con l'IFC su BIM Computo. CONCANT copre gli atti e cita l'allegato II.14, con JOIN se il modello è IFC e con MOSAICO 360 se serve il browser. Il conto si fa sull'offerta, non su questa pagina."
+    },
+    {
+      "type": "h2",
+      "id": "conclusione",
+      "text": "Conclusione: nel 2027 vince il programma che tiene distinti prezzo, modello e SAL"
+    },
+    {
+      "type": "p",
+      "text": "PriMus resta in cima perché la scheda copre il ciclo, pubblica un formato di scambio che altri nominano, offre un freeware per leggere listini e computi e un percorso IFC nel browser, pur senza un prezzo base in pagina e con due cifre diverse per la banca dati. TeamSystem CPM, erede di STR Vision, è la piattaforma da commessa: QTO collegato, contabilità, plugin Revit, ponte documentato da Allplan, listino assente e un richiamo ancora aperto al decreto del 2018. Pitagora è la licenza a zero con la pagina più esplicita sul decreto 743, e con l'IFC spostato su BIM Computo. Regolo è il computo modulare, i prezzari aggiornabili sulle voci già usate e il BIM dentro Archicad o Namirial BIM. CONCANT è la suite che cita l'allegato II.14, aggiorna i prezzari via web e separa il gratuito del privato, il desktop e il cloud. Allplan è il 5D dell'authoring: SmartCatalog, Design2Cost ed export verso i programmi di contabilità, senza che le pagine lette gli attribuiscano il libretto e il SAL."
+    },
+    {
+      "type": "p",
+      "text": "Nessuna di queste sei piattaforme approva un prezzario al posto della regione, e nessuna firma il SAL al posto del direttore dei lavori. L'allegato I.14 dice come si forma il prezzo e fino a quando un'edizione resta usabile. L'allegato II.14 dice quali atti compongono la contabilità e chiede programmi digitali con formati aperti. Il decreto 743 dice quali indici usare per la revisione. Il software che vale l'acquisto, il 19 dicembre 2026, è quello che supera la prova sul file vero: prezzario dell'anno e del territorio, regola di misura rileggibile, stampa contabile confrontabile con il codice, formato che l'altra parte apre. Il resto è un depliant, e il depliant si confronta con l'offerta."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Qual è la piattaforma più adatta al computo e alla contabilità lavori nel 2027?",
+      "a": "Dipende dal documento da firmare. In questo confronto PriMus è il più completo sul ciclo e sul formato XPWE. TeamSystem CPM, già STR Vision, è la piattaforma da commessa. Pitagora è gratuito e nomina il decreto 743. Regolo lavora a moduli e dentro Archicad. CONCANT cita l'allegato II.14 e separa JOIN per l'IFC. Allplan documenta il computo 5D nel modello e l'export verso i software di contabilità. Non è una quota di mercato."
+    },
+    {
+      "q": "L'allegato I.14 regola il SAL e la contabilità dei lavori?",
+      "a": "No. L'allegato I.14 del D.Lgs. 36/2023 disciplina criteri, struttura, rilevazione e validità dei prezzari regionali, in attuazione dell'articolo 41, comma 13. I documenti contabili, libretto delle misure, registro, SAL e conto finale, sono nell'allegato II.14, articolo 12. Il comma 10 di quell'articolo chiede programmi di contabilità digitale con formati aperti non proprietari."
+    },
+    {
+      "q": "Quale prezzario si usa a gennaio 2027?",
+      "a": "L'articolo 41, comma 13, rimanda al prezzario aggiornato della regione o della provincia autonoma competente, alla data di approvazione del progetto. L'allegato I.14 fa cessare la validità al 31 dicembre e consente un uso transitorio fino al 30 giugno per i progetti a base di gara approvati entro quella data, con regole diverse per fattibilità ed esecutivo. Al 19 dicembre 2026 la Toscana ha approvato l'edizione 2027; la pagina lombarda descrive ancora l'aggiornamento 2026."
+    },
+    {
+      "q": "Aggiornare il computo al prezzario nuovo equivale alla revisione prezzi?",
+      "a": "No. Il prezzario serve al costo di progetto. La revisione del contratto in corso segue l'articolo 60: per i lavori la soglia è il 3 per cento e la misura è il 90 per cento dell'eccedenza, sulle prestazioni da eseguire. Gli indici delle tipologie omogenee sono quelli del decreto direttoriale MIT n. 743 del 30 marzo 2026, pubblicato il 27 aprile 2026. Pitagora è la scheda, tra le sei, che nomina quel decreto per il calcolo nei SAL."
+    },
+    {
+      "q": "Allplan sostituisce un software di contabilità lavori?",
+      "a": "Nelle pagine ufficiali lette il 19 dicembre 2026 Allplan documenta lo SmartCatalog, il metodo Design2Cost e l'esportazione del computo verso TeamSystem CPM, ACCA PriMus e Mastro. Non descrive un modulo Allplan che tenga libretto, registro e SAL secondo l'allegato II.14. Per gli atti contabili serve il programma di contabilità che riceve quel computo, oppure un altro dei software confrontati."
+    },
+    {
+      "q": "Quanto costano queste piattaforme?",
+      "a": "Sulle pagine lette il 19 dicembre 2026 Pitagora è gratuito, CONCANT LT è gratuito per le opere private, MOSAICO 360 è a canone senza importo in quella pagina, PriMus non pubblica il prezzo base e descrive il Power Pack in abbonamento, TeamSystem, Allplan e CONCANT desktop non mostrano un listino nelle schede consultate, Regolo vende moduli. Gli importi assenti non sono stati stimati."
+    }
+  ],
+  "noInfographic": true,
+  "coverCaption": "Grafica originale della redazione: computo metrico, prezzario e sei piattaforme a confronto. Non è una schermata dei programmi né un listino.",
+  "coverAlt": "Grafica de Il Media Edile con il titolo sul computo metrico e la contabilità lavori 2027, un foglio di misurazioni stilizzato e sei piattaforme a confronto",
+  "socialImage": {
+    "src": "/images/computo-metrico-contabilita-lavori-2027-og.webp",
+    "width": 1200,
+    "height": 630
+  }
+}
