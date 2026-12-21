@@ -1,3 +1,4 @@
+import ContactForm from "../components/ContactForm";
 import type { ReactElement } from 'react'
 import { Link } from 'react-router'
 import { useSeo } from '@/lib/seo'
@@ -97,6 +98,7 @@ const content: Record<Props['page'], { body: ReactElement }> = {
   contatti: {
     body: (
       <>
+          <ContactForm />
         <h2>Redazione</h2>
         <p>
           Per comunicati stampa, segnalazioni, correzioni e proposte di collaborazione:{' '}
