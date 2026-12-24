@@ -2,7 +2,7 @@ import { useMemo } from 'react'
 import { useSearchParams } from 'react-router'
 import { articles, SITE_NAME } from '@/lib/articles'
 import { useSeo } from '@/lib/seo'
-import { LegendaSezioni } from '@/components/Blocco'
+import { ElencoSezioni } from '@/components/Blocco'
 import { Elenco } from '@/components/Elenco'
 
 export default function SearchPage() {
@@ -36,7 +36,7 @@ export default function SearchPage() {
       <p className="mb-1 mt-3 text-[15px] text-grigio">{results.length} articol{results.length === 1 ? 'o' : 'i'} trovat{results.length === 1 ? 'o' : 'i'}</p>
       {!q && (
         <div className="mt-6 max-w-xl">
-          <LegendaSezioni id="sezioni-ricerca" titolo="Esplora le sezioni" />
+          <ElencoSezioni id="sezioni-ricerca" titolo="Esplora le sezioni" />
         </div>
       )}
       {results.length > 0 && <Elenco articoli={results} ogni={5} spazio={(i) => `infeed-search-${i}`} className="mt-4" />}

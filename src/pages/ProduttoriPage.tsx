@@ -111,7 +111,7 @@ export default function ProduttoriPage() {
             <li key={l}>
               <a
                 href={`#lettera-${l}`}
-                className="inline-flex h-10 w-10 items-center justify-center border border-nero font-mono text-[15px] font-medium hover:border-verde hover:bg-verde hover:text-white"
+                className="inline-flex h-10 w-10 items-center justify-center border border-nero text-[16px] font-bold hover:border-verde hover:bg-verde hover:text-white"
               >
                 {l}
               </a>
@@ -142,18 +142,18 @@ export default function ProduttoriPage() {
                 .map((b) => (
                   <article key={b.nome} className="border-b border-linea py-3">
                     <div className="flex items-baseline justify-between gap-3">
-                      <h3 className="text-[1.1875rem] font-bold leading-tight tracking-[-0.01em]">{b.nome}</h3>
+                      <h3 className="text-[1.375rem] font-extrabold leading-tight tracking-[-0.02em]">{b.nome}</h3>
                       {b.url && (
                         <a href={b.url} target="_blank" rel="nofollow noopener noreferrer" className="link shrink-0 text-[14px]">
                           sito ufficiale<span aria-hidden="true"> ↗</span>
                         </a>
                       )}
                     </div>
-                    <p className="mt-0.5 font-mono text-[13px] leading-5 text-grigio">{b.sezioni.join(' · ')}</p>
+                    <p className="mt-0.5 text-[14px] leading-5 text-grigio">{b.sezioni.join(' · ')}</p>
                     <ul className="mt-1.5 space-y-1">
                       {b.voci.map((v, i) => (
                         <li key={i} className="grid grid-cols-[2.25rem_minmax(0,1fr)] text-[15px] leading-[1.4]">
-                          <span className="font-mono text-[13px] leading-[21px] text-verde">{v.rank ? `#${v.rank}` : '—'}</span>
+                          <span className="text-[15px] font-bold leading-[21px] text-verde">{v.rank ? `${v.rank}º` : '—'}</span>
                           <Link to={`/${v.sectionSlug}/${v.slug}`} className="text-testo underline decoration-linea underline-offset-[3px] hover:decoration-verde">
                             {v.classifica}
                           </Link>

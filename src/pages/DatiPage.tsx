@@ -1,6 +1,6 @@
 import { Link } from 'react-router'
 import { getRankings, articleUrl, formatDate } from '@/lib/articles'
-import { codice, vociClassifica } from '@/lib/archivio'
+import { vociClassifica } from '@/lib/archivio'
 import { useSeo } from '@/lib/seo'
 import { datiSeo } from '@/lib/seoData'
 import { AdSlot } from '@/components/AdSlot'
@@ -59,12 +59,10 @@ export default function DatiPage() {
                   <td className="w-full py-0.5 sm:w-auto sm:px-3 sm:py-2.5">
                     <Sponsor a={a} className="mb-1" />
                     <Link to={articleUrl(a)} className="voce font-bold tracking-[-0.01em]">{a.title}</Link>
-                    <span className="mt-0.5 block font-mono text-[13px] text-grigio">
-                      <span className="text-verde">{codice(a)}</span> · {a.section}
-                    </span>
+                    <span className="mt-0.5 block text-[14px] text-grigio">{a.section}</span>
                   </td>
-                  <td className="font-mono text-[13px] sm:px-3 sm:py-3">{vociClassifica(a)}<span className="sm:hidden"> voci</span></td>
-                  <td className="whitespace-nowrap font-mono text-[13px] sm:px-3 sm:py-3">{formatDate(a.updated)}</td>
+                  <td className="text-[15px] sm:px-3 sm:py-3">{vociClassifica(a)}<span className="sm:hidden"> voci</span></td>
+                  <td className="whitespace-nowrap text-[15px] sm:px-3 sm:py-3">{formatDate(a.updated)}</td>
                   <td className="ml-auto sm:px-3 sm:py-1">
                     <a href={`/downloads/${a.slug}-classifica.csv`} download className="link inline-block py-2 text-[15px]">Scarica</a>
                   </td>

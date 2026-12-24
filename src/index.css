@@ -4,12 +4,6 @@
   font-display: swap;
   src: url('./assets/caratteri/schibsted-grotesk-latin-wght-normal.woff2') format('woff2');
 }
-@font-face {
-  font-family: 'Spline Sans Mono Variable';
-  font-weight: 300 700;
-  font-display: swap;
-  src: url('./assets/caratteri/spline-sans-mono-latin-wght-normal.woff2') format('woff2');
-}
 
 @tailwind base;
 @tailwind components;
@@ -168,57 +162,78 @@
     inset: 0;
   }
 
-  /* Codice d'archivio: targhetta stampata sull'angolo della tavola */
-  .codice {
-    @apply inline-block whitespace-nowrap bg-verde px-2 py-[3px] font-mono text-[13px] font-medium leading-[1.35] text-white;
-  }
-  .codice-grande {
-    @apply px-3 py-1.5 text-[17px];
-  }
-  .sigla {
-    @apply font-mono text-[13px] font-medium text-verde;
+  /* Fascia a tutta larghezza, grigio chiarissimo */
+  .fascia {
+    @apply relative bg-tavola py-8;
+    box-shadow: 0 0 0 100vmax #eef1f0;
+    clip-path: inset(0 -100vmax);
   }
 
-  /* Righe di attributi della scheda */
-  .attributi {
-    @apply border-t border-nero;
-  }
-  .attributi > div {
-    @apply grid grid-cols-[7.25rem_minmax(0,1fr)] gap-x-3 border-b border-linea py-[7px];
-  }
-  .attributi dt {
-    @apply text-[13px] leading-5 text-grigio;
-  }
-  .attributi dd {
-    @apply font-mono text-[13px] leading-5 text-nero;
-    overflow-wrap: anywhere;
+  /* Il segno della testata: i nomi delle marche, in verde, sotto ogni titolo */
+  .marche {
+    @apply text-[15px] font-bold leading-[1.3] text-verde;
   }
 
-  /* Sul telefono la scheda dell'articolo stringe le righe, per arrivare prima al testo */
-  @media (max-width: 639px) {
-    .attributi > div {
-      @apply py-[3px];
+  .marche-grandi {
+    @apply mt-1 text-[1.75rem] font-extrabold leading-[1.15] tracking-[-0.03em] text-verde;
+  }
+  .marche-molte {
+    @apply columns-2 gap-x-4 text-[1.0625rem] leading-[1.3] tracking-[-0.01em];
+  }
+  .marche-molte > li {
+    @apply break-inside-avoid pb-1;
+  }
+
+  /* Scaffale: foto della stessa altezza in fila sullo stesso ripiano verde.
+     Sul telefono il primo prodotto è largo, gli altri diventano righe. */
+  .scaffale {
+    @apply relative grid gap-x-5 gap-y-5;
+  }
+  .scaffale > article {
+    @apply grid grid-cols-[7.5rem_minmax(0,1fr)] items-start gap-x-4;
+  }
+  .scaffale-foto {
+    @apply aspect-square border-b-[6px] border-verde;
+  }
+  .scaffale > article:first-child {
+    @apply block;
+  }
+  .scaffale > article:first-child .scaffale-foto {
+    @apply mb-3 aspect-[3/2];
+  }
+  @media (min-width: 1024px) {
+    .scaffale {
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+    }
+    .scaffale-corto {
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+    .scaffale::before {
+      content: '';
+      @apply absolute inset-x-0 top-[264px] h-2 bg-verde;
+    }
+    .scaffale > article,
+    .scaffale > article:first-child {
+      @apply block;
+    }
+    .scaffale > article:first-child {
+      grid-column: span 2;
+    }
+    .scaffale .scaffale-foto,
+    .scaffale > article:first-child .scaffale-foto {
+      @apply mb-[22px] aspect-auto h-[264px] border-0;
     }
   }
 
-  /* Nelle schede piccole e in apertura, sul telefono, restano i soli valori */
-  @media (max-width: 1023px) {
-    .attributi-stretti {
-      @apply mt-1.5 border-0 font-mono text-[13px] leading-5 text-grigio;
-    }
-    .attributi-stretti > div,
-    .attributi-stretti dd {
-      @apply inline border-0 py-0;
-    }
-    .attributi-stretti > div:not(:last-child)::after {
-      content: ' · ';
-    }
-    .attributi-stretti dt {
-      @apply sr-only;
-    }
-    .attributi-stretti dd {
-      @apply text-grigio;
-    }
+  /* Podio: i primi nomi di una classifica, composti in grande */
+  .podio > li {
+    @apply flex items-baseline gap-x-4 border-b border-[#b9c3be] py-2.5 text-[1.375rem] font-bold leading-[1.15] tracking-[-0.02em] lg:text-[1.75rem];
+  }
+  .podio > li:first-child {
+    @apply pt-0 text-[1.75rem] lg:text-[2.5rem];
+  }
+  .podio-numero {
+    @apply w-9 shrink-0 font-extrabold text-verde lg:w-12;
   }
 
   .sponsor {
@@ -251,6 +266,97 @@
   }
   .prosa ul {
     @apply list-[square] space-y-2 pl-5 marker:text-verde;
+  }
+
+  /* Articolo a voci: il titolo del paragrafo nella colonna di sinistra, il testo a destra.
+     Tabelle, elenchi numerati e foto prendono anche la colonna del titolo. */
+  .voci > section {
+    @apply border-t border-nero pb-8 pt-4;
+  }
+  .voci > section + aside,
+  .voci > aside + section {
+    @apply mt-0;
+  }
+  .voci h2 {
+    hyphens: auto;
+    hyphenate-limit-chars: 13 5 5;
+    @apply pb-3 pt-0;
+  }
+  .voci > section > div {
+    @apply space-y-5;
+  }
+  .voci .attacco > p:first-child {
+    @apply text-[1.1875rem] leading-[1.6] text-nero sm:text-[1.3125rem];
+  }
+  @media (min-width: 1024px) {
+    .voci > section {
+      @apply grid grid-cols-[230px_minmax(0,1fr)] gap-x-9 gap-y-6 pb-10 pt-5;
+    }
+    .voci > section > * {
+      grid-column: 2;
+    }
+    .voci .attacco {
+      padding-left: 266px;
+    }
+    .voci > section > h2 {
+      grid-column: 1;
+      @apply pb-0 text-[1.4375rem] leading-[1.14] tracking-[-0.025em];
+    }
+    .voci > section > .piena,
+    .voci > section > h2:has(+ .piena) {
+      grid-column: 1 / -1;
+    }
+    .voci > section > h2:has(+ .piena) {
+      @apply text-[1.875rem];
+    }
+    /* Il titolo accompagna la lettura solo dove accanto c'è solo testo */
+    .voci > section:not(:has(.piena)) > h2 {
+      position: sticky;
+      top: 1.25rem;
+      align-self: start;
+    }
+  }
+
+  /* Tabelle: sul telefono ogni riga diventa una scheda con le sue voci */
+  .tabella th {
+    @apply border-y-2 border-nero px-3 py-2.5 text-left align-bottom font-bold text-nero;
+  }
+  .tabella td {
+    @apply border-b border-linea px-3 py-2.5 align-top;
+  }
+  .tabella td:first-child {
+    @apply font-bold text-nero;
+  }
+  @media (max-width: 639px) {
+    .tabella thead {
+      @apply sr-only;
+    }
+    .tabella,
+    .tabella caption,
+    .tabella tbody,
+    .tabella tr,
+    .tabella td {
+      @apply block w-full;
+    }
+    .tabella tr {
+      @apply border-b border-nero py-3;
+    }
+    .tabella tbody tr:first-child {
+      @apply border-t-2;
+    }
+    .tabella td {
+      @apply grid grid-cols-[38%_minmax(0,1fr)] gap-x-3 border-0 px-0 py-1;
+    }
+    .tabella td::before {
+      content: attr(data-voce);
+      @apply font-normal text-grigio;
+    }
+    .tabella td:first-child {
+      @apply block pb-1.5 text-[1.125rem] leading-[1.3];
+    }
+    .tabella td:first-child::before {
+      content: none;
+    }
   }
 }
 

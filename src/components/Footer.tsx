@@ -47,10 +47,7 @@ export function Footer() {
           <ul className="text-[15px]">
             {sezioniInOrdine.map((s) => (
               <li key={s.slug}>
-                <Link to={`/${s.slug}`} className={voce}>
-                  <span aria-hidden="true" className="mr-2 font-mono text-[13px]">{s.sigla}</span>
-                  {s.name}
-                </Link>
+                <Link to={`/${s.slug}`} className={voce}>{s.name}</Link>
               </li>
             ))}
             <li><Link to="/" className={voce}>Home</Link></li>

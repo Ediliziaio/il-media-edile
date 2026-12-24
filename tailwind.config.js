@@ -6,8 +6,6 @@ module.exports = {
     extend: {
       fontFamily: {
         sans: ['"Schibsted Grotesk Variable"', 'Helvetica Neue', 'Arial', 'sans-serif'],
-        // Solo codici d'archivio e attributi delle schede.
-        mono: ['"Spline Sans Mono Variable"', 'ui-monospace', 'Menlo', 'monospace'],
       },
       colors: {
         verde: { DEFAULT: '#006b37', scuro: '#00502a' },

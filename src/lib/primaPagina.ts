@@ -1,42 +1,50 @@
 import { articles, getRankings, sections, type Article } from '@/lib/articles'
-import { apertura } from '@/lib/archivio'
-
-/** Quanti articoli prende ogni blocco; il resto scende nell'indice «Dall'archivio». */
-const RECENTI = 8
-const PRODOTTI = 4
-const PER_SEZIONE = 5
-const IN_COPPIA = 3
+import { apertura, etichettaSponsor, haFoto } from '@/lib/archivio'
 
 /**
- * Composizione della prima pagina: tutto l'archivio, ogni articolo una volta
- * sola, sempre dal più recente. Le classifiche stanno nel loro indice; un
- * articolo nuovo entra in alto e spinge in basso gli altri senza interventi.
+ * Composizione della prima pagina: ogni articolo una volta sola, sempre dal più recente.
+ * Un articolo nuovo entra in alto e spinge fuori i vecchi, che restano nella loro sezione,
+ * nella pagina delle classifiche e nella ricerca.
  */
 export function primaPagina() {
   const primo = apertura()
-  const classifiche = getRankings().filter((a) => a !== primo)
-  const usati = new Set<Article>([primo, ...classifiche])
-  const prendi = (n: number, sezione?: string) => {
-    const scelti = articles.filter((a) => !usati.has(a) && (!sezione || a.sectionSlug === sezione)).slice(0, n)
+  const tutte = getRankings()
+  const inClassifica = new Set(tutte)
+  const usati = new Set<Article>([primo])
+  const prendi = (n: number, filtro: (a: Article) => boolean) => {
+    const scelti = articles.filter((a) => !usati.has(a) && !etichettaSponsor(a) && filtro(a)).slice(0, n)
     scelti.forEach((a) => usati.add(a))
     return scelti
   }
+  const notizia = (a: Article) => haFoto(a) && !inClassifica.has(a)
 
-  const recenti = prendi(RECENTI)
-  const prodotti = prendi(PRODOTTI, 'materiali-prodotti')
-  const sezioni = sections
-    .filter((s) => s.slug !== 'materiali-prodotti')
-    .map((sezione) => ({ sezione, articoli: prendi(PER_SEZIONE, sezione.slug) }))
-    .filter((s) => s.articoli.length > 0)
-    .sort((a, b) => b.articoli[0].date.localeCompare(a.articoli[0].date))
+  const spalla = prendi(2, notizia)
+  const scaffale = prendi(5, notizia)
+  // In testa una classifica di produttori di materiali: è il campo della testata.
+  const classifiche = [
+    ...prendi(1, (a) => haFoto(a) && inClassifica.has(a) && a.sectionSlug === 'materiali-prodotti'),
+    ...prendi(4, (a) => haFoto(a) && inClassifica.has(a) && a.sectionSlug !== 'norme-bonus'),
+  ]
+  const prodotti = prendi(4, (a) => a.sectionSlug === 'materiali-prodotti' && notizia(a))
 
-  // Le sezioni con pochi articoli vanno a coppie sulla stessa riga, le altre a tutta larghezza.
-  const fasce: (typeof sezioni)[] = []
-  for (const s of sezioni.filter((x) => x.sezione.slug !== 'news')) {
-    const aperta = fasce.find((f) => f.length === 1 && f[0].articoli.length <= IN_COPPIA)
-    if (s.articoli.length <= IN_COPPIA && aperta) aperta.push(s)
-    else fasce.push([s])
+  /** Il pezzo più recente con la foto apre il blocco, gli altri seguono per data. */
+  const blocco = (slug: string, n: number) => {
+    const forte = prendi(1, (a) => a.sectionSlug === slug && haFoto(a))
+    return { sezione: sections.find((s) => s.slug === slug)!, articoli: [...forte, ...prendi(n - forte.length, (a) => a.sectionSlug === slug)] }
   }
 
-  return { primo, recenti, prodotti, classifiche, fasce, news: sezioni.find((s) => s.sezione.slug === 'news'), archivio: prendi(Infinity) }
+  return {
+    primo,
+    spalla,
+    scaffale,
+    classifiche,
+    quanteClassifiche: tutte.length,
+    prodotti,
+    impianti: blocco('impianti', 3),
+    mercato: blocco('mercato', 4),
+    coppia: [blocco('norme-bonus', 2), blocco('innovazione', 2)],
+    sostenibilita: blocco('sostenibilita', 3),
+    news: blocco('news', 2),
+    aziende: articles.filter((a) => a.sponsor && haFoto(a)).slice(0, 4),
+  }
 }

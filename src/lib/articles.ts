@@ -62,15 +62,15 @@ export const SITE_NAME = 'Il Media Edile'
 /** Form del CRM Edilizia in Cloud che riceve le iscrizioni alla newsletter */
 export const CRM_FORM_ID = 'f0413557-f9e7-4e1a-9f06-d7f9fb7a0351'
 
-/** Sezioni tematiche del blog (menu principale). La sigla apre il codice d'archivio degli articoli. */
+/** Sezioni tematiche del blog (menu principale). */
 export const sections = [
-  { slug: 'news', sigla: 'NW', name: 'News', description: 'Attualità, cantieri, eventi e protagonisti: il polso quotidiano del settore delle costruzioni in Italia.' },
-  { slug: 'norme-bonus', sigla: 'NB', name: 'Norme e Bonus', description: 'Superbonus, incentivi, sicurezza in cantiere e normativa: cosa cambia per imprese, professionisti e privati.' },
-  { slug: 'mercato', sigla: 'ME', name: 'Mercato e Imprese', description: 'Prezzi dei materiali, mercato immobiliare, grandi imprese e occupazione: i numeri dell\u2019edilizia italiana.' },
-  { slug: 'materiali-prodotti', sigla: 'MP', name: 'Materiali e Prodotti', description: 'Serramenti, ceramiche, porte, parquet, coperture e vernici: guide e classifiche dei migliori produttori.' },
-  { slug: 'impianti', sigla: 'IE', name: 'Impianti ed Efficienza', description: 'Fotovoltaico, pompe di calore, caldaie e ascensori: le tecnologie per l\u2019efficienza energetica degli edifici.' },
-  { slug: 'innovazione', sigla: 'IB', name: 'Innovazione e BIM', description: 'BIM, software, domotica e digitalizzazione del cantiere: l\u2019edilizia che cambia.' },
-  { slug: 'sostenibilita', sigla: 'SO', name: 'Sostenibilità', description: 'Direttiva Case Green, certificazioni ambientali, isolanti e bioedilizia: costruire in modo sostenibile.' },
+  { slug: 'news', name: 'News', description: 'Attualità, cantieri, eventi e protagonisti: il polso quotidiano del settore delle costruzioni in Italia.' },
+  { slug: 'norme-bonus', name: 'Norme e Bonus', description: 'Superbonus, incentivi, sicurezza in cantiere e normativa: cosa cambia per imprese, professionisti e privati.' },
+  { slug: 'mercato', name: 'Mercato e Imprese', description: 'Prezzi dei materiali, mercato immobiliare, grandi imprese e occupazione: i numeri dell\u2019edilizia italiana.' },
+  { slug: 'materiali-prodotti', name: 'Materiali e Prodotti', description: 'Serramenti, ceramiche, porte, parquet, coperture e vernici: guide e classifiche dei migliori produttori.' },
+  { slug: 'impianti', name: 'Impianti ed Efficienza', description: 'Fotovoltaico, pompe di calore, caldaie e ascensori: le tecnologie per l\u2019efficienza energetica degli edifici.' },
+  { slug: 'innovazione', name: 'Innovazione e BIM', description: 'BIM, software, domotica e digitalizzazione del cantiere: l\u2019edilizia che cambia.' },
+  { slug: 'sostenibilita', name: 'Sostenibilità', description: 'Direttiva Case Green, certificazioni ambientali, isolanti e bioedilizia: costruire in modo sostenibile.' },
 ]
 
 export function getArticle(slug: string): Article | undefined {

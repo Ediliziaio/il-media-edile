@@ -1,9 +1,8 @@
 import type { ReactNode } from 'react'
-import { apertura, codice } from '@/lib/archivio'
-import { LegendaSezioni } from '@/components/Blocco'
+import { ElencoSezioni } from '@/components/Blocco'
 import { Percorso } from '@/components/Percorso'
 
-/** Pagine di servizio: titolo e legenda dei codici a sinistra, testo a destra. Sul telefono la legenda va in fondo. */
+/** Pagine di servizio: titolo e sezioni a sinistra, testo a destra. Sul telefono le sezioni vanno in fondo. */
 export function PaginaDiTesto({ titolo, children }: { titolo: string; children: ReactNode }) {
   return (
     <main className="pagina pt-3 lg:pt-5">
@@ -13,11 +12,7 @@ export function PaginaDiTesto({ titolo, children }: { titolo: string; children: 
         <div className="mt-6 min-w-0 lg:col-span-7 lg:row-span-2 lg:mt-1">{children}</div>
         <aside aria-label="Sezioni della testata" className="mt-10 lg:col-span-5 lg:col-start-1 lg:row-start-2 lg:mt-0">
           <div className="lg:sticky lg:top-6">
-            <LegendaSezioni id="sezioni-e-codici" titolo="Sezioni e codici" />
-            <p className="mt-3 text-[14px] leading-5 text-grigio">
-              Ogni articolo ha un numero d’archivio, per esempio <span className="font-mono text-verde">{codice(apertura())}</span>:
-              la sigla della sezione e l’ordine di pubblicazione. È un numero della testata, non un codice del produttore.
-            </p>
+            <ElencoSezioni id="sezioni-e-codici" titolo="Le sezioni" />
           </div>
         </aside>
       </div>

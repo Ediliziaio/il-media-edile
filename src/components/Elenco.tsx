@@ -3,8 +3,8 @@ import type { Article } from '@/lib/articles'
 import { AdSlot } from '@/components/AdSlot'
 import { Riga } from '@/components/Scheda'
 
-/** Elenco con miniature su due colonne. Gli spazi pubblicitari occupano una casella dell'elenco. */
-export function Elenco({ articoli, ogni, spazio, sezione = true, className = '' }: {
+/** Elenco con la foto su due colonne. Lo spazio pubblicitario occupa una riga intera, a distanza dal precedente. */
+export function Elenco({ articoli, ogni, spazio, sezione = false, className = '' }: {
   articoli: Article[]
   ogni?: number
   spazio?: (indice: number) => string
@@ -12,14 +12,12 @@ export function Elenco({ articoli, ogni, spazio, sezione = true, className = '' 
   className?: string
 }) {
   return (
-    <ul className={`grid gap-x-10 border-t border-linea lg:grid-cols-2 ${className}`}>
+    <ul className={`grid gap-x-10 gap-y-7 lg:grid-cols-2 ${className}`}>
       {articoli.map((a, i) => (
         <Fragment key={a.slug}>
-          <li><Riga a={a} foto sezione={sezione} /></li>
+          <li><Riga a={a} larga sezione={sezione} /></li>
           {ogni && spazio && (i + 1) % ogni === 0 && (
-            <li className="flex items-center border-b border-linea py-3">
-              <AdSlot slot={spazio(i)} format="infeed" className="w-full" />
-            </li>
+            <li className="lg:col-span-2"><AdSlot slot={spazio(i)} format="infeed" /></li>
           )}
         </Fragment>
       ))}

@@ -2,7 +2,7 @@ import { Link, NavLink, useNavigate } from 'react-router'
 import { useState } from 'react'
 import { sezioniInOrdine } from '@/lib/archivio'
 
-/** Voci di servizio: stanno nello stesso indice delle sezioni, senza sigla. */
+/** Voci di servizio: al computer accanto al nome, sul telefono in coda alle sezioni. */
 const servizio = [
   { to: '/classifiche', nome: 'Classifiche' },
   { to: '/produttori', nome: 'Produttori' },
@@ -44,23 +44,24 @@ export function Header() {
   )
 
   const voce = ({ isActive }: { isActive: boolean }) =>
-    `flex min-h-[44px] items-baseline gap-2 whitespace-nowrap py-[11px] text-[15px] font-semibold leading-[22px] lg:min-h-0 lg:py-1.5 ${
-      isActive ? 'underline decoration-2 underline-offset-[6px]' : 'hover:underline hover:decoration-2 hover:underline-offset-[6px]'
+    `flex min-h-[44px] items-center whitespace-nowrap underline-offset-[7px] lg:min-h-0 lg:py-1 ${
+      isActive ? 'underline decoration-2' : 'hover:underline hover:decoration-2'
     }`
+
+  const elenco = open ? '' : 'flex gap-x-5'
 
   return (
     <header className="bg-verde text-white [&_:focus-visible]:outline-white">
-      <div className="pagina lg:grid lg:grid-cols-[auto_minmax(0,1fr)] lg:items-center lg:gap-x-10 lg:py-5 xl:gap-x-16">
+      <div className="pagina lg:grid lg:grid-cols-[auto_minmax(0,1fr)] lg:items-center lg:gap-x-10 lg:pb-3 lg:pt-5">
         <div className="flex items-center justify-between gap-4 pt-2.5 lg:block lg:pt-0">
           <Link
             to="/"
             onClick={chiudi}
             aria-label="Il Media Edile — home page"
-            className="block whitespace-nowrap text-[1.875rem] font-extrabold leading-none tracking-[-0.045em] lg:text-[2.75rem] xl:text-[3.25rem]"
+            className="block whitespace-nowrap text-[2.125rem] font-extrabold leading-none tracking-[-0.05em] lg:text-[3.75rem] xl:text-[4.5rem]"
           >
             Il Media Edile
           </Link>
-          {cerca('cerca-testata', 'mt-3.5 hidden lg:flex')}
           <button
             type="button"
             className="-mr-2 min-h-[44px] px-2 text-[15px] font-bold underline underline-offset-4 lg:hidden"
@@ -72,33 +73,31 @@ export function Header() {
           </button>
         </div>
 
-        {/* Indice della testata: sette sezioni con la sigla che apre i codici d'archivio, poi le voci di servizio.
+        {/* Un solo menu: al computer le voci di servizio e la ricerca stanno accanto al nome, le sezioni sotto.
             Sul telefono è una riga che scorre; «Menu» la apre per intero. */}
-        <nav id="main-navigation" aria-label="Navigazione principale">
-          {open && cerca('cerca-menu', 'mt-2 flex lg:hidden')}
-          <ul
-            className={`lg:grid lg:grid-flow-row lg:grid-cols-3 lg:gap-x-6 xl:grid-flow-col xl:grid-cols-none xl:grid-rows-3 xl:justify-between ${
-              open ? 'grid justify-between gap-x-4 pb-3 pt-1 min-[360px]:grid-flow-col min-[360px]:grid-rows-7' : 'scorre -mx-4 flex gap-x-5 overflow-x-auto px-4 sm:-mx-6 sm:px-6 lg:mx-0 lg:overflow-visible lg:px-0'
-            }`}
-          >
+        <nav
+          id="main-navigation"
+          aria-label="Navigazione principale"
+          className={`lg:contents ${open ? 'grid gap-x-6 pb-3 pt-1 min-[360px]:grid-cols-[auto_minmax(0,1fr)]' : 'scorre -mx-4 flex gap-x-5 overflow-x-auto px-4 sm:-mx-6 sm:px-6'}`}
+        >
+          {open && cerca('cerca-menu', 'mt-2 flex min-[360px]:col-span-2 lg:hidden')}
+          <ul className={`${elenco} text-[16px] font-bold lg:col-span-2 lg:row-start-2 lg:mt-4 lg:flex lg:flex-wrap lg:justify-between lg:gap-x-5 lg:border-t lg:border-white/45 lg:pt-2 xl:text-[17px]`}>
             {sezioniInOrdine.map((s) => (
               <li key={s.slug} className="shrink-0">
-                <NavLink to={`/${s.slug}`} onClick={chiudi} className={voce}>
-                  <span aria-hidden="true" className="font-mono text-[13px] font-normal">
-                    {s.sigla}
-                  </span>
-                  {s.name}
-                </NavLink>
-              </li>
-            ))}
-            {servizio.map((v) => (
-              <li key={v.to} className="shrink-0">
-                <NavLink to={v.to} end={v.to === '/'} onClick={chiudi} className={voce}>
-                  {v.nome}
-                </NavLink>
+                <NavLink to={`/${s.slug}`} onClick={chiudi} className={voce}>{s.name}</NavLink>
               </li>
             ))}
           </ul>
+          <div className="lg:col-start-2 lg:row-start-1 lg:justify-self-end">
+            <ul className={`${elenco} text-[16px] font-semibold lg:flex lg:justify-end lg:gap-x-5 lg:text-[15px]`}>
+              {servizio.map((v) => (
+                <li key={v.to} className="shrink-0">
+                  <NavLink to={v.to} end={v.to === '/'} onClick={chiudi} className={voce}>{v.nome}</NavLink>
+                </li>
+              ))}
+            </ul>
+            {cerca('cerca-testata', 'ml-auto mt-2 hidden w-[320px] lg:flex')}
+          </div>
         </nav>
       </div>
     </header>

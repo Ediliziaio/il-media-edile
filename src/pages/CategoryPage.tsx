@@ -1,20 +1,18 @@
 import { useParams } from 'react-router'
-import { sections, getBySection, type Article } from '@/lib/articles'
-import { codice, etichettaSponsor } from '@/lib/archivio'
+import { sections, getBySection } from '@/lib/articles'
+import { etichettaSponsor, haFoto } from '@/lib/archivio'
 import { useSeo } from '@/lib/seo'
 import { sectionSeo } from '@/lib/seoData'
 import { AdSlot } from '@/components/AdSlot'
-import { LegendaSezioni } from '@/components/Blocco'
+import { ElencoSezioni } from '@/components/Blocco'
 import { Elenco } from '@/components/Elenco'
-import { Griglia } from '@/components/Griglia'
 import { NewsletterBox } from '@/components/NewsletterBox'
 import { Percorso } from '@/components/Percorso'
-import { SchedaApertura } from '@/components/Scheda'
+import { Apertura, Scaffale } from '@/components/Scheda'
 import NotFound from './NotFound'
 
-/** Uno spazio pubblicitario ogni quattro articoli; i primi due gruppi hanno le tavole grandi, poi l'elenco si stringe. */
-const PASSO = 4
-const GRUPPI_IN_GRIGLIA = 2
+/** Uno spazio pubblicitario ogni dieci articoli dell'elenco: mai due nella stessa schermata. */
+const PASSO = 10
 
 export default function CategoryPage() {
   const { categorySlug } = useParams<{ categorySlug: string }>()
@@ -27,9 +25,11 @@ export default function CategoryPage() {
   const items = getBySection(section.slug)
   const primo = items.find((a) => !etichettaSponsor(a)) ?? items[0]
   const altri = items.filter((a) => a !== primo)
-  const inGriglia: Article[][] = []
-  for (let g = 0; g < GRUPPI_IN_GRIGLIA && g * PASSO < altri.length; g++) inGriglia.push(altri.slice(g * PASSO, (g + 1) * PASSO))
-  const inElenco = altri.slice(GRUPPI_IN_GRIGLIA * PASSO)
+  // Accanto all'apertura e sullo scaffale vanno solo pezzi con la foto e non a pagamento.
+  const inVista = altri.filter((a) => haFoto(a) && !etichettaSponsor(a))
+  const spalla = inVista.slice(0, 2)
+  const scaffale = inVista.length >= 7 ? inVista.slice(2, 7) : []
+  const inElenco = altri.filter((a) => !spalla.includes(a) && !scaffale.includes(a))
   const spazio = (i: number) => `infeed-${section.slug}-${i}`
 
   useSeo(sectionSeo(section))
@@ -43,29 +43,23 @@ export default function CategoryPage() {
         <div className="lg:col-span-5">
           <p className="text-[17px] leading-[1.5] text-testo">{section.description}</p>
           <p className="mt-2 text-[14px] leading-5 text-grigio">
-            {items.length === 1 ? 'Un articolo' : `${items.length} articoli`} in archivio{primo === items[0] ? ', dal più recente. ' : '. In apertura il più recente non a pagamento, poi gli altri per data. '}
-            Nei codici{' '}
-            {primo ? <span className="font-mono text-verde">{codice(primo)}</span> : null} la sigla{' '}
-            <span className="font-mono text-verde">{section.sigla}</span> indica questa sezione.
+            {items.length === 1 ? 'Un articolo' : `${items.length} articoli`} in archivio{primo === items[0] ? ', dal più recente.' : '. In apertura il più recente non a pagamento.'}
           </p>
         </div>
       </header>
 
-      {primo && <SchedaApertura a={primo} prima />}
+      {primo && <Apertura a={primo} spalla={spalla} sezione={false} prima />}
 
-      {inGriglia.map((gruppo, g) => (
-        <div key={gruppo[0].slug} className={g === 0 ? 'mt-10' : 'mt-7'}>
-          <Griglia articoli={gruppo} giro={g} />
-          {gruppo.length === PASSO && <AdSlot slot={spazio(g * PASSO + PASSO - 1)} format="infeed" className="mt-7" />}
-        </div>
-      ))}
+      {scaffale.length > 0 && <div className="mt-10"><Scaffale articoli={scaffale} /></div>}
+
+      <AdSlot slot={spazio(3)} format="infeed" className="mt-9" />
 
       {inElenco.length > 0 && (
-        <Elenco articoli={inElenco} ogni={PASSO} spazio={(i) => spazio(i + PASSO * GRUPPI_IN_GRIGLIA)} sezione={false} className="mt-7" />
+        <Elenco articoli={inElenco} ogni={PASSO} spazio={(i) => spazio(7 + 4 * Math.floor(i / PASSO))} className="mt-8 border-t border-nero pt-7" />
       )}
 
       <div className="mt-12 grid gap-x-10 gap-y-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_300px]">
-        <LegendaSezioni id="other-sections" titolo="Le altre sezioni" esclusa={section.slug} />
+        <ElencoSezioni id="other-sections" titolo="Le altre sezioni" esclusa={section.slug} />
         <NewsletterBox />
         <AdSlot slot={`mpu-${section.slug}`} format="rectangle" className="lg:pt-3" />
       </div>

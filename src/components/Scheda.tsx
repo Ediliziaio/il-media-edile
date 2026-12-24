@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react'
 import { Link } from 'react-router'
 import { articleUrl, formatDate, heroImage, type Article } from '@/lib/articles'
-import { codice, contiene, dataBreve, etichettaSponsor, haFoto, marche, marcheInBreve, voceMarche } from '@/lib/archivio'
+import { etichettaSponsor, haFoto, marcheInBreve } from '@/lib/archivio'
 
 /** Etichetta dei contenuti a pagamento: sta in ogni elenco in cui l'articolo compare. */
 export function Sponsor({ a, className = '' }: { a: Article; className?: string }) {
@@ -9,36 +9,8 @@ export function Sponsor({ a, className = '' }: { a: Article; className?: string 
   return etichetta ? <span className={`sponsor ${className}`}>{etichetta}</span> : null
 }
 
-export function Attributo({ nome, children, className }: { nome: string; children: ReactNode; className?: string }) {
-  return (
-    <div className={className}>
-      <dt>{nome}</dt>
-      <dd>{children}</dd>
-    </div>
-  )
-}
-
-export function NotaCodice({ a, className = '' }: { a: Article; className?: string }) {
-  return (
-    <p className={`text-[13px] leading-5 text-grigio ${className}`}>
-      {codice(a)} è un numero d’archivio della testata: sigla della sezione e ordine di pubblicazione. Non è un codice del
-      produttore.
-    </p>
-  )
-}
-
-/** Tavola con la foto; se la copertina ha il titolo scritto dentro, al suo posto c'è il codice composto in grande. */
-export function Tavola({ a, className = '', prima = false }: { a: Article; className?: string; prima?: boolean }) {
-  if (!haFoto(a)) {
-    return (
-      <div className={`flex items-center justify-center overflow-hidden bg-verde px-2 [container-type:inline-size] ${className}`}>
-        <span className="whitespace-nowrap font-mono text-[min(20cqi,5rem)] font-medium leading-none text-white">
-          <span className="sr-only">Numero d’archivio </span>
-          {codice(a)}
-        </span>
-      </div>
-    )
-  }
+/** La foto dell'articolo. Le copertine col titolo scritto dentro non si mostrano: chi chiama controlla `haFoto`. */
+export function Foto({ a, className = '', prima = false }: { a: Article; className?: string; prima?: boolean }) {
   return (
     <div className={`relative overflow-hidden bg-tavola ${className}`}>
       <img
@@ -51,113 +23,125 @@ export function Tavola({ a, className = '', prima = false }: { a: Article; class
         decoding="async"
         className="absolute inset-0 h-full w-full object-cover"
       />
-      <span className="codice absolute left-0 top-0">
-        <span className="sr-only">Numero d’archivio </span>
-        {codice(a)}
-      </span>
     </div>
   )
 }
 
-/** Apertura di prima pagina e di sezione: tavola grande e scheda intera. */
-export function SchedaApertura({ a, livello: Titolo = 'h2', prima = false }: { a: Article; livello?: 'h2' | 'h3'; prima?: boolean }) {
+/** Il segno della testata: sotto ogni titolo i nomi delle marche di cui l'articolo parla. */
+export function Marche({ a, max = 3, className = '' }: { a: Article; max?: number; className?: string }) {
+  const m = marcheInBreve(a, max)
+  return m ? <p className={`marche ${className}`}>{m}</p> : null
+}
+
+export function Data({ a, sezione = false, className = '' }: { a: Article; sezione?: boolean; className?: string }) {
   return (
-    <article className="group relative grid gap-x-8 gap-y-4 lg:grid-cols-12">
-      <Tavola a={a} prima={prima} className="aspect-[3/2] lg:col-span-7 lg:aspect-auto lg:min-h-[430px]" />
-      <div className="flex flex-col lg:col-span-5">
-        <Sponsor a={a} className="mb-2 self-start" />
-        <Titolo className="text-[2rem] font-extrabold leading-[1.05] tracking-[-0.03em] sm:text-[2.5rem] xl:text-[2.875rem]">
-          <Link to={articleUrl(a)} className="voce voce-piena">
-            {a.title}
-          </Link>
-        </Titolo>
-        <p className="mb-2 mt-3 text-[17px] leading-[1.5] text-testo lg:mb-5 lg:text-lg">{a.metaDescription}</p>
-        <dl className="attributi attributi-stretti lg:mt-auto">
-          <Attributo nome="N. d’archivio">{codice(a)}</Attributo>
-          <Attributo nome="Sezione">{a.section}</Attributo>
-          {marche(a).length > 0 && <Attributo nome={voceMarche(a)}>{marcheInBreve(a, 5)}</Attributo>}
-          <Attributo nome="Contiene">{contiene(a)}</Attributo>
-          <Attributo nome="Pubblicato">
-            <time dateTime={a.date}>{formatDate(a.date)}</time>
-          </Attributo>
-          <Attributo nome="Lettura">{a.readTime} minuti</Attributo>
-        </dl>
-        <NotaCodice a={a} className="mt-2.5" />
-      </div>
+    <p className={`text-[14px] leading-5 text-grigio ${className}`}>
+      {sezione && <span>{a.section}, </span>}
+      <time dateTime={a.date}>{formatDate(a.date)}</time>
+    </p>
+  )
+}
+
+const TITOLI = {
+  apertura: 'text-[2.125rem] font-extrabold leading-[1.03] tracking-[-0.035em] sm:text-[2.75rem] xl:text-[3.375rem]',
+  forte: 'text-[1.75rem] font-extrabold leading-[1.08] tracking-[-0.028em] lg:text-[2.125rem]',
+  medio: 'text-[1.3125rem] font-bold leading-[1.16] tracking-[-0.02em] lg:text-[1.5rem]',
+  breve: 'text-[1.1875rem] font-bold leading-[1.2] tracking-[-0.015em]',
+}
+export type Taglia = keyof typeof TITOLI
+
+/** Titolo, marche, sommario e data, uguali in ogni blocco; cambia solo la misura. */
+export function Testo({ a, taglia = 'medio', livello: Titolo = 'h3', sommario = false, sezione = false, data = true, children }: {
+  a: Article
+  taglia?: Taglia
+  livello?: 'h2' | 'h3'
+  sommario?: boolean
+  sezione?: boolean
+  data?: boolean
+  children?: ReactNode
+}) {
+  const grande = taglia === 'apertura' || taglia === 'forte'
+  return (
+    <div className="min-w-0">
+      <Sponsor a={a} className="mb-1.5" />
+      <Titolo className={TITOLI[taglia]}>
+        <Link to={articleUrl(a)} className="voce voce-piena">{a.title}</Link>
+      </Titolo>
+      <Marche a={a} max={grande ? 5 : 3} className={grande ? 'mt-2.5 text-[17px] lg:text-[19px]' : 'mt-1.5'} />
+      {sommario && <p className={`mt-2 text-testo ${taglia === 'apertura' ? 'text-[17px] leading-[1.5] lg:text-[19px]' : 'text-[16px] leading-[1.5]'}`}>{a.metaDescription}</p>}
+      {data && <Data a={a} sezione={sezione} className="mt-1.5" />}
+      {children}
+    </div>
+  )
+}
+
+/** Foto sopra e testo sotto; sul telefono, se richiesto, diventa una riga con la miniatura. */
+export function Scheda({ a, taglia = 'medio', foto = 'aspect-[3/2]', riga = false, sommario = false, sezione = false, livello, className = '' }: {
+  a: Article
+  taglia?: Taglia
+  foto?: string
+  riga?: boolean
+  sommario?: boolean
+  sezione?: boolean
+  livello?: 'h2' | 'h3'
+  className?: string
+}) {
+  return (
+    <article className={`group relative min-w-0 ${riga && haFoto(a) ? 'max-lg:grid max-lg:grid-cols-[7.5rem_minmax(0,1fr)] max-lg:items-start max-lg:gap-x-4 sm:max-lg:grid-cols-[12rem_minmax(0,1fr)]' : ''} ${className}`}>
+      {haFoto(a) && <Foto a={a} className={`${riga ? 'max-lg:!aspect-square max-lg:!h-auto sm:max-lg:!aspect-[3/2]' : ''} ${foto} lg:mb-3 ${riga ? '' : 'mb-3'}`} />}
+      <Testo a={a} taglia={taglia} sommario={sommario} sezione={sezione} livello={livello} />
     </article>
   )
 }
 
-type Taglia = 'grande' | 'larga' | 'media'
+/** Riga con la miniatura a sinistra; senza foto il titolo prende tutta la larghezza. */
+export function Riga({ a, sezione = false, larga = false }: { a: Article; sezione?: boolean; larga?: boolean }) {
+  return (
+    <article className={`group relative grid items-start gap-x-4 ${haFoto(a) ? (larga ? 'grid-cols-[7.5rem_minmax(0,1fr)] sm:grid-cols-[13rem_minmax(0,1fr)] sm:gap-x-5' : 'grid-cols-[7.5rem_minmax(0,1fr)]') : ''}`}>
+      {haFoto(a) && <Foto a={a} className={larga ? 'aspect-square sm:aspect-[3/2]' : 'aspect-square'} />}
+      <Testo a={a} taglia="breve" sezione={sezione} />
+    </article>
+  )
+}
 
 /**
- * Scheda della griglia, in tre misure. Al computer la tavola riempie l'altezza
- * che avanza, così le schede di una riga finiscono tutte alla stessa quota.
+ * Apertura di prima pagina e di sezione: la foto del prodotto alta quanto il blocco,
+ * titolo accanto e, sotto il titolo, altri due pezzi con la loro foto.
  */
-export function Scheda({ a, taglia = 'media', sezione = true, className = '' }: { a: Article; taglia?: Taglia; sezione?: boolean; className?: string }) {
-  const m = marcheInBreve(a, taglia === 'media' ? 2 : 4)
-  const forma = {
-    grande: 'flex-col gap-3',
-    larga: 'gap-4 lg:grid lg:grid-cols-2 lg:gap-6',
-    media: 'gap-4 lg:flex-col lg:gap-3',
-  }[taglia]
-  const tavola = {
-    grande: 'aspect-[3/2] lg:aspect-auto lg:min-h-[340px] lg:flex-1',
-    larga: 'aspect-square w-[38%] shrink-0 max-[359px]:w-[32%] self-start sm:aspect-[3/2] lg:aspect-auto lg:min-h-[250px] lg:w-full lg:self-stretch',
-    media: 'aspect-square w-[38%] shrink-0 max-[359px]:w-[32%] self-start sm:aspect-[3/2] lg:aspect-auto lg:min-h-[200px] lg:w-full lg:flex-1 lg:self-auto',
-  }[taglia]
-  const titolo = {
-    grande: 'text-[1.625rem] leading-[1.1] tracking-[-0.025em] lg:text-[2rem]',
-    larga: 'text-[1.1875rem] leading-[1.18] tracking-[-0.015em] lg:text-[1.5rem]',
-    media: 'text-[1.1875rem] leading-[1.18] tracking-[-0.015em]',
-  }[taglia]
+export function Apertura({ a, spalla, livello = 'h2', prima = false, sezione = true }: { a: Article; spalla: Article[]; livello?: 'h2' | 'h3'; prima?: boolean; sezione?: boolean }) {
   return (
-    <article className={`group relative flex min-w-0 ${forma} ${className}`}>
-      <Tavola a={a} className={tavola} />
-      <div className={`min-w-0 flex-1 ${taglia === 'larga' ? 'flex flex-col' : 'lg:flex-none'}`}>
-        <Sponsor a={a} className="mb-1.5 self-start" />
-        <h3 className={`font-bold ${titolo}`}>
-          <Link to={articleUrl(a)} className="voce voce-piena">
-            {a.title}
-          </Link>
-        </h3>
-        {taglia !== 'media' && (
-          <p className={`mt-2 text-[15px] leading-[1.5] text-testo ${taglia === 'larga' ? 'mb-4 hidden lg:block' : ''}`}>{a.metaDescription}</p>
+    <div className={`grid gap-x-9 gap-y-4 ${haFoto(a) ? 'lg:grid-cols-2' : ''}`}>
+      {haFoto(a) && (
+        <Link to={articleUrl(a)} tabIndex={-1} aria-hidden="true" className="-mx-4 block sm:mx-0">
+          <Foto a={a} prima={prima} className="aspect-[5/4] sm:aspect-[3/2] lg:aspect-auto lg:h-full lg:min-h-[560px]" />
+        </Link>
+      )}
+      <div className="flex flex-col gap-y-7">
+        <article className="group relative">
+          <Testo a={a} taglia="apertura" livello={livello} sommario sezione={sezione} />
+        </article>
+        {spalla.length > 0 && (
+          <div className={`mt-auto grid gap-x-7 gap-y-5 ${spalla.length > 1 ? 'lg:grid-cols-2' : ''}`}>
+            {spalla.map((s) => (
+              <Scheda key={s.slug} a={s} taglia="breve" foto="aspect-[16/9]" riga />
+            ))}
+          </div>
         )}
-        <dl
-          className={`attributi mt-2.5 ${taglia === 'grande' ? '' : 'attributi-stretti'} ${taglia === 'larga' ? 'lg:mt-auto' : ''}`}
-        >
-          {sezione && <Attributo nome="Sezione">{a.section}</Attributo>}
-          {m && <Attributo nome={voceMarche(a)}>{m}</Attributo>}
-          <Attributo nome="Pubblicato">
-            <time dateTime={a.date}>{dataBreve(a.date)}</time>
-          </Attributo>
-        </dl>
       </div>
-    </article>
+    </div>
   )
 }
 
-/** Riga d'indice: codice, titolo e attributi su una riga, con miniatura a richiesta. */
-export function Riga({ a, foto = false, sezione = true }: { a: Article; foto?: boolean; sezione?: boolean }) {
-  const m = marcheInBreve(a, 2)
+/** Lo scaffale: prodotti in fila, tutti appoggiati sullo stesso ripiano verde. Il primo ha il posto doppio. */
+export function Scaffale({ articoli, sezione = false }: { articoli: Article[]; sezione?: boolean }) {
   return (
-    <article className={`group relative grid h-full gap-x-4 border-b border-linea py-3 ${foto ? 'grid-cols-[7rem_minmax(0,1fr)] sm:grid-cols-[9rem_minmax(0,1fr)]' : 'grid-cols-[4rem_minmax(0,1fr)]'}`}>
-      {foto ? <Tavola a={a} className="aspect-[4/3] self-start" /> : <span className="sigla pt-0.5">{codice(a)}</span>}
-      <div className="min-w-0">
-        <Sponsor a={a} className="mb-1" />
-        <h3 className="text-[17px] font-bold leading-[1.25] tracking-[-0.01em]">
-          <Link to={articleUrl(a)} className="voce voce-piena">
-            {a.title}
-          </Link>
-        </h3>
-        <p className="mt-1 font-mono text-[13px] leading-5 text-grigio">
-          {[sezione && a.section, m].filter(Boolean).map((v) => (
-            <span key={v as string}>{v} · </span>
-          ))}
-          <time dateTime={a.date}>{dataBreve(a.date)}</time>
-        </p>
-      </div>
-    </article>
+    <div className={`scaffale ${articoli.length < 5 ? 'scaffale-corto' : ''}`}>
+      {articoli.map((a, i) => (
+        <article key={a.slug} className="group relative min-w-0">
+          <Foto a={a} className="scaffale-foto" />
+          <Testo a={a} taglia={i === 0 ? 'forte' : 'breve'} sommario={i === 0} sezione={sezione} />
+        </article>
+      ))}
+    </div>
   )
 }

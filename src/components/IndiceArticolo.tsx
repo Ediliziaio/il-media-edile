@@ -1,27 +1,12 @@
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 
-/** Indice dei contenuti: al computer resta di fianco e segna il paragrafo in lettura. */
+/** Indice dei contenuti, prima del testo: due colonne al computer, chiuso sul telefono per arrivare prima all'articolo. */
 export function IndiceArticolo({ voci }: { voci: { id: string; text: string }[] }) {
-  const [attiva, setAttiva] = useState('')
-  // Solo sul telefono: chiuso, per non spingere in basso l'inizio dell'articolo.
   const [aperto, setAperto] = useState(false)
-
-  useEffect(() => {
-    const titoli = voci.map((v) => document.getElementById(v.id)).filter((e): e is HTMLElement => e !== null)
-    if (!titoli.length || !('IntersectionObserver' in window)) return
-    const aggiorna = () => {
-      const letti = titoli.filter((t) => t.getBoundingClientRect().top < window.innerHeight * 0.35)
-      setAttiva(letti.at(-1)?.id ?? '')
-    }
-    const osserva = new IntersectionObserver(aggiorna, { rootMargin: '1000000px 0px -65% 0px' })
-    titoli.forEach((t) => osserva.observe(t))
-    return () => osserva.disconnect()
-  }, [voci])
-
   return (
-    <nav aria-label="Indice dell'articolo" className="xl:sticky xl:top-6 xl:max-h-[calc(100vh-3rem)] xl:overflow-y-auto">
-      <div className="relative flex items-center justify-between border-t-[3px] border-nero sm:block">
-        <p className="py-2.5 text-[17px] font-extrabold tracking-[-0.01em] sm:pb-1.5">Indice dei contenuti</p>
+    <nav aria-label="Indice dell'articolo" className="mb-8 bg-tavola px-4 py-2 sm:px-5 sm:py-4">
+      <div className="relative flex items-center justify-between sm:block">
+        <p className="py-2 text-[17px] font-extrabold tracking-[-0.01em] sm:py-0 sm:pb-2">Indice dei contenuti</p>
         <button
           type="button"
           aria-expanded={aperto}
@@ -32,14 +17,10 @@ export function IndiceArticolo({ voci }: { voci: { id: string; text: string }[] 
           {aperto ? 'Chiudi' : `Mostra ${voci.length} voci`}
         </button>
       </div>
-      <ol id="voci-indice" className={`border-t border-linea text-[15px] leading-[1.3] ${aperto ? '' : 'max-sm:hidden'} sm:grid sm:grid-cols-2 sm:gap-x-8 xl:block xl:text-[14px]`}>
+      <ol id="voci-indice" className={`text-[16px] leading-[1.3] ${aperto ? '' : 'max-sm:hidden'} sm:columns-2 sm:gap-x-8`}>
         {voci.map((v) => (
-          <li key={v.id} className="border-b border-linea">
-            <a
-              href={`#${v.id}`}
-              aria-current={attiva === v.id ? 'location' : undefined}
-              className={`block py-[11px] hover:text-verde xl:py-2 ${attiva === v.id ? 'font-bold text-verde' : 'text-testo'}`}
-            >
+          <li key={v.id} className="break-inside-avoid">
+            <a href={`#${v.id}`} className="block py-[10px] text-testo underline decoration-[#b9c3be] underline-offset-4 hover:text-verde hover:decoration-verde sm:py-[7px]">
               {v.text}
             </a>
           </li>
