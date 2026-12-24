@@ -194,7 +194,14 @@
     overflow-wrap: anywhere;
   }
 
-  /* Nelle schede piccole, sul telefono, restano i soli valori */
+  /* Sul telefono la scheda dell'articolo stringe le righe, per arrivare prima al testo */
+  @media (max-width: 639px) {
+    .attributi > div {
+      @apply py-[3px];
+    }
+  }
+
+  /* Nelle schede piccole e in apertura, sul telefono, restano i soli valori */
   @media (max-width: 1023px) {
     .attributi-stretti {
       @apply mt-1.5 border-0 font-mono text-[13px] leading-5 text-grigio;

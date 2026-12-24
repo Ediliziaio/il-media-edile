@@ -71,8 +71,8 @@ export function SchedaApertura({ a, livello: Titolo = 'h2', prima = false }: { a
             {a.title}
           </Link>
         </Titolo>
-        <p className="mb-5 mt-3 text-[17px] leading-[1.5] text-testo lg:text-lg">{a.metaDescription}</p>
-        <dl className="attributi lg:mt-auto">
+        <p className="mb-2 mt-3 text-[17px] leading-[1.5] text-testo lg:mb-5 lg:text-lg">{a.metaDescription}</p>
+        <dl className="attributi attributi-stretti lg:mt-auto">
           <Attributo nome="N. d’archivio">{codice(a)}</Attributo>
           <Attributo nome="Sezione">{a.section}</Attributo>
           {marche(a).length > 0 && <Attributo nome={voceMarche(a)}>{marcheInBreve(a, 5)}</Attributo>}
