@@ -11,8 +11,8 @@ import { Percorso } from '@/components/Percorso'
 import { Apertura, Scaffale } from '@/components/Scheda'
 import NotFound from './NotFound'
 
-/** Uno spazio pubblicitario ogni dieci articoli dell'elenco: mai due nella stessa schermata. */
-const PASSO = 10
+/** Uno spazio pubblicitario ogni otto articoli dell'elenco: mai due nella stessa schermata. */
+const PASSO = 8
 
 export default function CategoryPage() {
   const { categorySlug } = useParams<{ categorySlug: string }>()
@@ -48,11 +48,14 @@ export default function CategoryPage() {
         </div>
       </header>
 
+      {/* Nelle sezioni corte la striscia sta in alto: sotto l'apertura finirebbe nella stessa schermata del riquadro */}
+      {!scaffale.length && <AdSlot slot={spazio(3)} format="infeed" className="mb-7" />}
+
       {primo && <Apertura a={primo} spalla={spalla} sezione={false} prima />}
 
-      {scaffale.length > 0 && <div className="mt-10"><Scaffale articoli={scaffale} /></div>}
+      {scaffale.length > 0 && <AdSlot slot={spazio(3)} format="infeed" className="mt-8" />}
 
-      <AdSlot slot={spazio(3)} format="infeed" className="mt-9" />
+      {scaffale.length > 0 && <div className="mt-10"><Scaffale articoli={scaffale} /></div>}
 
       {inElenco.length > 0 && (
         <Elenco articoli={inElenco} ogni={PASSO} spazio={(i) => spazio(7 + 4 * Math.floor(i / PASSO))} className="mt-8 border-t border-nero pt-7" />
@@ -61,7 +64,7 @@ export default function CategoryPage() {
       <div className="mt-12 grid gap-x-10 gap-y-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_300px]">
         <ElencoSezioni id="other-sections" titolo="Le altre sezioni" esclusa={section.slug} />
         <NewsletterBox />
-        <AdSlot slot={`mpu-${section.slug}`} format="rectangle" className="lg:pt-3" />
+        <AdSlot slot={`mpu-${section.slug}`} format="rectangle" className="lg:self-end" />
       </div>
     </main>
   )

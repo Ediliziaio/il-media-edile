@@ -16,7 +16,7 @@ export function Elenco({ articoli, ogni, spazio, sezione = false, className = ''
       {articoli.map((a, i) => (
         <Fragment key={a.slug}>
           <li><Riga a={a} larga sezione={sezione} /></li>
-          {ogni && spazio && (i + 1) % ogni === 0 && (
+          {ogni && spazio && (i + 1) % ogni === 0 && articoli.length - i > 4 && (
             <li className="lg:col-span-2"><AdSlot slot={spazio(i)} format="infeed" /></li>
           )}
         </Fragment>

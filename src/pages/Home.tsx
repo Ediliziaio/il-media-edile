@@ -115,42 +115,39 @@ export default function Home() {
         ))}
       </div>
 
-      <div className="grid gap-x-10 lg:grid-cols-12">
-        <Sezione slug={sostenibilita.sezione.slug} nome={sostenibilita.sezione.name} className="lg:col-span-8">
+      {/* La mezza pagina sta accanto alle tre foto alte: gli annunci restano lontani fra loro */}
+      <div className="grid gap-x-10 lg:grid-cols-[minmax(0,1fr)_300px]">
+        <Sezione slug={sostenibilita.sezione.slug} nome={sostenibilita.sezione.name}>
           <div className="grid gap-x-7 gap-y-6 lg:grid-cols-3">
             {sostenibilita.articoli.map((a, i) => (
               <Scheda key={a.slug} a={a} taglia={i ? 'breve' : 'medio'} foto="aspect-[3/2] lg:aspect-[4/5]" riga={i > 0} />
             ))}
           </div>
         </Sezione>
-        <Sezione id="news-section" slug="news" nome="News" className="lg:col-span-4">
-          <div className="grid gap-y-6">
-            {news.articoli.map((a) => (
-              <Riga key={a.slug} a={a} />
-            ))}
-            <AdSlot slot="mpu-2" format="rectangle" />
-          </div>
-        </Sezione>
+        <AdSlot slot="halfpage-home" format="halfpage" className="mt-10" />
       </div>
 
-      <div className="mt-10 grid gap-x-10 gap-y-9 border-t border-nero pt-5 lg:grid-cols-[minmax(0,1fr)_300px]">
-        <div className="space-y-9">
-          {aziende.length > 0 && (
-            <section aria-labelledby="dalle-aziende">
-              <TitoloBlocco id="dalle-aziende" titolo="Dalle aziende">
-                <Link to="/aziende-partner" className="link">Aziende partner</Link>
-              </TitoloBlocco>
-              <div className="grid gap-x-9 gap-y-5 md:grid-cols-2">
-                {aziende.map((a) => <Riga key={a.slug} a={a} />)}
-              </div>
-            </section>
-          )}
-          <div className="grid items-start gap-x-9 gap-y-8 md:grid-cols-2">
-            <ElencoSezioni id="sezioni-side" titolo="Esplora le sezioni" />
-            <NewsletterBox />
-          </div>
+      <Sezione id="news-section" slug="news" nome="News">
+        <div className="grid gap-x-9 gap-y-5 lg:grid-cols-2">
+          {news.articoli.map((a) => <Riga key={a.slug} a={a} larga />)}
         </div>
-        <AdSlot slot="halfpage-home" format="halfpage" />
+      </Sezione>
+
+      {aziende.length > 0 && (
+        <section aria-labelledby="dalle-aziende" className="mt-10 border-t border-nero pt-5">
+          <TitoloBlocco id="dalle-aziende" titolo="Dalle aziende">
+            <Link to="/aziende-partner" className="link">Aziende partner</Link>
+          </TitoloBlocco>
+          <div className="grid gap-x-7 gap-y-5 md:grid-cols-2 lg:grid-cols-4">
+            {aziende.map((a) => <Scheda key={a.slug} a={a} taglia="breve" foto="aspect-[3/2] lg:aspect-[2/1]" riga />)}
+          </div>
+        </section>
+      )}
+
+      <div className="mt-10 grid items-start gap-x-10 gap-y-8 md:grid-cols-2 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_300px]">
+        <ElencoSezioni id="sezioni-side" titolo="Esplora le sezioni" />
+        <NewsletterBox />
+        <AdSlot slot="mpu-2" format="rectangle" className="self-end" />
       </div>
     </main>
   )
