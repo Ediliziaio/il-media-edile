@@ -60,7 +60,7 @@ function Sezioni({ voci }: { voci: Sezione[] }) {
     const Elenco = passaggi ? "ol" : "ul";
     return (
       <section key={titolo}>
-        <h2 className="font-headline font-extrabold">{titolo}</h2>
+        <h2>{titolo}</h2>
         {testo?.map((t) => <p key={t}>{t}</p>)}
         {elenco && <Elenco>{elenco.map((v) => <li key={v}>{v}</li>)}</Elenco>}
       </section>
@@ -70,11 +70,11 @@ function Sezioni({ voci }: { voci: Sezione[] }) {
 
 export default function PaginaAutore() {
   return (
-    <div className="da" style={{ "--ma-colore": "#0b7a3b" } as CSSProperties}>
+    <div className="da" style={{ "--ma-colore": "#006b37" } as CSSProperties}>
       <p className="da-intro">{INTRO}</p>
       <a className="da-salta" href="#candidatura">Vai al modulo</a>
       <Sezioni voci={PRIMA} />
-      <h2 className="font-headline font-extrabold">Invia la candidatura</h2>
+      <h2>Invia la candidatura</h2>
       <ModuloAutore
         formId="a15e00b9-5a01-4b22-85de-38f8a6eaf509"
         argomenti={["Confronti tra prodotti","Materiali e sistemi","Produttori e novità","Prove sul campo","Software e attrezzature"]}

@@ -1,5 +1,4 @@
 import { useState, type FormEvent } from 'react'
-import { Mail, CheckCircle } from 'lucide-react'
 import { CRM_FORM_ID } from '@/lib/articles'
 import { inviaLead } from '@/lib/eicLead'
 
@@ -28,21 +27,18 @@ export function NewsletterBox() {
   }
 
   return (
-    <section aria-labelledby="newsletter-title" className="bg-neutral-900 text-white p-6 md:p-8">
-      <div className="flex items-center gap-2 mb-2">
-        <Mail size={20} className="text-[#35c06f]" />
-        <h2 id="newsletter-title" className="font-headline text-xl md:text-2xl font-bold">La newsletter del cantiere</h2>
-      </div>
-      <p className="text-sm text-neutral-300 mb-4">
+    <section aria-labelledby="newsletter-title" className="bg-tavola p-5 lg:p-6">
+      <h2 id="newsletter-title" className="titolo-blocco">La newsletter del cantiere</h2>
+      <p className="mb-4 mt-2 text-[16px] leading-[1.5] text-testo">
         Ogni mattina alle 7: le notizie che contano per imprese, professionisti e produttori dell'edilizia. Gratis.
       </p>
       {done ? (
-        <p className="flex items-center gap-2 text-[#35c06f] font-semibold text-sm">
-          <CheckCircle size={18} /> Iscrizione registrata. Grazie!
+        <p role="status" className="border-t-[3px] border-verde pt-3 text-[16px] font-bold text-verde">
+          Iscrizione registrata. Grazie!
         </p>
       ) : (
         <>
-          <form className="flex flex-col sm:flex-row gap-2" onSubmit={iscrivi}>
+          <form className="flex flex-col gap-2 sm:flex-row lg:flex-col" onSubmit={iscrivi}>
             <label htmlFor="nl-email" className="sr-only">Indirizzo email</label>
             <input
               id="nl-email"
@@ -53,24 +49,20 @@ export function NewsletterBox() {
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               placeholder="La tua email professionale"
-              className="flex-1 px-3 py-2.5 text-sm text-neutral-900 rounded-sm outline-none"
+              className="campo sm:flex-1 lg:flex-none"
             />
-            <button
-              type="submit"
-              disabled={stato === 'invio'}
-              className="bg-[#0e9447] hover:bg-[#0b7a3a] transition-colors px-5 py-2.5 text-sm font-bold uppercase tracking-wide rounded-sm disabled:cursor-wait disabled:opacity-70"
-            >
+            <button type="submit" disabled={stato === 'invio'} className="bottone disabled:cursor-wait disabled:opacity-70">
               {stato === 'invio' ? 'Invio…' : 'Iscriviti'}
             </button>
           </form>
           {stato === 'errore' && (
-            <p role="alert" className="mt-2 text-sm font-semibold text-red-300">
+            <p role="alert" className="mt-2 text-[15px] font-semibold text-[#a3161a]">
               Invio non riuscito. Riprova tra poco.
             </p>
           )}
         </>
       )}
-      <p className="text-[11px] text-neutral-500 mt-3">
+      <p className="mt-3 text-[13px] leading-5 text-grigio">
         Iscrivendoti accetti la privacy policy. Niente spam, solo edilizia.
       </p>
     </section>

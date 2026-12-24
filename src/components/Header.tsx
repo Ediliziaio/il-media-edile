@@ -1,125 +1,103 @@
 import { Link, NavLink, useNavigate } from 'react-router'
-import { useState, useEffect } from 'react'
-import { sections, articles, articleUrl } from '@/lib/articles'
-import { Search, Menu, X, Flame } from 'lucide-react'
+import { useState } from 'react'
+import { sezioniInOrdine } from '@/lib/archivio'
 
-function todayLine(): string {
-  const days = ['Domenica','Lunedì','Martedì','Mercoledì','Giovedì','Venerdì','Sabato']
-  const months = ['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre']
-  const d = new Date()
-  return `${days[d.getDay()]} ${d.getDate()} ${months[d.getMonth()]} ${d.getFullYear()}`
-}
+/** Voci di servizio: stanno nello stesso indice delle sezioni, senza sigla. */
+const servizio = [
+  { to: '/classifiche', nome: 'Classifiche' },
+  { to: '/produttori', nome: 'Produttori' },
+  { to: '/aziende-partner', nome: 'Aziende partner' },
+  { to: '/chi-siamo', nome: 'Chi siamo' },
+  { to: '/', nome: 'Home' },
+]
 
 export function Header() {
   const [q, setQ] = useState('')
   const [open, setOpen] = useState(false)
-  // Data calcolata solo nel browser: nel pre-rendering (build) resterebbe
-  // congelata al giorno del build. Vuota lato server, impostata al montaggio.
-  const [today, setToday] = useState('')
-  useEffect(() => { setToday(todayLine()) }, [])
   const navigate = useNavigate()
-  const tickerItems = articles.filter((a) => a.categorySlug === 'news').slice(0, 6)
+  const chiudi = () => setOpen(false)
 
-  const linkCls = (isActive: boolean) =>
-    `block py-2.5 px-1 text-[13px] font-semibold tracking-tight transition-colors border-b-2 ${
-      isActive ? 'text-neutral-900' : 'text-neutral-500 border-transparent hover:text-neutral-900'
+  const cerca = (id: string, className: string) => (
+    <form
+      role="search"
+      onSubmit={(e) => {
+        e.preventDefault()
+        if (!q.trim()) return
+        chiudi()
+        navigate(`/cerca?q=${encodeURIComponent(q.trim())}`)
+      }}
+      className={`h-10 bg-white ${className}`}
+    >
+      <input
+        id={id}
+        type="search"
+        value={q}
+        onChange={(e) => setQ(e.target.value)}
+        placeholder="Cerca nel sito…"
+        aria-label="Cerca nel sito"
+        className="min-w-0 flex-1 bg-transparent px-3 text-[15px] text-nero placeholder:text-grigio focus-visible:outline-offset-[-3px]"
+      />
+      <button type="submit" className="px-3.5 text-[14px] font-bold text-verde hover:bg-tavola focus-visible:outline-offset-[-3px]">
+        Cerca
+      </button>
+    </form>
+  )
+
+  const voce = ({ isActive }: { isActive: boolean }) =>
+    `flex min-h-[44px] items-baseline gap-2 whitespace-nowrap py-[11px] text-[15px] font-semibold leading-[22px] lg:min-h-0 lg:py-1.5 ${
+      isActive ? 'underline decoration-2 underline-offset-[6px]' : 'hover:underline hover:decoration-2 hover:underline-offset-[6px]'
     }`
-  const linkStyle = (isActive: boolean, color: string) =>
-    isActive ? { borderColor: color, color } : undefined
 
   return (
-    <header className="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-neutral-200">
-
-      {/* Breaking news ticker */}
-      <div className="bg-neutral-950 text-white text-xs">
-        <div className="mx-auto max-w-7xl px-4 flex items-center gap-3 overflow-hidden py-1.5">
-          <span className="inline-flex items-center gap-1.5 font-bold uppercase tracking-wider shrink-0 text-[#35c06f]">
-            <Flame size={13} /> Ultim'ora
-          </span>
-          <div className="flex gap-8 overflow-x-auto whitespace-nowrap scrollbar-none">
-            {tickerItems.map((a) => (
-              <Link key={a.slug} to={articleUrl(a)} className="text-neutral-300 hover:text-white transition-colors">
-                {a.title}
-              </Link>
-            ))}
-          </div>
-        </div>
-      </div>
-
-      {/* Masthead */}
-      <div className="mx-auto max-w-7xl px-4">
-        <div className="flex items-center justify-between gap-4 py-3">
-          <div className="hidden lg:block text-xs text-neutral-400 w-52" suppressHydrationWarning>{today}</div>
-          <Link to="/" className="block" aria-label="Il Media Edile — home page">
-            <img src="/logo.png" alt="Il Media Edile — Informazione, Edilizia, Imprese" className="h-11 md:h-14 w-auto" />
+    <header className="bg-verde text-white [&_:focus-visible]:outline-white">
+      <div className="pagina lg:grid lg:grid-cols-[auto_minmax(0,1fr)] lg:items-center lg:gap-x-10 lg:py-5 xl:gap-x-16">
+        <div className="flex items-center justify-between gap-4 pt-2.5 lg:block lg:pt-0">
+          <Link
+            to="/"
+            onClick={chiudi}
+            aria-label="Il Media Edile — home page"
+            className="block whitespace-nowrap text-[1.875rem] font-extrabold leading-none tracking-[-0.045em] lg:text-[2.75rem] xl:text-[3.25rem]"
+          >
+            Il Media Edile
           </Link>
-          <div className="hidden md:flex w-52 justify-end">
-            <form
-              role="search"
-              onSubmit={(e) => { e.preventDefault(); if (q.trim()) navigate(`/cerca?q=${encodeURIComponent(q.trim())}`) }}
-              className="flex items-center border border-neutral-200 rounded-full overflow-hidden bg-neutral-50 focus-within:border-[#0e9447] transition-colors"
-            >
-              <input
-                type="search"
-                value={q}
-                onChange={(e) => setQ(e.target.value)}
-                placeholder="Cerca nel sito…"
-                aria-label="Cerca nel sito"
-                className="px-3.5 py-1.5 text-sm w-36 outline-none bg-transparent"
-              />
-              <button type="submit" aria-label="Cerca" className="px-3 py-1.5 text-neutral-500 hover:text-[#0e9447] transition-colors">
-                <Search size={16} />
-              </button>
-            </form>
-          </div>
-          <button className="md:hidden p-2" onClick={() => setOpen(!open)} aria-label="Menu" aria-expanded={open} aria-controls="main-navigation">
-            {open ? <X size={22} /> : <Menu size={22} />}
+          {cerca('cerca-testata', 'mt-3.5 hidden lg:flex')}
+          <button
+            type="button"
+            className="-mr-2 min-h-[44px] px-2 text-[15px] font-bold underline underline-offset-4 lg:hidden"
+            onClick={() => setOpen(!open)}
+            aria-expanded={open}
+            aria-controls="main-navigation"
+          >
+            {open ? 'Chiudi' : 'Menu'}
           </button>
         </div>
 
-        {/* Navigazione principale — sezioni del blog (struttura sitelinks) */}
-        <nav id="main-navigation" aria-label="Navigazione principale" className={`${open ? 'block' : 'hidden'} md:block border-t border-neutral-100`}>
-          <ul className="flex flex-col md:flex-row md:items-center md:justify-start gap-0.5 md:gap-5 md:overflow-x-auto md:whitespace-nowrap scrollbar-none">
-            <li>
-              <NavLink to="/" end onClick={() => setOpen(false)} className={({isActive}) => linkCls(isActive)} style={({isActive}) => linkStyle(isActive, '#0e9447')}>
-                Home
-              </NavLink>
-            </li>
-            {sections.map((s) => (
-              <li key={s.slug}>
-                <NavLink to={`/${s.slug}`} onClick={() => setOpen(false)} className={({isActive}) => linkCls(isActive)} style={({isActive}) => linkStyle(isActive, s.color)}>
+        {/* Indice della testata: sette sezioni con la sigla che apre i codici d'archivio, poi le voci di servizio.
+            Sul telefono è una riga che scorre; «Menu» la apre per intero. */}
+        <nav id="main-navigation" aria-label="Navigazione principale">
+          {open && cerca('cerca-menu', 'mt-2 flex lg:hidden')}
+          <ul
+            className={`lg:grid lg:grid-flow-row lg:grid-cols-3 lg:gap-x-6 xl:grid-flow-col xl:grid-cols-none xl:grid-rows-3 xl:justify-between ${
+              open ? 'grid justify-between gap-x-4 pb-3 pt-1 min-[360px]:grid-flow-col min-[360px]:grid-rows-7' : 'scorre -mx-4 flex gap-x-5 overflow-x-auto px-4 sm:-mx-6 sm:px-6 lg:mx-0 lg:overflow-visible lg:px-0'
+            }`}
+          >
+            {sezioniInOrdine.map((s) => (
+              <li key={s.slug} className="shrink-0">
+                <NavLink to={`/${s.slug}`} onClick={chiudi} className={voce}>
+                  <span aria-hidden="true" className="font-mono text-[13px] font-normal">
+                    {s.sigla}
+                  </span>
                   {s.name}
                 </NavLink>
               </li>
             ))}
-            <li>
-              <NavLink
-                to="/produttori"
-                onClick={() => setOpen(false)}
-                className={({isActive}) => `block py-2.5 px-1 text-[13px] font-bold tracking-tight transition-colors border-b-2 ${
-                  isActive ? 'text-[#0e9447] border-[#0e9447]' : 'text-neutral-700 border-transparent hover:border-[#0e9447]'
-                }`}
-              >
-                Produttori
-              </NavLink>
-            </li>
-            <li><NavLink to="/aziende-partner" onClick={() => setOpen(false)} className={({isActive})=>linkCls(isActive)} style={({isActive})=>linkStyle(isActive,'#0e9447')}>Aziende partner</NavLink></li>
-            <li>
-              <NavLink
-                to="/classifiche"
-                onClick={() => setOpen(false)}
-                className={({isActive}) => `block py-2.5 px-1 text-[13px] font-bold tracking-tight transition-colors border-b-2 ${
-                  isActive ? 'text-[#0e9447] border-[#0e9447]' : 'text-[#0e9447] border-transparent hover:border-[#0e9447]'
-                }`}
-              >
-                ★ Classifiche
-              </NavLink>
-            </li>
-            <li className="md:ml-auto">
-              <NavLink to="/chi-siamo" onClick={() => setOpen(false)} className={({isActive}) => linkCls(isActive)} style={({isActive}) => linkStyle(isActive, '#0e9447')}>
-                Chi siamo
-              </NavLink>
-            </li>
+            {servizio.map((v) => (
+              <li key={v.to} className="shrink-0">
+                <NavLink to={v.to} end={v.to === '/'} onClick={chiudi} className={voce}>
+                  {v.nome}
+                </NavLink>
+              </li>
+            ))}
           </ul>
         </nav>
       </div>

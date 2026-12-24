@@ -2,8 +2,8 @@ import { useMemo } from 'react'
 import { useSearchParams } from 'react-router'
 import { articles, SITE_NAME } from '@/lib/articles'
 import { useSeo } from '@/lib/seo'
-import { ArticleCard } from '@/components/ArticleCard'
-import { AdSlot } from '@/components/AdSlot'
+import { LegendaSezioni } from '@/components/Blocco'
+import { Elenco } from '@/components/Elenco'
 
 export default function SearchPage() {
   const [params] = useSearchParams()
@@ -29,22 +29,20 @@ export default function SearchPage() {
   })
 
   return (
-    <main className="mx-auto max-w-5xl px-4 pt-8">
-      <h1 className="font-headline text-3xl font-extrabold border-b-4 border-double border-neutral-800 pb-3">
+    <main className="pagina pt-6 lg:pt-10">
+      <h1 className="titolo-pagina border-b-[3px] border-nero pb-5">
         {q ? <>Risultati per “{q}”</> : 'Cerca nel sito'}
       </h1>
-      <p className="mt-3 text-sm text-neutral-500">{results.length} articol{results.length === 1 ? 'o' : 'i'} trovat{results.length === 1 ? 'o' : 'i'}</p>
-      <div className="mt-6">
-        {results.map((a, i) => (
-          <div key={a.slug}>
-            <ArticleCard article={a} variant="list" />
-            {(i + 1) % 5 === 0 && <AdSlot slot={`infeed-search-${i}`} format="infeed" className="my-6" />}
-          </div>
-        ))}
-        {q && results.length === 0 && (
-          <p className="py-10 text-neutral-600">Nessun risultato. Prova con termini più generici, ad esempio “serramenti”, “bonus” o “cantieri”.</p>
-        )}
-      </div>
+      <p className="mb-1 mt-3 text-[15px] text-grigio">{results.length} articol{results.length === 1 ? 'o' : 'i'} trovat{results.length === 1 ? 'o' : 'i'}</p>
+      {!q && (
+        <div className="mt-6 max-w-xl">
+          <LegendaSezioni id="sezioni-ricerca" titolo="Esplora le sezioni" />
+        </div>
+      )}
+      {results.length > 0 && <Elenco articoli={results} ogni={5} spazio={(i) => `infeed-search-${i}`} className="mt-4" />}
+      {q && results.length === 0 && (
+        <p className="py-8 text-[17px] text-testo">Nessun risultato. Prova con termini più generici, ad esempio “serramenti”, “bonus” o “cantieri”.</p>
+      )}
     </main>
   )
 }

@@ -1,12 +1,20 @@
-import { Link, useParams } from 'react-router'
-import { sections, getBySection } from '@/lib/articles'
+import { useParams } from 'react-router'
+import { sections, getBySection, type Article } from '@/lib/articles'
+import { codice, etichettaSponsor } from '@/lib/archivio'
 import { useSeo } from '@/lib/seo'
 import { sectionSeo } from '@/lib/seoData'
-import { ArticleCard } from '@/components/ArticleCard'
 import { AdSlot } from '@/components/AdSlot'
+import { LegendaSezioni } from '@/components/Blocco'
+import { Elenco } from '@/components/Elenco'
+import { Griglia } from '@/components/Griglia'
 import { NewsletterBox } from '@/components/NewsletterBox'
-import { ChevronRight } from 'lucide-react'
+import { Percorso } from '@/components/Percorso'
+import { SchedaApertura } from '@/components/Scheda'
 import NotFound from './NotFound'
+
+/** Uno spazio pubblicitario ogni quattro articoli; i primi due gruppi hanno le tavole grandi, poi l'elenco si stringe. */
+const PASSO = 4
+const GRUPPI_IN_GRIGLIA = 2
 
 export default function CategoryPage() {
   const { categorySlug } = useParams<{ categorySlug: string }>()
@@ -17,63 +25,49 @@ export default function CategoryPage() {
   if (!section) return <NotFound />
 
   const items = getBySection(section.slug)
-  const featured = items[0]
-  const rest = items.slice(1)
+  const primo = items.find((a) => !etichettaSponsor(a)) ?? items[0]
+  const altri = items.filter((a) => a !== primo)
+  const inGriglia: Article[][] = []
+  for (let g = 0; g < GRUPPI_IN_GRIGLIA && g * PASSO < altri.length; g++) inGriglia.push(altri.slice(g * PASSO, (g + 1) * PASSO))
+  const inElenco = altri.slice(GRUPPI_IN_GRIGLIA * PASSO)
+  const spazio = (i: number) => `infeed-${section.slug}-${i}`
 
   useSeo(sectionSeo(section))
 
   return (
-    <main className="mx-auto max-w-7xl px-4 pt-6">
-      <nav aria-label="Percorso" className="text-xs text-neutral-500 flex items-center gap-1 mb-6">
-        <Link to="/" className="hover:text-[#0e9447]">Home</Link>
-        <ChevronRight size={12} />
-        <span className="text-neutral-700 font-semibold" aria-current="page">{section.name}</span>
-      </nav>
+    <main className="pagina pt-3 lg:pt-5">
+      <Percorso qui={section.name} />
 
-      <header className="border-b-2 pb-5 mb-8" style={{ borderColor: section.color }}>
-        <span className="inline-block w-14 h-1.5 rounded-full mb-4" style={{ background: section.color }} />
-        <h1 className="font-headline text-4xl md:text-5xl font-extrabold tracking-tight">{section.name}</h1>
-        <p className="mt-3 text-neutral-600 max-w-3xl">{section.description}</p>
+      <header className="mb-7 grid gap-x-8 gap-y-3 border-b-[3px] border-nero pb-5 lg:grid-cols-12 lg:items-end">
+        <h1 className="titolo-pagina lg:col-span-7">{section.name}</h1>
+        <div className="lg:col-span-5">
+          <p className="text-[17px] leading-[1.5] text-testo">{section.description}</p>
+          <p className="mt-2 text-[14px] leading-5 text-grigio">
+            {items.length === 1 ? 'Un articolo' : `${items.length} articoli`} in archivio{primo === items[0] ? ', dal più recente. ' : '. In apertura il più recente non a pagamento, poi gli altri per data. '}
+            Nei codici{' '}
+            {primo ? <span className="font-mono text-verde">{codice(primo)}</span> : null} la sigla{' '}
+            <span className="font-mono text-verde">{section.sigla}</span> indica questa sezione.
+          </p>
+        </div>
       </header>
 
-      <div className="grid gap-10 lg:grid-cols-12">
-        <div className="lg:col-span-8">
-          {featured && (
-            <article className="mb-8 border-b border-neutral-200 pb-8">
-              <ArticleCard article={featured} variant="hero" />
-            </article>
-          )}
-          <div>
-            {rest.map((a, i) => (
-              <div key={a.slug}>
-                <ArticleCard article={a} variant="list" />
-                {(i + 1) % 4 === 0 && <AdSlot slot={`infeed-${section.slug}-${i}`} format="infeed" className="my-6" />}
-              </div>
-            ))}
-          </div>
+      {primo && <SchedaApertura a={primo} prima />}
+
+      {inGriglia.map((gruppo, g) => (
+        <div key={gruppo[0].slug} className={g === 0 ? 'mt-10' : 'mt-7'}>
+          <Griglia articoli={gruppo} giro={g} />
+          {gruppo.length === PASSO && <AdSlot slot={spazio(g * PASSO + PASSO - 1)} format="infeed" className="mt-7" />}
         </div>
-        <aside className="lg:col-span-4 space-y-8" aria-label="Barra laterale">
-          <div className="lg:sticky lg:top-32 space-y-8">
-            <AdSlot slot={`mpu-${section.slug}`} format="rectangle" />
-            <section aria-labelledby="other-sections" className="border-t-2 border-neutral-900 pt-4">
-              <h2 id="other-sections" className="font-headline text-lg font-extrabold uppercase tracking-wide mb-4">Le altre sezioni</h2>
-              <ul className="space-y-3">
-                {sections.filter((s) => s.slug !== section.slug).map((s) => (
-                  <li key={s.slug}>
-                    <Link to={`/${s.slug}`} className="flex items-center justify-between group">
-                      <span className="inline-flex items-center gap-2.5 font-headline font-bold group-hover:text-[#0e9447] transition-colors">
-                        <span className="w-2.5 h-2.5 rounded-full" style={{ background: s.color }} />
-                        {s.name}
-                      </span>
-                      <span className="text-xs text-neutral-400">{getBySection(s.slug).length}</span>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </section>
-            <NewsletterBox />
-          </div>
-        </aside>
+      ))}
+
+      {inElenco.length > 0 && (
+        <Elenco articoli={inElenco} ogni={PASSO} spazio={(i) => spazio(i + PASSO * GRUPPI_IN_GRIGLIA)} sezione={false} className="mt-7" />
+      )}
+
+      <div className="mt-12 grid gap-x-10 gap-y-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_300px]">
+        <LegendaSezioni id="other-sections" titolo="Le altre sezioni" esclusa={section.slug} />
+        <NewsletterBox />
+        <AdSlot slot={`mpu-${section.slug}`} format="rectangle" className="lg:pt-3" />
       </div>
     </main>
   )

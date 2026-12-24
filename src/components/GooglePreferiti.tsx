@@ -5,7 +5,6 @@
  */
 export default function GooglePreferiti() {
   return (
-    <div style={{ margin: '12px 0 20px' }}>
       <a
         className="gpref"
         href="https://www.google.com/preferences/favorites?q=mediaedile.it"
@@ -21,6 +20,5 @@ export default function GooglePreferiti() {
         </svg>
         <span>Aggiungi ai preferiti su Google</span>
       </a>
-    </div>
   );
 }

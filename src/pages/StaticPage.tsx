@@ -2,6 +2,7 @@ import ContactForm from "../components/ContactForm";
 import type { ReactElement } from 'react'
 import { Link } from 'react-router'
 import { useSeo } from '@/lib/seo'
+import { PaginaDiTesto } from '@/components/PaginaDiTesto'
 import { SITE_NAME } from '@/lib/articles'
 import { staticPageSeo } from '@/lib/seoData'
 
@@ -50,7 +51,7 @@ const content: Record<Props['page'], { body: ReactElement }> = {
           </li>
           <li>
             <strong>Correzioni.</strong> Se rilevi un errore o un dato non aggiornato, scrivici a{' '}
-            <a className="font-semibold underline" href="mailto:redazione@mediaedile.it">redazione@mediaedile.it</a>: verifichiamo e, se la segnalazione è fondata, correggiamo
+            <a className="link" href="mailto:redazione@mediaedile.it">redazione@mediaedile.it</a>: verifichiamo e, se la segnalazione è fondata, correggiamo
             indicando l&apos;intervento.
           </li>
         </ul>
@@ -77,7 +78,7 @@ const content: Record<Props['page'], { body: ReactElement }> = {
         <p>
           Manteniamo una separazione netta tra contenuto redazionale e spazi pubblicitari: gli eventuali spazi a
           pagamento sono sempre identificati come tali e non influenzano la selezione né l&apos;ordine dei contenuti.
-          Per informazioni commerciali: <a className="font-semibold underline" href="mailto:advertising@mediaedile.it">advertising@mediaedile.it</a>.
+          Per informazioni commerciali: <a className="link" href="mailto:advertising@mediaedile.it">advertising@mediaedile.it</a>.
         </p>
 
         <h2>Editore</h2>
@@ -102,7 +103,7 @@ const content: Record<Props['page'], { body: ReactElement }> = {
         <h2>Redazione</h2>
         <p>
           Per comunicati stampa, segnalazioni, correzioni e proposte di collaborazione:{' '}
-          <a className="font-semibold underline" href="mailto:redazione@mediaedile.it">redazione@mediaedile.it</a>
+          <a className="link" href="mailto:redazione@mediaedile.it">redazione@mediaedile.it</a>
         </p>
         <p>
           Se segnali un errore in un articolo, indicaci l&apos;URL della pagina e il dato che ritieni sbagliato:
@@ -113,13 +114,13 @@ const content: Record<Props['page'], { body: ReactElement }> = {
         <p>
           Il Media Edile offre spazi pubblicitari in formati IAB standard: leaderboard 728×90, billboard 970×250,
           medium rectangle 300×250, half page 300×600 e posizioni in-feed native. Per il media kit e le tariffe:{' '}
-          <a className="font-semibold underline" href="mailto:advertising@mediaedile.it">advertising@mediaedile.it</a>
+          <a className="link" href="mailto:advertising@mediaedile.it">advertising@mediaedile.it</a>
         </p>
 
         <h2>Ufficio stampa e partnership</h2>
         <p>
           Aziende e associazioni di categoria interessate a partnership editoriali possono scrivere a{' '}
-          <a className="font-semibold underline" href="mailto:partnership@mediaedile.it">partnership@mediaedile.it</a>
+          <a className="link" href="mailto:partnership@mediaedile.it">partnership@mediaedile.it</a>
         </p>
 
         <h2>Dati dell&apos;editore</h2>
@@ -262,7 +263,7 @@ const content: Record<Props['page'], { body: ReactElement }> = {
         <p>
           <button
             onClick={() => window.dispatchEvent(new CustomEvent('open-cookie-preferences'))}
-            className="bg-[#0e9447] hover:bg-[#0b7a3a] text-white text-sm font-bold py-2.5 px-5 rounded-lg transition-colors"
+            className="bottone"
           >
             Gestisci preferenze cookie
           </button>
@@ -280,14 +281,12 @@ export default function StaticPage({ page }: Props) {
   const c = content[page]
   const seo = staticPageSeo(page)
   useSeo(seo)
+  const titolo = seo.title.replace(` — ${SITE_NAME}`, '')
   return (
-    <main className="mx-auto max-w-3xl px-4 pt-8 pb-4">
-      <h1 className="font-headline text-4xl font-extrabold border-b-4 border-double border-neutral-800 pb-3">
-        {seo.title.replace(` — ${SITE_NAME}`, '')}
-      </h1>
-      <div className="mt-6 space-y-5 font-body text-[1.05rem] leading-[1.8] text-neutral-800 [&_h2]:font-headline [&_h2]:text-2xl [&_h2]:font-extrabold [&_h2]:pt-4 [&_ul]:list-disc [&_ul]:pl-6 [&_ul]:space-y-2 [&_a]:text-[#0e9447] [&_a]:font-semibold [&_a]:underline [&_a]:underline-offset-2">
+    <PaginaDiTesto titolo={titolo}>
+      <div className="prosa max-w-[720px] space-y-4 [&_a:not(.bottone)]:font-medium [&_a:not(.bottone)]:text-verde [&_a:not(.bottone)]:underline [&_a:not(.bottone)]:underline-offset-[3px]">
         {c.body}
       </div>
-    </main>
+    </PaginaDiTesto>
   )
 }

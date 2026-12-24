@@ -4,7 +4,18 @@ module.exports = {
   content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
   theme: {
     extend: {
+      fontFamily: {
+        sans: ['"Schibsted Grotesk Variable"', 'Helvetica Neue', 'Arial', 'sans-serif'],
+        // Solo codici d'archivio e attributi delle schede.
+        mono: ['"Spline Sans Mono Variable"', 'ui-monospace', 'Menlo', 'monospace'],
+      },
       colors: {
+        verde: { DEFAULT: '#006b37', scuro: '#00502a' },
+        nero: '#111413',
+        testo: '#232827',
+        grigio: '#59605d',
+        linea: '#d3d9d6',
+        tavola: '#eef1f0',
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",

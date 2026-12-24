@@ -62,18 +62,16 @@ export const SITE_NAME = 'Il Media Edile'
 /** Form del CRM Edilizia in Cloud che riceve le iscrizioni alla newsletter */
 export const CRM_FORM_ID = 'f0413557-f9e7-4e1a-9f06-d7f9fb7a0351'
 
-/** Sezioni tematiche del blog (menu principale) */
+/** Sezioni tematiche del blog (menu principale). La sigla apre il codice d'archivio degli articoli. */
 export const sections = [
-  { slug: 'news', name: 'News', color: '#c0392b', description: 'Attualità, cantieri, eventi e protagonisti: il polso quotidiano del settore delle costruzioni in Italia.' },
-  { slug: 'norme-bonus', name: 'Norme e Bonus', color: '#0e9447', description: 'Superbonus, incentivi, sicurezza in cantiere e normativa: cosa cambia per imprese, professionisti e privati.' },
-  { slug: 'mercato', name: 'Mercato e Imprese', color: '#1f4e79', description: 'Prezzi dei materiali, mercato immobiliare, grandi imprese e occupazione: i numeri dell\u2019edilizia italiana.' },
-  { slug: 'materiali-prodotti', name: 'Materiali e Prodotti', color: '#b7791f', description: 'Serramenti, ceramiche, porte, parquet, coperture e vernici: guide e classifiche dei migliori produttori.' },
-  { slug: 'impianti', name: 'Impianti ed Efficienza', color: '#0e7490', description: 'Fotovoltaico, pompe di calore, caldaie e ascensori: le tecnologie per l\u2019efficienza energetica degli edifici.' },
-  { slug: 'innovazione', name: 'Innovazione e BIM', color: '#6d28d9', description: 'BIM, software, domotica e digitalizzazione del cantiere: l\u2019edilizia che cambia.' },
-  { slug: 'sostenibilita', name: 'Sostenibilità', color: '#15803d', description: 'Direttiva Case Green, certificazioni ambientali, isolanti e bioedilizia: costruire in modo sostenibile.' },
+  { slug: 'news', sigla: 'NW', name: 'News', description: 'Attualità, cantieri, eventi e protagonisti: il polso quotidiano del settore delle costruzioni in Italia.' },
+  { slug: 'norme-bonus', sigla: 'NB', name: 'Norme e Bonus', description: 'Superbonus, incentivi, sicurezza in cantiere e normativa: cosa cambia per imprese, professionisti e privati.' },
+  { slug: 'mercato', sigla: 'ME', name: 'Mercato e Imprese', description: 'Prezzi dei materiali, mercato immobiliare, grandi imprese e occupazione: i numeri dell\u2019edilizia italiana.' },
+  { slug: 'materiali-prodotti', sigla: 'MP', name: 'Materiali e Prodotti', description: 'Serramenti, ceramiche, porte, parquet, coperture e vernici: guide e classifiche dei migliori produttori.' },
+  { slug: 'impianti', sigla: 'IE', name: 'Impianti ed Efficienza', description: 'Fotovoltaico, pompe di calore, caldaie e ascensori: le tecnologie per l\u2019efficienza energetica degli edifici.' },
+  { slug: 'innovazione', sigla: 'IB', name: 'Innovazione e BIM', description: 'BIM, software, domotica e digitalizzazione del cantiere: l\u2019edilizia che cambia.' },
+  { slug: 'sostenibilita', sigla: 'SO', name: 'Sostenibilità', description: 'Direttiva Case Green, certificazioni ambientali, isolanti e bioedilizia: costruire in modo sostenibile.' },
 ]
-
-export const sectionColors: Record<string, string> = Object.fromEntries(sections.map((s) => [s.slug, s.color]))
 
 export function getArticle(slug: string): Article | undefined {
   return articles.find((a) => a.slug === slug)
@@ -122,7 +120,7 @@ export function renderInline(text: string): string {
     .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
     // [testo](https://…) oppure [testo](https://… "sponsored") per i link a pagamento
     .replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)(?:\s+"([^"]*)")?\)/g, (_m, label: string, href: string, title?: string) =>
-      `<a href="${href}" target="_blank" rel="${title === 'sponsored' ? 'sponsored noopener' : 'noopener noreferrer'}" class="text-[#0e9447] font-semibold underline decoration-[#0e9447]/40 underline-offset-2 hover:decoration-[#0e9447]">${label}</a>`)
+      `<a href="${href}" target="_blank" rel="${title === 'sponsored' ? 'sponsored noopener' : 'noopener noreferrer'}" class="link">${label}</a>`)
 }
 
 export function articleUrl(a: Article): string {

@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router'
-import { Cookie, X } from 'lucide-react'
 
 const KEY = 'me-cookie-consent-v1'
 
@@ -65,59 +64,52 @@ export function CookieBanner() {
       role="dialog"
       aria-modal="true"
       aria-label="Preferenze cookie"
-      className="fixed inset-x-0 bottom-0 z-[100] sm:bottom-4 sm:left-4 sm:right-auto sm:max-w-md"
+      className="fixed inset-x-0 bottom-0 z-[100] max-h-[100dvh] overflow-y-auto border-t-[3px] border-verde bg-white lg:inset-x-auto lg:bottom-5 lg:left-5 lg:max-w-[460px] lg:border lg:border-nero"
     >
-      <div className="bg-white border border-neutral-200 shadow-2xl rounded-t-2xl sm:rounded-2xl p-5 safe-bottom">
-        <div className="flex items-start justify-between gap-3">
-          <p className="font-headline font-extrabold text-base inline-flex items-center gap-2">
-            <Cookie size={18} className="text-[#0e9447]" /> Rispettiamo la tua privacy
-          </p>
-          <button onClick={rejectAll} aria-label="Chiudi e rifiuta" className="text-neutral-400 hover:text-neutral-700 p-1 -m-1">
-            <X size={18} />
+      <div className="px-4 pb-[calc(0.75rem+env(safe-area-inset-bottom,0px))] pt-2 lg:p-5">
+        <div className="flex items-center justify-between gap-3">
+          <p className="text-[16px] font-extrabold leading-tight tracking-[-0.01em] lg:text-[19px]">Rispettiamo la tua privacy</p>
+          <button
+            type="button"
+            onClick={rejectAll}
+            aria-label="Chiudi e rifiuta"
+            className="-mr-2.5 flex h-10 w-10 shrink-0 items-center justify-center hover:bg-tavola"
+          >
+            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false">
+              <path d="M2 2l12 12M14 2L2 14" stroke="currentColor" strokeWidth="2" />
+            </svg>
           </button>
         </div>
-        <p className="mt-2 text-sm text-neutral-600 leading-relaxed">
+        <p className="text-[14px] leading-[1.4] text-testo lg:mt-1 lg:text-[15px] lg:leading-[1.5]">
           Usiamo cookie tecnici necessari al funzionamento e, solo con il tuo consenso, cookie analitici
           e pubblicitari. Leggi la{' '}
-          <Link to="/cookie-policy" className="text-[#0e9447] font-semibold hover:underline">cookie policy</Link>{' '}
+          <Link to="/cookie-policy" className="link">cookie policy</Link>{' '}
           e la{' '}
-          <Link to="/privacy" className="text-[#0e9447] font-semibold hover:underline">privacy policy</Link>.
+          <Link to="/privacy" className="link">privacy policy</Link>.
         </p>
 
         {customize && (
-          <div className="mt-4 space-y-3 border-t border-neutral-100 pt-4">
+          <div className="mt-3 divide-y divide-linea border-y border-linea">
             <ToggleRow label="Necessari" desc="Sempre attivi, indispensabili per il sito" checked disabled onChange={() => {}} />
             <ToggleRow label="Analitici" desc="Statistiche di utilizzo per migliorare contenuti e navigazione" checked={analytics} onChange={setAnalytics} />
             <ToggleRow label="Pubblicitari" desc="Annunci personalizzati negli spazi adv" checked={advertising} onChange={setAdvertising} />
           </div>
         )}
 
-        <div className="mt-4 flex flex-col sm:flex-row gap-2">
-          <button
-            onClick={acceptAll}
-            className="flex-1 bg-[#0e9447] hover:bg-[#0b7a3a] text-white text-sm font-bold py-2.5 px-4 rounded-lg transition-colors"
-          >
+        <div className="mt-2.5 grid grid-cols-3 gap-2 lg:mt-4">
+          <button type="button" onClick={acceptAll} className={`bottone ${pulsante}`}>
             Accetta tutti
           </button>
           {customize ? (
-            <button
-              onClick={savePrefs}
-              className="flex-1 bg-neutral-900 hover:bg-neutral-700 text-white text-sm font-bold py-2.5 px-4 rounded-lg transition-colors"
-            >
+            <button type="button" onClick={savePrefs} className={`bottone-vuoto ${pulsante}`}>
               Salva preferenze
             </button>
           ) : (
-            <button
-              onClick={() => setCustomize(true)}
-              className="flex-1 bg-neutral-100 hover:bg-neutral-200 text-neutral-800 text-sm font-bold py-2.5 px-4 rounded-lg transition-colors"
-            >
+            <button type="button" onClick={() => setCustomize(true)} className={`bottone-vuoto ${pulsante}`}>
               Personalizza
             </button>
           )}
-          <button
-            onClick={rejectAll}
-            className="flex-1 border border-neutral-300 hover:border-neutral-500 text-neutral-700 text-sm font-bold py-2.5 px-4 rounded-lg transition-colors"
-          >
+          <button type="button" onClick={rejectAll} className={`bottone-vuoto ${pulsante}`}>
             Rifiuta
           </button>
         </div>
@@ -125,6 +117,8 @@ export function CookieBanner() {
     </div>
   )
 }
+
+const pulsante = '!px-1.5 !py-1 !text-[14px] leading-tight'
 
 function ToggleRow({ label, desc, checked, disabled, onChange }: {
   label: string
@@ -134,10 +128,10 @@ function ToggleRow({ label, desc, checked, disabled, onChange }: {
   onChange: (v: boolean) => void
 }) {
   return (
-    <label className={`flex items-center justify-between gap-3 ${disabled ? 'opacity-60' : 'cursor-pointer'}`}>
+    <label className={`flex items-center justify-between gap-3 py-2 ${disabled ? '' : 'cursor-pointer'}`}>
       <span>
-        <span className="block text-sm font-semibold">{label}</span>
-        <span className="block text-xs text-neutral-500">{desc}</span>
+        <span className="block text-[15px] font-bold">{label}</span>
+        <span className="block text-[13px] leading-[1.35] text-grigio">{desc}</span>
       </span>
       <button
         type="button"
@@ -146,10 +140,10 @@ function ToggleRow({ label, desc, checked, disabled, onChange }: {
         aria-label={label}
         disabled={disabled}
         onClick={(e) => { e.preventDefault(); if (!disabled) onChange(!checked) }}
-        className={`w-11 h-6 rounded-full relative transition-colors shrink-0 ${checked ? 'bg-[#0e9447]' : 'bg-neutral-300'}`}
+        className={`relative h-7 w-12 shrink-0 border transition-colors ${checked ? 'border-verde bg-verde' : 'border-grigio bg-white'} ${disabled ? 'opacity-60' : ''}`}
       >
         <span
-          className={`absolute top-0.5 w-5 h-5 rounded-full bg-white shadow transition-transform ${checked ? 'translate-x-[22px]' : 'translate-x-0.5'}`}
+          className={`absolute left-[3px] top-[3px] h-5 w-5 transition-transform ${checked ? 'translate-x-5 bg-white' : 'bg-grigio'}`}
         />
       </button>
     </label>
