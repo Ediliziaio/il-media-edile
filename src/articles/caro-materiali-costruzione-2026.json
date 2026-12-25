@@ -1,8 +1,8 @@
 {
   "slug": "caro-materiali-costruzione-2026",
   "title": "Caro materiali da costruzione: andamento prezzi e prospettive",
-  "seoTitle": "Caro materiali da costruzione: prezzi 2026 | Il Media Edile",
-  "metaDescription": "Caro materiali da costruzione: andamento dei prezzi nel 2026 tra cemento, acciaio e legno. Analisi delle cause, impatto sui cantieri e prospettive per le imprese.",
+  "seoTitle": "Caro materiali da costruzione e preventivi 2027 | Il Media Edile",
+  "metaDescription": "Quanto incide un rincaro sul margine di cantiere? Simula due scenari per il 2027 separando gli ordini a prezzo bloccato dai materiali ancora da acquistare.",
   "category": "News",
   "categorySlug": "news",
   "tags": [
@@ -14,13 +14,30 @@
   ],
   "author": "Redazione Media Edile",
   "date": "2026-07-21",
-  "updated": "2026-07-21",
+  "updated": "2026-12-25",
   "readTime": 9,
   "answerBox": "Il caro materiali da costruzione resta nel 2026 un fattore strutturale per il settore: dopo il picco dei rincari legato alla crisi energetica e alle tensioni geopolitiche, i prezzi di cemento, acciaio, laterizi e legno si sono stabilizzati su livelli comunque superiori a quelli pre-pandemici. Le stime degli analisti indicano una fase di normalizzazione con volatilità residua, spinta da costi energetici, decarbonizzazione dell'industria e dinamiche dei mercati globali. Per le imprese la chiave resta la gestione contrattuale del rischio prezzi.",
   "blocks": [
     {
       "type": "p",
       "text": "Quanto costano oggi cemento, acciaio, laterizi e legname rispetto a cinque anni fa, quali fattori spingono ancora le quotazioni, come si stanno proteggendo imprese e committenti: il tema del caro materiali da costruzione continua a condizionare la pianificazione dei cantieri italiani. Dopo l'onda dei rincari che ha travolto il settore nel biennio più acuto della crisi, il mercato vive oggi una fase diversa: prezzi stabilizzati ma non tornati indietro, con una volatilità che richiede nuovi strumenti di gestione."
+    },
+    {
+      "type": "h2",
+      "id": "simulazione-preventivo-2027",
+      "text": "Come simulare il costo dei materiali nel 2027 senza confondere stime e prezzi confermati"
+    },
+    {
+      "type": "p",
+      "text": "Se il fornitore garantisce il prezzo solo per un mese, separa gli ordini già confermati dagli acquisti ancora esposti. In un preventivo con 30.000 euro di materiali, di cui 18.000 a prezzo bloccato, la parte da simulare è 12.000 euro."
+    },
+    {
+      "type": "p",
+      "text": "Una variazione ipotetica del 5% su quella quota vale 600 euro, una del 10% vale 1.200 euro. Sono scenari di lavoro, non previsioni di mercato. Se il margine iniziale era 4.000 euro e il ricavo rimane fisso, nei due scenari restano rispettivamente 3.400 e 2.800 euro."
+    },
+    {
+      "type": "p",
+      "text": "Conserva per ciascun prezzo la data del listino, la validità della proposta, le quantità e la resa in cantiere. Confronta il nuovo preventivo con la stessa unità di misura e separa trasporto e scarico. Una consegna urgente può far salire il totale anche se il materiale costa come prima."
     },
     {
       "type": "h2",
