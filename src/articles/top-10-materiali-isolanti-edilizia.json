@@ -14,10 +14,14 @@
   ],
   "author": "Redazione Media Edile",
   "date": "2026-07-21",
-  "updated": "2026-07-21",
+  "updated": "2026-12-25",
   "readTime": 11,
   "answerBox": "I migliori materiali isolanti per l'edilizia sono: aerogel e pannelli sottovuoto per gli spessori minimi, poliuretano e XPS per la massima resa termica, EPS per il miglior rapporto qualità-prezzo nei cappotti, lana di roccia e lana di vetro per protezione acustica e antincendio, fibra di legno, sughero e calcio silicato per bioedilizia e comfort estivo. La scelta dipende da destinazione d'uso, spessori disponibili, reazione al fuoco e sostenibilità ambientale.",
   "blocks": [
+    {"type":"h2","id":"acquisto-cantiere","text":"Dove acquistare materiali isolanti per un cantiere in Italia?"},
+    {"type":"p","text":"Per una piccola integrazione, chiedi al magazzino edile di zona se ha a banco lo stesso codice e spessore. Per una fornitura a lotti, chiedi al distributore specializzato di indicare disponibilità per ciascuna data, costo dello scarico e gestione dei pacchi integri in eccesso. Se il progetto prevede un sistema preciso, verifica con il produttore la rete di rivenditori e con il progettista la corrispondenza del prodotto offerto."},
+    {"type":"p","text":"Richiesta da copiare. «Per il cantiere di ___ servono ___ m² del prodotto ___, spessore ___, entro il ___. Indicate codice, scheda tecnica, metri quadrati per pacco, numero di pacchi, tempi, prezzo del materiale, trasporto e scarico separati. Specificate se il prezzo include IVA e fino a quando resta valido.»"},
+    {"type":"p","text":"Esempio su 94 m², senza sfrido aggiuntivo. Con pacchi da 6 m² ne acquisti 16. A 60 € a pacco più 100 € di consegna spendi 1.060 €. Con pacchi da 5 m² ne servono 19. A 54 € con consegna inclusa spendi 1.026 €. A parità di prestazioni richieste e condizioni fiscali, il prezzo unitario più alto in questo caso fa risparmiare 34 €."},
     {
       "type": "p",
       "text": "La scelta dei migliori materiali isolanti per l'edilizia è oggi un tema centrale per progettisti, imprese e committenti: l'involucro edilizio determina gran parte dei consumi energetici degli edifici, che in Italia rappresentano una quota molto rilevante della domanda nazionale di energia. Con i limiti normativi sempre più stringenti e gli incentivi fiscali legati al miglioramento delle prestazioni, conoscere conducibilità, comportamento al fuoco e impatto ambientale dei principali isolanti è indispensabile per orientarsi. Ecco la nostra classifica dei dieci materiali di riferimento, dai sintetici ai naturali fino alle tecnologie più avanzate."
